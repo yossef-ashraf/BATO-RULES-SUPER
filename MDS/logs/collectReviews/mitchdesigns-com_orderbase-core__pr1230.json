@@ -1,0 +1,29 @@
+{
+  "repo": "mitchdesigns-com/orderbase-core",
+  "pr_number": 1230,
+  "title": "fix: format expiry date for promo codes in notification",
+  "url": "https://github.com/mitchdesigns-com/orderbase-core/pull/1230",
+  "state": "closed",
+  "author": "yossef-ashraf-MD",
+  "created_at": "2025-07-15T10:08:53Z",
+  "updated_at": "2025-07-15T11:33:06Z",
+  "exported_at": "2026-09-10T09:42:21.301Z",
+  "counts": {
+    "review_summaries": 1,
+    "inline_comments": 0,
+    "conversation_comments": 0
+  },
+  "reviewers": [
+    "john0132"
+  ],
+  "comments": [
+    {
+      "kind": "review_summary",
+      "reviewer": "john0132",
+      "state": "APPROVED",
+      "body": "",
+      "url": "https://github.com/mitchdesigns-com/orderbase-core/pull/1230#pullrequestreview-3019853503",
+      "submitted_at": "2025-07-15T11:19:22Z"
+    }
+  ]
+}

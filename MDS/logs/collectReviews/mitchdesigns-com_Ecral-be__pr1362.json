@@ -1,0 +1,67 @@
+{
+  "repo": "mitchdesigns-com/Ecral-be",
+  "pr_number": 1362,
+  "title": "Add status label mapping and update rejection status",
+  "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/1362",
+  "state": "closed",
+  "author": "yossef-ashraf-MD",
+  "created_at": "2026-08-04T13:49:03Z",
+  "updated_at": "2026-08-04T14:20:46Z",
+  "exported_at": "2026-09-10T09:48:14.751Z",
+  "counts": {
+    "review_summaries": 2,
+    "inline_comments": 2,
+    "conversation_comments": 1
+  },
+  "reviewers": [
+    "ezzatmakar",
+    "qodo-code-review[bot]"
+  ],
+  "comments": [
+    {
+      "kind": "review_summary",
+      "reviewer": "ezzatmakar",
+      "state": "CHANGES_REQUESTED",
+      "body": "",
+      "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/1362#pullrequestreview-4855315769",
+      "submitted_at": "2026-08-04T13:59:07Z"
+    },
+    {
+      "kind": "review_summary",
+      "reviewer": "ezzatmakar",
+      "state": "APPROVED",
+      "body": "",
+      "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/1362#pullrequestreview-4855549919",
+      "submitted_at": "2026-08-04T14:20:39Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "ezzatmakar",
+      "file": "Modules/Users/app/Transformers/DocumentResource.php",
+      "line": 22,
+      "code_context": "@@ -19,9 +19,21 @@ public function toArray(Request $request): array\n             'path' => $this->path ? $this->getFileWithFullPath($this->path, 'documents/' . $this->user->first_name) : '',\n             'image' => $this->getImageData($this->media_id),\n             'status' => $this->status,\n+            'is_verified' => $this->status === 'approved',",
+      "body": "Use ENUM instead of current implementation. ",
+      "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/1362#discussion_r3713200379",
+      "in_reply_to": null,
+      "created_at": "2026-08-04T13:58:51Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "ezzatmakar",
+      "file": "Modules/Users/app/Transformers/DocumentResource.php",
+      "line": 32,
+      "code_context": "@@ -19,9 +19,21 @@ public function toArray(Request $request): array\n             'path' => $this->path ? $this->getFileWithFullPath($this->path, 'documents/' . $this->user->first_name) : '',\n             'image' => $this->getImageData($this->media_id),\n             'status' => $this->status,\n+            'is_verified' => $this->status === 'approved',\n             'number' => $this->number,\n             'expiry_date' => $this->expiry_date,\n             'is_expired' => $this->status === 'expired',\n         ];\n     }\n+\n+    private function getStatusLabel(): string\n+    {\n+        return match ($this->status) {\n+            'approved' => 'Approved',",
+      "body": "Here as well",
+      "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/1362#discussion_r3713201696",
+      "in_reply_to": null,
+      "created_at": "2026-08-04T13:59:01Z"
+    },
+    {
+      "kind": "pr_conversation_comment",
+      "reviewer": "qodo-code-review[bot]",
+      "body": "### Qodo reviews are paused for this user.\n\nTroubleshooting steps vary by plan [Learn more →](https://docs.qodo.ai/subscription-plans#what-you%E2%80%99ll-see-when-reviews-are-paused)\n\n\n**On a Teams plan?**\nReviews resume once this user has a paid seat *and* their Git account is linked in Qodo.\n[Link Git account →](https://docs.qodo.ai/subscription-plans#linking-a-git-account)\n\n**Using GitHub Enterprise Server, GitLab Self-Managed, or Bitbucket Data Center?**\nThese require an Enterprise plan - Contact us\n[Contact us →](https://docs.qodo.ai/qodo-support#support)\n",
+      "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/1362#issuecomment-5179980011",
+      "created_at": "2026-08-04T13:49:08Z"
+    }
+  ]
+}

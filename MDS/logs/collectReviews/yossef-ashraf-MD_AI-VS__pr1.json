@@ -1,0 +1,28 @@
+{
+  "repo": "yossef-ashraf-MD/AI-VS",
+  "pr_number": 1,
+  "title": "Ai v1",
+  "url": "https://github.com/yossef-ashraf-MD/AI-VS/pull/1",
+  "state": "closed",
+  "author": "yossef-ashraf-MD",
+  "created_at": "2026-07-20T11:28:32Z",
+  "updated_at": "2026-07-20T11:28:42Z",
+  "exported_at": "2026-09-10T09:47:35.048Z",
+  "counts": {
+    "review_summaries": 0,
+    "inline_comments": 0,
+    "conversation_comments": 1
+  },
+  "reviewers": [
+    "vercel[bot]"
+  ],
+  "comments": [
+    {
+      "kind": "pr_conversation_comment",
+      "reviewer": "vercel[bot]",
+      "body": "[vc]: #/lPcb+w7DZ5dj6btd51zNdWQPBYobqeNQyHtZGWOW44=:eyJpc01vbm9yZXBvIjp0cnVlLCJ0eXBlIjoiZ2l0aHViIiwicHJvamVjdHMiOlt7Im5hbWUiOiJhaS12cyIsInByb2plY3RJZCI6InByal9ZNWtqSGVxakFuMkxnNVdNdUppaldZOERWZEVYIiwibGl2ZUZlZWRiYWNrIjp7InJlc29sdmVkIjowLCJ1bnJlc29sdmVkIjowLCJ0b3RhbCI6MCwibGluayI6ImFpLXZzLWdpdC1haS12MS15b3NzZWY1LnZlcmNlbC5hcHAifSwiaW5zcGVjdG9yVXJsIjoiaHR0cHM6Ly92ZXJjZWwuY29tL3lvc3NlZjUvYWktdnMvOGI0VjRLUlZnQUVwS1JXWG1NRGNNZndXb3ZiRSIsInByZXZpZXdVcmwiOiJhaS12cy1naXQtYWktdjEteW9zc2VmNS52ZXJjZWwuYXBwIiwibmV4dENvbW1pdFN0YXR1cyI6IkRFUExPWUVEIn1dLCJyZXF1ZXN0UmV2aWV3VXJsIjoiaHR0cHM6Ly92ZXJjZWwuY29tL3ZlcmNlbC1hZ2VudC9yZXF1ZXN0LXJldmlldz9vd25lcj15b3NzZWYtYXNocmFmLU1EJnJlcG89QUktVlMmcHI9MSJ9\nThe latest updates on your projects. Learn more about [Vercel for GitHub](https://vercel.link/github-learn-more).\n\n| Project | Deployment | Actions | Updated (UTC) |\n| :--- | :----- | :------ | :------ |\n| [ai-vs](https://vercel.com/yossef5/ai-vs) | ![Ready](https://vercel.com/static/status/ready.svg) [Ready](https://vercel.com/yossef5/ai-vs/8b4V4KRVgAEpKRWXmMDcMfwWovbE) | [Preview](https://ai-vs-git-ai-v1-yossef5.vercel.app), [Comment](https://vercel.live/open-feedback/ai-vs-git-ai-v1-yossef5.vercel.app?via=pr-comment-feedback-link) | Jul 20, 2026 11:28am |\n\n<a href=\"https://vercel.com/vercel-agent/request-review?owner=yossef-ashraf-MD&repo=AI-VS&pr=1\" rel=\"noreferrer\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://agents-vade-review.vercel.sh/request-review-dark.svg\"><source media=\"(prefers-color-scheme: light)\" srcset=\"https://agents-vade-review.vercel.sh/request-review-light.svg\"><img src=\"https://agents-vade-review.vercel.sh/request-review-light.svg\" alt=\"Request Review\"></picture></a>\n\n",
+      "url": "https://github.com/yossef-ashraf-MD/AI-VS/pull/1#issuecomment-5021725157",
+      "created_at": "2026-07-20T11:28:37Z"
+    }
+  ]
+}

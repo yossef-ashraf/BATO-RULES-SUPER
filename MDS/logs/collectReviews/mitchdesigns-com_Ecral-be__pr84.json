@@ -1,0 +1,28 @@
+{
+  "repo": "mitchdesigns-com/Ecral-be",
+  "pr_number": 84,
+  "title": "Task/vehicle pricing implementation rental classes",
+  "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/84",
+  "state": "closed",
+  "author": "yossef-ashraf-MD",
+  "created_at": "2025-08-10T01:12:13Z",
+  "updated_at": "2025-08-10T09:29:51Z",
+  "exported_at": "2026-09-10T09:42:43.524Z",
+  "counts": {
+    "review_summaries": 0,
+    "inline_comments": 0,
+    "conversation_comments": 1
+  },
+  "reviewers": [
+    "yossef-ashraf-MD"
+  ],
+  "comments": [
+    {
+      "kind": "pr_conversation_comment",
+      "reviewer": "yossef-ashraf-MD",
+      "body": "https://dbdiagram.io/d/680dfe9b1ca52373f584fa23",
+      "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/84#issuecomment-3172495854",
+      "created_at": "2025-08-10T09:21:01Z"
+    }
+  ]
+}

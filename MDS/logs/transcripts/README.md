@@ -1,0 +1,65 @@
+# كل الشاتات (63 جلسة)
+
+- [5968f5a5-3a53-4102-a12f-7a6c10b5db8f](-Users-yossefashraf-Documents-CodexMitchDesigns-Titan__5968f5a5-3a53-4102-a12f-7a6c10b5db8f.md) — -Users-yossefashraf-Documents-CodexMitchDesigns-Titan, 88 رسالة
+- [91ddb852-e0ad-4f6e-8ce9-31b27572a0f6](-Users-yossefashraf-Documents-CodexMitchDesigns-Titan__91ddb852-e0ad-4f6e-8ce9-31b27572a0f6.md) — -Users-yossefashraf-Documents-CodexMitchDesigns-Titan, 1045 رسالة
+- [ADMIN-API-STATUS والـ SESSION-LOG](-Users-yossefashraf-Documents-CodexMitchDesigns-Ecral__f1d865d9-ed9b-45bf-89c9-68b8c3486ded.md) — -Users-yossefashraf-Documents-CodexMitchDesigns-Ecral, 9 رسالة
+- [Abu Auf WooCommerce Business Central integration](-Users-yossefashraf-Documents-CodexMitchDesigns-Titan__fe0d6715-706a-43c5-b21b-86d004c03c7c.md) — -Users-yossefashraf-Documents-CodexMitchDesigns-Titan, 590 رسالة
+- [AbuAuf login password-free email verification](-Users-yossefashraf-Documents-CodexMitchDesigns-Titan__b0c59e81-03e9-4a0c-b655-bdd5452aaeb5.md) — -Users-yossefashraf-Documents-CodexMitchDesigns-Titan, 69 رسالة
+- [Admin Orders API implementation plan](-Users-yossefashraf-Documents-CodexMitchDesigns-Titan__ebdbe054-58e9-4c4e-83e9-aef2f3eebdce.md) — -Users-yossefashraf-Documents-CodexMitchDesigns-Titan, 1429 رسالة
+- [Booking rejection document reupload](-Users-yossefashraf-Documents-CodexMitchDesigns-Ecral__fdc992f9-ce8a-4cb5-93a1-f106fe0d8d7c.md) — -Users-yossefashraf-Documents-CodexMitchDesigns-Ecral, 103 رسالة
+- [Code.md تحديثات جديدة](-Users-yossefashraf-Documents-CodexMitchDesigns-Titan__7f244d60-8817-42ba-ae87-d25e5dea9119.md) — -Users-yossefashraf-Documents-CodexMitchDesigns-Titan, 269 رسالة
+- [Cron job للحجز المرفوض](-Users-yossefashraf-Documents-CodexMitchDesigns-Ecral__4c001382-3662-4cec-af28-cc53e5b6c3ac.md) — -Users-yossefashraf-Documents-CodexMitchDesigns-Ecral, 75 رسالة
+- [ISS-1160 Booking vehicle assignment requirement](-Users-yossefashraf-Documents-CodexMitchDesigns-Ecral__c8ab94c7-2f32-4818-9b19-e15363116d5a.md) — -Users-yossefashraf-Documents-CodexMitchDesigns-Ecral, 234 رسالة
+- [ISS-1233 booking endpoint duplicate documents](-Users-yossefashraf-Documents-CodexMitchDesigns-Ecral__af314d34-3f97-4db0-aaeb-358bb2988d71.md) — -Users-yossefashraf-Documents-CodexMitchDesigns-Ecral, 135 رسالة
+- [ISS-1247 Base deletion logic](-Users-yossefashraf-Documents-CodexMitchDesigns-lychee__6f527d28-54ed-4a69-acfd-e0853372beb8.md) — -Users-yossefashraf-Documents-CodexMitchDesigns-lychee, 62 رسالة
+- [ISS-1272 ملفات القراءة](-Users-yossefashraf-Documents-CodexMitchDesigns-Ecral__0824c745-5117-4eee-91b6-677c8ac185c1.md) — -Users-yossefashraf-Documents-CodexMitchDesigns-Ecral, 357 رسالة
+- [Mobile API docs](-Users-yossefashraf-Documents-CodexMitchDesigns-Titan__0d314f02-dab3-4717-8a0e-3a78cdf59ab1.md) — -Users-yossefashraf-Documents-CodexMitchDesigns-Titan, 131 رسالة
+- [Passwordless email login plan](-Users-yossefashraf-Documents-CodexMitchDesigns-Titancopy__7a1d92a0-e4fc-476c-9049-2eb8dc7ab46e.md) — -Users-yossefashraf-Documents-CodexMitchDesigns-Titancopy, 446 رسالة
+- [Postman JSON لملف erp.php](-Users-yossefashraf-Documents-CodexMitchDesigns-Titan__28693d6a-d7a7-4c15-ae25-5b48f49769c3.md) — -Users-yossefashraf-Documents-CodexMitchDesigns-Titan, 86 رسالة
+- [Profile update mobile number validation](-Users-yossefashraf-Documents-CodexMitchDesigns-Titan__613aa1f6-ec6d-44bc-aa9b-7fe21a6ebecb.md) — -Users-yossefashraf-Documents-CodexMitchDesigns-Titan, 89 رسالة
+- [Rental Limo class visibility](-Users-yossefashraf-Documents-CodexMitchDesigns-Ecral__748f0f0f-b419-45b2-b460-3e6a07500d75.md) — -Users-yossefashraf-Documents-CodexMitchDesigns-Ecral, 468 رسالة
+- [Social login email conflict resolution](-Users-yossefashraf-Documents-CodexMitchDesigns-Ecral__56dd47b7-54e8-46a5-823b-f9dc4b34de65.md) — -Users-yossefashraf-Documents-CodexMitchDesigns-Ecral, 326 رسالة
+- [Synchronize booking and trip statuses](-Users-yossefashraf-Documents-CodexMitchDesigns-Ecral__6dfc38bb-399d-43be-bd7c-c8fdf3c6895b.md) — -Users-yossefashraf-Documents-CodexMitchDesigns-Ecral, 115 رسالة
+- [agent-a064a23546ff5498a](subagents__agent-a064a23546ff5498a.md) — subagents, 2 رسالة
+- [agent-a0860ca1dacb21aeb](subagents__agent-a0860ca1dacb21aeb.md) — subagents, 33 رسالة
+- [agent-a170c8b8b5be69d0a](subagents__agent-a170c8b8b5be69d0a.md) — subagents, 58 رسالة
+- [agent-a1a5ccf9a3c3fa877](subagents__agent-a1a5ccf9a3c3fa877.md) — subagents, 82 رسالة
+- [agent-a29e2f59c3b1f4ab9](subagents__agent-a29e2f59c3b1f4ab9.md) — subagents, 2 رسالة
+- [agent-a2b31fbae33a32c0c](subagents__agent-a2b31fbae33a32c0c.md) — subagents, 43 رسالة
+- [agent-a34d0a1b5ab4a2541](subagents__agent-a34d0a1b5ab4a2541.md) — subagents, 39 رسالة
+- [agent-a381740defbdcf0d4](subagents__agent-a381740defbdcf0d4.md) — subagents, 18 رسالة
+- [agent-a4338aac2b4c4f0d6](subagents__agent-a4338aac2b4c4f0d6.md) — subagents, 75 رسالة
+- [agent-a4465298de6b56f8b](subagents__agent-a4465298de6b56f8b.md) — subagents, 48 رسالة
+- [agent-a50259f2a51a9cd03](subagents__agent-a50259f2a51a9cd03.md) — subagents, 83 رسالة
+- [agent-a5807752bb773c7c3](subagents__agent-a5807752bb773c7c3.md) — subagents, 14 رسالة
+- [agent-a615cc265fa9482d3](subagents__agent-a615cc265fa9482d3.md) — subagents, 20 رسالة
+- [agent-a643e9df435a2b92e](subagents__agent-a643e9df435a2b92e.md) — subagents, 43 رسالة
+- [agent-a654bc69ab5792d1e](subagents__agent-a654bc69ab5792d1e.md) — subagents, 2 رسالة
+- [agent-a8b7882cb0d3f4ff8](subagents__agent-a8b7882cb0d3f4ff8.md) — subagents, 29 رسالة
+- [agent-a8c0a0cbe5387a89c](subagents__agent-a8c0a0cbe5387a89c.md) — subagents, 55 رسالة
+- [agent-aac37e50387674879](subagents__agent-aac37e50387674879.md) — subagents, 60 رسالة
+- [agent-abbbd43c0bc249d74](subagents__agent-abbbd43c0bc249d74.md) — subagents, 37 رسالة
+- [agent-aca3a3a338fe74cae](subagents__agent-aca3a3a338fe74cae.md) — subagents, 62 رسالة
+- [agent-adbe6ac1f0cdea4bf](subagents__agent-adbe6ac1f0cdea4bf.md) — subagents, 101 رسالة
+- [agent-ade42674077bacd68](subagents__agent-ade42674077bacd68.md) — subagents, 23 رسالة
+- [agent-adfeb89ee2a66e4f0](subagents__agent-adfeb89ee2a66e4f0.md) — subagents, 30 رسالة
+- [agent-aec6b6b3704101eeb](subagents__agent-aec6b6b3704101eeb.md) — subagents, 50 رسالة
+- [agent-aef4f1d86e5d804e8](subagents__agent-aef4f1d86e5d804e8.md) — subagents, 52 رسالة
+- [agent-af406c582e5314cb6](subagents__agent-af406c582e5314cb6.md) — subagents, 124 رسالة
+- [agent-af6608bf173972bc3](subagents__agent-af6608bf173972bc3.md) — subagents, 83 رسالة
+- [agent-af8e0c679b66e14ca](subagents__agent-af8e0c679b66e14ca.md) — subagents, 103 رسالة
+- [agent-af9fb9292be9065bb](subagents__agent-af9fb9292be9065bb.md) — subagents, 45 رسالة
+- [agent-afaa57128d1beb026](subagents__agent-afaa57128d1beb026.md) — subagents, 105 رسالة
+- [agent-aff4af140613c86c9](subagents__agent-aff4af140613c86c9.md) — subagents, 17 رسالة
+- [إصلاح عدم إرجاع description في APIs](-Users-yossefashraf-Documents-CodexMitchDesigns-Titan-Modules__b2e24402-865e-4a26-88b5-ad7356c57a77.md) — -Users-yossefashraf-Documents-CodexMitchDesigns-Titan-Modules, 33 رسالة
+- [إصلاح مشكلة الحجز بعد ٣٠-٨](-Users-yossefashraf-Documents-CodexMitchDesigns-Ecral__37f7f77a-b07f-43e2-b39d-341dab5c5777.md) — -Users-yossefashraf-Documents-CodexMitchDesigns-Ecral, 60 رسالة
+- [إضافة إشعارات توفر المنتجات والفروع](-Users-yossefashraf-Documents-CodexMitchDesigns-Titan__59add32d-8f32-4201-b75e-7af4d12e0aba.md) — -Users-yossefashraf-Documents-CodexMitchDesigns-Titan, 389 رسالة
+- [إضافة حقل الحد الأدنى للسعر](-Users-yossefashraf-Documents-CodexMitchDesigns-Titan__0491ba40-50ad-4c2b-8169-6b125e61b9d9.md) — -Users-yossefashraf-Documents-CodexMitchDesigns-Titan, 155 رسالة
+- [إضافة مفتاح لأقل سعر في الفئة الكاملة](-Users-yossefashraf-Documents-CodexMitchDesigns-Titan__1cbbbc33-bbe2-44dd-9414-59499087d447.md) — -Users-yossefashraf-Documents-CodexMitchDesigns-Titan, 277 رسالة
+- [إنشاء API للوصفات](-Users-yossefashraf-Documents-CodexMitchDesigns-AbuAuf__7fb092cf-c60b-4121-b9f8-beefdc170a38.md) — -Users-yossefashraf-Documents-CodexMitchDesigns-AbuAuf, 105 رسالة
+- [تحسين سرعة وأداء تقرير OrderPage](-Users-yossefashraf-Documents-CodexMitchDesigns-Titan__c9253aca-a257-4973-b2e6-2d39c0738794.md) — -Users-yossefashraf-Documents-CodexMitchDesigns-Titan, 472 رسالة
+- [جدول حالة المهام والـ PRs](-Users-yossefashraf-Documents-CodexMitchDesigns-Titan__2bee7508-4aca-40c9-93fa-ea4c3fc28634.md) — -Users-yossefashraf-Documents-CodexMitchDesigns-Titan, 1194 رسالة
+- [شرح logs.md](-Users-yossefashraf-Documents-ME-ME__ed7c22f0-2042-401c-add7-524538a3819f.md) — -Users-yossefashraf-Documents-ME-ME, 96 رسالة
+- [فهم الكود القديم والحالي](-Users-yossefashraf-Documents-CodexMitchDesigns-Titan__1b4a6996-ab3e-4cfc-94c2-bbee5fae3b79.md) — -Users-yossefashraf-Documents-CodexMitchDesigns-Titan, 1673 رسالة
+- [قراءة ملفات Titan](-Users-yossefashraf-Documents-CodexMitchDesigns-Titan__b3957333-2074-4c8b-8b87-888d9affb017.md) — -Users-yossefashraf-Documents-CodexMitchDesigns-Titan, 629 رسالة
+- [مشكلة mitch_titan_abuauf في الداتا بيز](-Users-yossefashraf-Documents-CodexMitchDesigns-Titan__a17ef396-d74c-4b26-adab-b79a17e398cb.md) — -Users-yossefashraf-Documents-CodexMitchDesigns-Titan, 95 رسالة

@@ -1,0 +1,272 @@
+{
+  "repo": "mitchdesigns-com/gobus-ksa",
+  "pr_number": 165,
+  "title": "Feature/booking",
+  "url": "https://github.com/mitchdesigns-com/gobus-ksa/pull/165",
+  "state": "closed",
+  "author": "yossef-ashraf-MD",
+  "created_at": "2025-06-10T13:29:09Z",
+  "updated_at": "2025-07-14T14:05:14Z",
+  "exported_at": "2026-09-10T09:42:06.990Z",
+  "counts": {
+    "review_summaries": 1,
+    "inline_comments": 20,
+    "conversation_comments": 3
+  },
+  "reviewers": [
+    "nadermohamed1998",
+    "Ahmed-Fathy-1",
+    "yossef-ashraf-MD"
+  ],
+  "comments": [
+    {
+      "kind": "review_summary",
+      "reviewer": "nadermohamed1998",
+      "state": "COMMENTED",
+      "body": "I have reviewed your PR and it's very good, it only needs another look and I need you to check the dashboard to build the form request right !\r\n\r\nif you needed any more details or clarifications please ask me.\r\n\r\ndashboard link : https://gorehleti.pages.dev/bookings/1001",
+      "url": "https://github.com/mitchdesigns-com/gobus-ksa/pull/165#pullrequestreview-2948153843",
+      "submitted_at": "2025-06-22T11:58:09Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "Ahmed-Fathy-1",
+      "file": "Modules/Booking/database/migrations/2025_06_21_000004_create_booking_attachments_table.php",
+      "line": 16,
+      "code_context": "@@ -0,0 +1,31 @@\n+<?php\n+\n+use Illuminate\\Support\\Facades\\Schema;\n+use Illuminate\\Database\\Schema\\Blueprint;\n+use Modules\\Booking\\Models\\BookingDocument;\n+use Illuminate\\Database\\Migrations\\Migration;\n+use Modules\\Booking\\Models\\BookingAttachment;\n+\n+return new class extends Migration\n+{\n+    public function up()\n+    {\n+        Schema::create('booking_attachments', function (Blueprint $table) {\n+            $table->id();\n+            $table->foreignId('booking_document_id')->constrained('booking_documents')->onDelete('cascade');\n+            $table->string(column: 'name');",
+      "body": "Should we change `name` to an ENUM restricted to\r\n- 'Passport' and 'Flight Ticket' to avoid invalid values?\r\n\r\n    ",
+      "url": "https://github.com/mitchdesigns-com/gobus-ksa/pull/165#discussion_r2204085670",
+      "in_reply_to": null,
+      "created_at": "2025-07-14T07:46:07Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "Ahmed-Fathy-1",
+      "file": "Modules/Booking/database/migrations/2025_06_21_000004_create_booking_attachments_table.php",
+      "line": 17,
+      "code_context": "@@ -0,0 +1,31 @@\n+<?php\n+\n+use Illuminate\\Support\\Facades\\Schema;\n+use Illuminate\\Database\\Schema\\Blueprint;\n+use Modules\\Booking\\Models\\BookingDocument;\n+use Illuminate\\Database\\Migrations\\Migration;\n+use Modules\\Booking\\Models\\BookingAttachment;\n+\n+return new class extends Migration\n+{\n+    public function up()\n+    {\n+        Schema::create('booking_attachments', function (Blueprint $table) {\n+            $table->id();\n+            $table->foreignId('booking_document_id')->constrained('booking_documents')->onDelete('cascade');\n+            $table->string(column: 'name');\n+            $table->string('path');",
+      "body": "Consider using `text` instead of `string` for `path` in case file paths exceed 255 characters.",
+      "url": "https://github.com/mitchdesigns-com/gobus-ksa/pull/165#discussion_r2204087061",
+      "in_reply_to": null,
+      "created_at": "2025-07-14T07:46:54Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "Ahmed-Fathy-1",
+      "file": "Modules/Booking/routes/admin.php",
+      "line": 1,
+      "code_context": "",
+      "body": "Dashboard routes are still missing.\r\nDefine the endpoints for the admin dashboard here.",
+      "url": "https://github.com/mitchdesigns-com/gobus-ksa/pull/165#discussion_r2204089786",
+      "in_reply_to": null,
+      "created_at": "2025-07-14T07:48:26Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "Ahmed-Fathy-1",
+      "file": "Modules/Booking/app/Http/Controllers/Site/BookingController.php",
+      "line": 35,
+      "code_context": "@@ -0,0 +1,68 @@\n+<?php\n+\n+namespace Modules\\Booking\\Http\\Controllers\\Site;\n+\n+use Illuminate\\Http\\Request;\n+use App\\Http\\Controllers\\Controller;\n+use Modules\\Booking\\Http\\Services\\Site\\BookingService;\n+use Modules\\Booking\\Http\\Requests\\Booking\\Site\\BookingCancelRequest;\n+use Modules\\Booking\\Http\\Requests\\Booking\\Site\\BookingCreateRequest;\n+use Modules\\Booking\\Http\\Requests\\Booking\\Site\\BookingUpdateRequest;\n+use Modules\\Booking\\Http\\Resources\\Site\\BookingResource;\n+\n+class BookingController extends Controller\n+{\n+    public function __construct(protected BookingService $bookingService) {}\n+\n+    public function pagination(Request $request)\n+    {\n+        $data = $this->bookingService->pagination($request);\n+\n+        return $this->apiResponse(200, $data['message'], BookingResource::collection($data['data']), null, $data['pagination']);\n+    }\n+\n+    public function show($id)\n+    {\n+        $data = $this->bookingService->findById($id);\n+        if ($data['error']) {\n+            return $this->apiResponse(422, $data['message']);\n+        }\n+        return $this->apiResponse(200, $data['message'], new BookingResource($data['data']));\n+    }\n+\n+    public function store(BookingCreateRequest $request)\n+    {\n+        $data = $this->bookingService->create($request->all());",
+      "body": "Any reason we’re passing **all** inputs?\r\nWouldn’t `$request->validated()` be safer than `$request->all()`.\r\n\r\nuptade this in store, update and cancel function\r\n",
+      "url": "https://github.com/mitchdesigns-com/gobus-ksa/pull/165#discussion_r2204143985",
+      "in_reply_to": null,
+      "created_at": "2025-07-14T08:10:36Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "Ahmed-Fathy-1",
+      "file": "Modules/Booking/database/migrations/2025_06_21_000001_create_bookings_table.php",
+      "line": 21,
+      "code_context": "@@ -0,0 +1,36 @@\n+<?php\n+\n+use Illuminate\\Database\\Migrations\\Migration;\n+use Illuminate\\Database\\Schema\\Blueprint;\n+use Illuminate\\Support\\Facades\\Schema;\n+\n+return new class extends Migration\n+{\n+    public function up()\n+    {\n+        Schema::create('bookings', function (Blueprint $table) {\n+            $table->id();\n+            $table->foreignId('package_id')->constrained('packages');\n+            $table->foreignId('user_id')->constrained('users');\n+            $table->foreignId('payment_method_id')->constrained('payment_methods');\n+            $table->foreignId('trip_id')->constrained('trips');\n+            $table->decimal('total_amount', 10, 2);\n+            $table->decimal('taxes', 10, 2);\n+            $table->enum('status', ['pending', 'success', 'cancelled', 'in-review', 'declined']);\n+            $table->enum('payment_status', ['pending', 'fully-payed', 'partially-payed']);\n+            $table->integer('number_of_guests');",
+      "body": "NOTE: This value is derived from the selected room type within the hotel attached to the chosen package.\r\n Front‑end will render it in the format “2 Adults, 1 Child”.",
+      "url": "https://github.com/mitchdesigns-com/gobus-ksa/pull/165#discussion_r2204163878",
+      "in_reply_to": null,
+      "created_at": "2025-07-14T08:17:09Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "Ahmed-Fathy-1",
+      "file": "Modules/Booking/app/Http/Requests/Booking/Site/BookingCreateRequest.php",
+      "line": 31,
+      "code_context": "@@ -0,0 +1,75 @@\n+<?php\n+\n+namespace Modules\\Booking\\Http\\Requests\\Booking\\Site;\n+\n+use App\\Http\\Requests\\handlingResponseRequest;\n+\n+class BookingCreateRequest extends handlingResponseRequest\n+{\n+    /**\n+     * Determine if the user is authorized to make this request.\n+     */\n+    public function authorize(): bool\n+    {\n+        return true;\n+    }\n+\n+    /**\n+     * Get the validation rules that apply to the request.\n+     */\n+    public function rules(): array\n+    {\n+        return [\n+            'package_id' => ['required', 'exists:packages,id'],\n+            'trip_id' => ['required', 'exists:trips,id'],\n+            'payment_method_id' => ['required', 'exists:payment_methods,id'],\n+            'total_amount' => ['required', 'numeric', 'min:0'],\n+            'number_of_guests' => ['required', 'integer', 'min:1'],\n+            'discount_amount' => ['nullable', 'numeric', 'min:0'],\n+            'booking_reference' => ['required', 'string', 'unique:bookings,booking_reference'],\n+            'special_requests' => ['nullable', 'string'],\n+            'cancellation_reason' => ['nullable', 'string'],",
+      "body": " Why are we validating `cancellation_reason` and `cancelled_at` during **booking creation**?  These fields only make sense when the booking is later cancelled, so they can probably be omitted here (or handled in a separate “cancel booking” flow).\r\n \r\n'cancellation_reason' => ['nullable', 'string'],\r\n'cancelled_at'        => ['nullable', 'date'],",
+      "url": "https://github.com/mitchdesigns-com/gobus-ksa/pull/165#discussion_r2204187928",
+      "in_reply_to": null,
+      "created_at": "2025-07-14T08:22:01Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "Ahmed-Fathy-1",
+      "file": "Modules/Booking/app/Http/Services/Site/BookingService.php",
+      "line": 73,
+      "code_context": "@@ -0,0 +1,293 @@\n+<?php\n+namespace Modules\\Booking\\Http\\Services\\Site;\n+\n+use Illuminate\\Support\\Str;\n+use Illuminate\\Support\\Facades\\Auth;\n+use Illuminate\\Support\\Facades\\DB;\n+use Illuminate\\Http\\UploadedFile;\n+use Modules\\Booking\\Models\\Booking;\n+use Modules\\Booking\\Models\\BookingDocument;\n+use Modules\\Booking\\Models\\BookingAttachment;\n+use Modules\\Booking\\Http\\Repositories\\Site\\BookingRepository;\n+use Illuminate\\Support\\Facades\\Log;\n+use App\\Http\\Traits\\UploadFileTrait;\n+use Throwable;\n+\n+class BookingService\n+{\n+    use UploadFileTrait;\n+\n+    public function __construct(protected BookingRepository $bookingRepository) {}\n+\n+    public function pagination($request)\n+    {\n+        $conditions = $request->get('conditions', []);\n+        $conditions['user_id'] = Auth::id();\n+\n+        $data = $this->bookingRepository->getAllWithCond(\n+            $conditions,\n+            $request->get('with', []),\n+            (int) $request->get('limit', 15),\n+            (int) $request->get('page', 1),\n+            (int) $request->get('skip', 0),\n+            $request->get('sort')\n+        );\n+\n+        $pagination = [\n+            'total' => $data->total(),\n+            'count' => $data->count(),\n+            'per_page' => $data->perPage(),\n+            'current_page' => $data->currentPage(),\n+            'total_pages' => $data->lastPage(),\n+        ];\n+\n+        $response = [\n+            'data' => $data->items(),\n+            'pagination' => $pagination,\n+            'error' => false,\n+            'message' => __('Booking::booking.messages.success')\n+        ];\n+\n+        return $response;\n+    }\n+\n+    public function findById($id)\n+    {\n+        $data = $this->bookingRepository->findById($id);\n+        if (!$data) {\n+            return [\n+                'error' => true,\n+                'data' => [],\n+                'message' => __('Booking::booking.messages.not_found')\n+            ];\n+        }\n+        return [\n+            'data' => $data,\n+            'error' => false,\n+            'message' => __('Booking::booking.messages.success')\n+        ];\n+    }\n+\n+    public function create(array $data)\n+    {",
+      "body": "Initialize $booking to null so it’s always defined—even if an exception occurs before the booking record is created. This prevents the “Undefined variable $booking” error inside the catch block.",
+      "url": "https://github.com/mitchdesigns-com/gobus-ksa/pull/165#discussion_r2204219058",
+      "in_reply_to": null,
+      "created_at": "2025-07-14T08:35:35Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "Ahmed-Fathy-1",
+      "file": "Modules/Booking/app/Http/Services/Site/BookingService.php",
+      "line": 112,
+      "code_context": "@@ -0,0 +1,293 @@\n+<?php\n+namespace Modules\\Booking\\Http\\Services\\Site;\n+\n+use Illuminate\\Support\\Str;\n+use Illuminate\\Support\\Facades\\Auth;\n+use Illuminate\\Support\\Facades\\DB;\n+use Illuminate\\Http\\UploadedFile;\n+use Modules\\Booking\\Models\\Booking;\n+use Modules\\Booking\\Models\\BookingDocument;\n+use Modules\\Booking\\Models\\BookingAttachment;\n+use Modules\\Booking\\Http\\Repositories\\Site\\BookingRepository;\n+use Illuminate\\Support\\Facades\\Log;\n+use App\\Http\\Traits\\UploadFileTrait;\n+use Throwable;\n+\n+class BookingService\n+{\n+    use UploadFileTrait;\n+\n+    public function __construct(protected BookingRepository $bookingRepository) {}\n+\n+    public function pagination($request)\n+    {\n+        $conditions = $request->get('conditions', []);\n+        $conditions['user_id'] = Auth::id();\n+\n+        $data = $this->bookingRepository->getAllWithCond(\n+            $conditions,\n+            $request->get('with', []),\n+            (int) $request->get('limit', 15),\n+            (int) $request->get('page', 1),\n+            (int) $request->get('skip', 0),\n+            $request->get('sort')\n+        );\n+\n+        $pagination = [\n+            'total' => $data->total(),\n+            'count' => $data->count(),\n+            'per_page' => $data->perPage(),\n+            'current_page' => $data->currentPage(),\n+            'total_pages' => $data->lastPage(),\n+        ];\n+\n+        $response = [\n+            'data' => $data->items(),\n+            'pagination' => $pagination,\n+            'error' => false,\n+            'message' => __('Booking::booking.messages.success')\n+        ];\n+\n+        return $response;\n+    }\n+\n+    public function findById($id)\n+    {\n+        $data = $this->bookingRepository->findById($id);\n+        if (!$data) {\n+            return [\n+                'error' => true,\n+                'data' => [],\n+                'message' => __('Booking::booking.messages.not_found')\n+            ];\n+        }\n+        return [\n+            'data' => $data,\n+            'error' => false,\n+            'message' => __('Booking::booking.messages.success')\n+        ];\n+    }\n+\n+    public function create(array $data)\n+    {\n+        try {\n+            DB::beginTransaction();\n+            $bookingData = array_merge($data, [\n+                'booking_reference' => $data['booking_reference'] ?? $this->generateBookingReference(),\n+                'user_id' => Auth::id(),\n+                'status' => Booking::STATUS_PENDING,\n+                'payment_status' => Booking::PAYMENT_PENDING\n+            ]);\n+            $documents = $data['documents'] ?? [];\n+            $extras = $data['extras'] ?? [];\n+            unset($bookingData['documents'], $bookingData['extras']);\n+\n+            $booking = $this->bookingRepository->create($bookingData);\n+\n+            if (!empty($extras)) {\n+                $booking->extras()->sync($extras);\n+            }\n+\n+            if (!empty($documents)) {\n+                $this->storeDocument($booking, $documents);\n+            }\n+\n+            DB::commit();\n+\n+            $response = [\n+                'data' => $booking,\n+                'error' => false,\n+                'message' => __('Booking::booking.messages.created')\n+            ];\n+            return $response;\n+        } catch (Throwable $e) {\n+            DB::rollBack();\n+            Log::error('Booking creation failed: ' . $e->getMessage(), [\n+                'data' => $data,\n+                'trace' => $e->getTraceAsString()\n+            ]);\n+\n+            $response = [\n+                'data' => $booking,\n+                'error' => false,",
+      "body": "`error` should be **true**, not false, to reflect the failure state.\r\nAnd add `return $response;`",
+      "url": "https://github.com/mitchdesigns-com/gobus-ksa/pull/165#discussion_r2204225673",
+      "in_reply_to": null,
+      "created_at": "2025-07-14T08:37:52Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "Ahmed-Fathy-1",
+      "file": "Modules/Booking/routes/api.php",
+      "line": 25,
+      "code_context": "@@ -0,0 +1,26 @@\n+<?php\n+\n+use Illuminate\\Support\\Facades\\Route;\n+use Modules\\Booking\\Http\\Controllers\\Site\\BookingController;\n+\n+/*\n+ *--------------------------------------------------------------------------\n+ * API Routes\n+ *--------------------------------------------------------------------------\n+ *\n+ * Here is where you can register API routes for your application. These\n+ * routes are loaded by the RouteServiceProvider within a group which\n+ * is assigned the \"api\" middleware group. Enjoy building your API!\n+ *\n+*/\n+\n+Route::prefix('bookings')->group(function () {\n+    Route::middleware(['JwtMiddleware'])->group(function () {\n+        Route::get('/', [BookingController::class, 'pagination']);\n+        Route::put('/{id}', [BookingController::class, 'update']);\n+        Route::delete('/{id}', [BookingController::class, 'destroy']);\n+        Route::post('/{id}/cancel', [BookingController::class, 'cancel']);\n+    });\n+    Route::get('/{id}', [BookingController::class, 'show']);\n+    Route::post('/', [BookingController::class, 'store']);",
+      "body": "Wrap this route in JwtMiddleware so we have an authenticated user_id.",
+      "url": "https://github.com/mitchdesigns-com/gobus-ksa/pull/165#discussion_r2204270981",
+      "in_reply_to": null,
+      "created_at": "2025-07-14T08:54:01Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "Ahmed-Fathy-1",
+      "file": "Modules/Booking/app/Http/Services/Site/BookingService.php",
+      "line": 76,
+      "code_context": "@@ -0,0 +1,293 @@\n+<?php\n+namespace Modules\\Booking\\Http\\Services\\Site;\n+\n+use Illuminate\\Support\\Str;\n+use Illuminate\\Support\\Facades\\Auth;\n+use Illuminate\\Support\\Facades\\DB;\n+use Illuminate\\Http\\UploadedFile;\n+use Modules\\Booking\\Models\\Booking;\n+use Modules\\Booking\\Models\\BookingDocument;\n+use Modules\\Booking\\Models\\BookingAttachment;\n+use Modules\\Booking\\Http\\Repositories\\Site\\BookingRepository;\n+use Illuminate\\Support\\Facades\\Log;\n+use App\\Http\\Traits\\UploadFileTrait;\n+use Throwable;\n+\n+class BookingService\n+{\n+    use UploadFileTrait;\n+\n+    public function __construct(protected BookingRepository $bookingRepository) {}\n+\n+    public function pagination($request)\n+    {\n+        $conditions = $request->get('conditions', []);\n+        $conditions['user_id'] = Auth::id();\n+\n+        $data = $this->bookingRepository->getAllWithCond(\n+            $conditions,\n+            $request->get('with', []),\n+            (int) $request->get('limit', 15),\n+            (int) $request->get('page', 1),\n+            (int) $request->get('skip', 0),\n+            $request->get('sort')\n+        );\n+\n+        $pagination = [\n+            'total' => $data->total(),\n+            'count' => $data->count(),\n+            'per_page' => $data->perPage(),\n+            'current_page' => $data->currentPage(),\n+            'total_pages' => $data->lastPage(),\n+        ];\n+\n+        $response = [\n+            'data' => $data->items(),\n+            'pagination' => $pagination,\n+            'error' => false,\n+            'message' => __('Booking::booking.messages.success')\n+        ];\n+\n+        return $response;\n+    }\n+\n+    public function findById($id)\n+    {\n+        $data = $this->bookingRepository->findById($id);\n+        if (!$data) {\n+            return [\n+                'error' => true,\n+                'data' => [],\n+                'message' => __('Booking::booking.messages.not_found')\n+            ];\n+        }\n+        return [\n+            'data' => $data,\n+            'error' => false,\n+            'message' => __('Booking::booking.messages.success')\n+        ];\n+    }\n+\n+    public function create(array $data)\n+    {\n+        try {\n+            DB::beginTransaction();\n+            $bookingData = array_merge($data, [",
+      "body": "Where are the taxes in this request? I don't see them included.",
+      "url": "https://github.com/mitchdesigns-com/gobus-ksa/pull/165#discussion_r2204286262",
+      "in_reply_to": null,
+      "created_at": "2025-07-14T08:58:41Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "Ahmed-Fathy-1",
+      "file": "Modules/Booking/app/Http/Services/Site/BookingService.php",
+      "line": 92,
+      "code_context": "@@ -0,0 +1,293 @@\n+<?php\n+namespace Modules\\Booking\\Http\\Services\\Site;\n+\n+use Illuminate\\Support\\Str;\n+use Illuminate\\Support\\Facades\\Auth;\n+use Illuminate\\Support\\Facades\\DB;\n+use Illuminate\\Http\\UploadedFile;\n+use Modules\\Booking\\Models\\Booking;\n+use Modules\\Booking\\Models\\BookingDocument;\n+use Modules\\Booking\\Models\\BookingAttachment;\n+use Modules\\Booking\\Http\\Repositories\\Site\\BookingRepository;\n+use Illuminate\\Support\\Facades\\Log;\n+use App\\Http\\Traits\\UploadFileTrait;\n+use Throwable;\n+\n+class BookingService\n+{\n+    use UploadFileTrait;\n+\n+    public function __construct(protected BookingRepository $bookingRepository) {}\n+\n+    public function pagination($request)\n+    {\n+        $conditions = $request->get('conditions', []);\n+        $conditions['user_id'] = Auth::id();\n+\n+        $data = $this->bookingRepository->getAllWithCond(\n+            $conditions,\n+            $request->get('with', []),\n+            (int) $request->get('limit', 15),\n+            (int) $request->get('page', 1),\n+            (int) $request->get('skip', 0),\n+            $request->get('sort')\n+        );\n+\n+        $pagination = [\n+            'total' => $data->total(),\n+            'count' => $data->count(),\n+            'per_page' => $data->perPage(),\n+            'current_page' => $data->currentPage(),\n+            'total_pages' => $data->lastPage(),\n+        ];\n+\n+        $response = [\n+            'data' => $data->items(),\n+            'pagination' => $pagination,\n+            'error' => false,\n+            'message' => __('Booking::booking.messages.success')\n+        ];\n+\n+        return $response;\n+    }\n+\n+    public function findById($id)\n+    {\n+        $data = $this->bookingRepository->findById($id);\n+        if (!$data) {\n+            return [\n+                'error' => true,\n+                'data' => [],\n+                'message' => __('Booking::booking.messages.not_found')\n+            ];\n+        }\n+        return [\n+            'data' => $data,\n+            'error' => false,\n+            'message' => __('Booking::booking.messages.success')\n+        ];\n+    }\n+\n+    public function create(array $data)\n+    {\n+        try {\n+            DB::beginTransaction();\n+            $bookingData = array_merge($data, [\n+                'booking_reference' => $data['booking_reference'] ?? $this->generateBookingReference(),\n+                'user_id' => Auth::id(),\n+                'status' => Booking::STATUS_PENDING,\n+                'payment_status' => Booking::PAYMENT_PENDING\n+            ]);\n+            $documents = $data['documents'] ?? [];\n+            $extras = $data['extras'] ?? [];\n+            unset($bookingData['documents'], $bookingData['extras']);\n+\n+            $booking = $this->bookingRepository->create($bookingData);\n+\n+            if (!empty($extras)) {\n+                $booking->extras()->sync($extras);\n+            }\n+\n+            if (!empty($documents)) {\n+                $this->storeDocument($booking, $documents);",
+      "body": "Loop through each document in the incoming request and store it individually. Passing the whole array at once would treat the collection as a single document,\r\nso we iterate here to handle each document on its own.\r\n",
+      "url": "https://github.com/mitchdesigns-com/gobus-ksa/pull/165#discussion_r2204343999",
+      "in_reply_to": null,
+      "created_at": "2025-07-14T09:25:48Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "Ahmed-Fathy-1",
+      "file": "Modules/Booking/app/Http/Resources/Site/BookingResource.php",
+      "line": 33,
+      "code_context": "@@ -0,0 +1,74 @@\n+<?php\n+\n+namespace Modules\\Booking\\Http\\Resources\\Site;\n+\n+use Illuminate\\Http\\Resources\\Json\\JsonResource;\n+\n+class BookingResource extends JsonResource\n+{\n+    public function toArray($request)\n+    {\n+        return [\n+            'id' => $this->id,\n+            'booking_reference' => $this->booking_reference,\n+            'status' => $this->status,\n+            'payment_status' => $this->payment_status,\n+            'total_amount' => $this->total_amount,\n+            'taxes' => $this->taxes,\n+            'discount_amount' => $this->discount_amount,\n+            'final_amount' => $this->total_amount - $this->discount_amount,\n+            'number_of_guests' => $this->number_of_guests,\n+            'special_requests' => $this->special_requests,\n+            'cancellation_reason' => $this->cancellation_reason,\n+            'cancelled_at' => $this->cancelled_at,\n+            'payment_method_id' => $this->payment_method_id,\n+            'payment_method' => $this->paymentMethod->translations()->first()?->name ?? '',\n+            'created_at' => $this->created_at->format('Y-m-d H:i:s'),\n+            'updated_at' => $this->updated_at->format('Y-m-d H:i:s'),\n+            'dates' => [\n+                'start_date' => optional($this->trip?->start_date)->format('Y-m-d'),\n+                'end_date' => optional($this->trip?->end_date)->format('Y-m-d'),\n+                'nights' => $this->trip && $this->trip->start_date && $this->trip->end_date ? $this->trip->start_date->diffInDays($this->trip->end_date) : null,\n+            ],\n+            'user' => $this->whenLoaded('user', function () {",
+      "body": "`whenLoaded` function  don't working. ",
+      "url": "https://github.com/mitchdesigns-com/gobus-ksa/pull/165#discussion_r2204357587",
+      "in_reply_to": null,
+      "created_at": "2025-07-14T09:31:58Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "Ahmed-Fathy-1",
+      "file": "Modules/Booking/app/Http/Requests/Booking/Site/BookingCreateRequest.php",
+      "line": 26,
+      "code_context": "@@ -0,0 +1,75 @@\n+<?php\n+\n+namespace Modules\\Booking\\Http\\Requests\\Booking\\Site;\n+\n+use App\\Http\\Requests\\handlingResponseRequest;\n+\n+class BookingCreateRequest extends handlingResponseRequest\n+{\n+    /**\n+     * Determine if the user is authorized to make this request.\n+     */\n+    public function authorize(): bool\n+    {\n+        return true;\n+    }\n+\n+    /**\n+     * Get the validation rules that apply to the request.\n+     */\n+    public function rules(): array\n+    {\n+        return [\n+            'package_id' => ['required', 'exists:packages,id'],\n+            'trip_id' => ['required', 'exists:trips,id'],\n+            'payment_method_id' => ['required', 'exists:payment_methods,id'],\n+            'total_amount' => ['required', 'numeric', 'min:0'],",
+      "body": "`total_amount` should not be sent from the front end.\r\nWe need to calculate it ourselves on the backend.",
+      "url": "https://github.com/mitchdesigns-com/gobus-ksa/pull/165#discussion_r2204411843",
+      "in_reply_to": null,
+      "created_at": "2025-07-14T09:53:49Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "yossef-ashraf-MD",
+      "file": "Modules/Booking/database/migrations/2025_06_21_000004_create_booking_attachments_table.php",
+      "line": 17,
+      "code_context": "@@ -0,0 +1,31 @@\n+<?php\n+\n+use Illuminate\\Support\\Facades\\Schema;\n+use Illuminate\\Database\\Schema\\Blueprint;\n+use Modules\\Booking\\Models\\BookingDocument;\n+use Illuminate\\Database\\Migrations\\Migration;\n+use Modules\\Booking\\Models\\BookingAttachment;\n+\n+return new class extends Migration\n+{\n+    public function up()\n+    {\n+        Schema::create('booking_attachments', function (Blueprint $table) {\n+            $table->id();\n+            $table->foreignId('booking_document_id')->constrained('booking_documents')->onDelete('cascade');\n+            $table->string(column: 'name');\n+            $table->string('path');",
+      "body": "Good review, but note: uploadFile() always changes the file name during upload automatically.",
+      "url": "https://github.com/mitchdesigns-com/gobus-ksa/pull/165#discussion_r2204608762",
+      "in_reply_to": 2204087061,
+      "created_at": "2025-07-14T11:09:29Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "yossef-ashraf-MD",
+      "file": "Modules/Booking/routes/admin.php",
+      "line": 1,
+      "code_context": "",
+      "body": "Do you know what a task frame is?",
+      "url": "https://github.com/mitchdesigns-com/gobus-ksa/pull/165#discussion_r2204632079",
+      "in_reply_to": 2204089786,
+      "created_at": "2025-07-14T11:14:11Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "yossef-ashraf-MD",
+      "file": "Modules/Booking/app/Http/Controllers/Site/BookingController.php",
+      "line": 35,
+      "code_context": "@@ -0,0 +1,68 @@\n+<?php\n+\n+namespace Modules\\Booking\\Http\\Controllers\\Site;\n+\n+use Illuminate\\Http\\Request;\n+use App\\Http\\Controllers\\Controller;\n+use Modules\\Booking\\Http\\Services\\Site\\BookingService;\n+use Modules\\Booking\\Http\\Requests\\Booking\\Site\\BookingCancelRequest;\n+use Modules\\Booking\\Http\\Requests\\Booking\\Site\\BookingCreateRequest;\n+use Modules\\Booking\\Http\\Requests\\Booking\\Site\\BookingUpdateRequest;\n+use Modules\\Booking\\Http\\Resources\\Site\\BookingResource;\n+\n+class BookingController extends Controller\n+{\n+    public function __construct(protected BookingService $bookingService) {}\n+\n+    public function pagination(Request $request)\n+    {\n+        $data = $this->bookingService->pagination($request);\n+\n+        return $this->apiResponse(200, $data['message'], BookingResource::collection($data['data']), null, $data['pagination']);\n+    }\n+\n+    public function show($id)\n+    {\n+        $data = $this->bookingService->findById($id);\n+        if ($data['error']) {\n+            return $this->apiResponse(422, $data['message']);\n+        }\n+        return $this->apiResponse(200, $data['message'], new BookingResource($data['data']));\n+    }\n+\n+    public function store(BookingCreateRequest $request)\n+    {\n+        $data = $this->bookingService->create($request->all());",
+      "body": "good review",
+      "url": "https://github.com/mitchdesigns-com/gobus-ksa/pull/165#discussion_r2204635851",
+      "in_reply_to": 2204143985,
+      "created_at": "2025-07-14T11:15:10Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "yossef-ashraf-MD",
+      "file": "Modules/Booking/database/migrations/2025_06_21_000004_create_booking_attachments_table.php",
+      "line": 16,
+      "code_context": "@@ -0,0 +1,31 @@\n+<?php\n+\n+use Illuminate\\Support\\Facades\\Schema;\n+use Illuminate\\Database\\Schema\\Blueprint;\n+use Modules\\Booking\\Models\\BookingDocument;\n+use Illuminate\\Database\\Migrations\\Migration;\n+use Modules\\Booking\\Models\\BookingAttachment;\n+\n+return new class extends Migration\n+{\n+    public function up()\n+    {\n+        Schema::create('booking_attachments', function (Blueprint $table) {\n+            $table->id();\n+            $table->foreignId('booking_document_id')->constrained('booking_documents')->onDelete('cascade');\n+            $table->string(column: 'name');",
+      "body": "good review",
+      "url": "https://github.com/mitchdesigns-com/gobus-ksa/pull/165#discussion_r2204651030",
+      "in_reply_to": 2204085670,
+      "created_at": "2025-07-14T11:20:16Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "yossef-ashraf-MD",
+      "file": "Modules/Booking/database/migrations/2025_06_21_000001_create_bookings_table.php",
+      "line": 21,
+      "code_context": "@@ -0,0 +1,36 @@\n+<?php\n+\n+use Illuminate\\Database\\Migrations\\Migration;\n+use Illuminate\\Database\\Schema\\Blueprint;\n+use Illuminate\\Support\\Facades\\Schema;\n+\n+return new class extends Migration\n+{\n+    public function up()\n+    {\n+        Schema::create('bookings', function (Blueprint $table) {\n+            $table->id();\n+            $table->foreignId('package_id')->constrained('packages');\n+            $table->foreignId('user_id')->constrained('users');\n+            $table->foreignId('payment_method_id')->constrained('payment_methods');\n+            $table->foreignId('trip_id')->constrained('trips');\n+            $table->decimal('total_amount', 10, 2);\n+            $table->decimal('taxes', 10, 2);\n+            $table->enum('status', ['pending', 'success', 'cancelled', 'in-review', 'declined']);\n+            $table->enum('payment_status', ['pending', 'fully-payed', 'partially-payed']);\n+            $table->integer('number_of_guests');",
+      "body": "I can’t understand what you mean.",
+      "url": "https://github.com/mitchdesigns-com/gobus-ksa/pull/165#discussion_r2204656135",
+      "in_reply_to": 2204163878,
+      "created_at": "2025-07-14T11:22:45Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "yossef-ashraf-MD",
+      "file": "Modules/Booking/app/Http/Requests/Booking/Site/BookingCreateRequest.php",
+      "line": 31,
+      "code_context": "@@ -0,0 +1,75 @@\n+<?php\n+\n+namespace Modules\\Booking\\Http\\Requests\\Booking\\Site;\n+\n+use App\\Http\\Requests\\handlingResponseRequest;\n+\n+class BookingCreateRequest extends handlingResponseRequest\n+{\n+    /**\n+     * Determine if the user is authorized to make this request.\n+     */\n+    public function authorize(): bool\n+    {\n+        return true;\n+    }\n+\n+    /**\n+     * Get the validation rules that apply to the request.\n+     */\n+    public function rules(): array\n+    {\n+        return [\n+            'package_id' => ['required', 'exists:packages,id'],\n+            'trip_id' => ['required', 'exists:trips,id'],\n+            'payment_method_id' => ['required', 'exists:payment_methods,id'],\n+            'total_amount' => ['required', 'numeric', 'min:0'],\n+            'number_of_guests' => ['required', 'integer', 'min:1'],\n+            'discount_amount' => ['nullable', 'numeric', 'min:0'],\n+            'booking_reference' => ['required', 'string', 'unique:bookings,booking_reference'],\n+            'special_requests' => ['nullable', 'string'],\n+            'cancellation_reason' => ['nullable', 'string'],",
+      "body": "good review",
+      "url": "https://github.com/mitchdesigns-com/gobus-ksa/pull/165#discussion_r2204674396",
+      "in_reply_to": 2204187928,
+      "created_at": "2025-07-14T11:32:31Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "yossef-ashraf-MD",
+      "file": "Modules/Booking/app/Http/Services/Site/BookingService.php",
+      "line": 73,
+      "code_context": "@@ -0,0 +1,293 @@\n+<?php\n+namespace Modules\\Booking\\Http\\Services\\Site;\n+\n+use Illuminate\\Support\\Str;\n+use Illuminate\\Support\\Facades\\Auth;\n+use Illuminate\\Support\\Facades\\DB;\n+use Illuminate\\Http\\UploadedFile;\n+use Modules\\Booking\\Models\\Booking;\n+use Modules\\Booking\\Models\\BookingDocument;\n+use Modules\\Booking\\Models\\BookingAttachment;\n+use Modules\\Booking\\Http\\Repositories\\Site\\BookingRepository;\n+use Illuminate\\Support\\Facades\\Log;\n+use App\\Http\\Traits\\UploadFileTrait;\n+use Throwable;\n+\n+class BookingService\n+{\n+    use UploadFileTrait;\n+\n+    public function __construct(protected BookingRepository $bookingRepository) {}\n+\n+    public function pagination($request)\n+    {\n+        $conditions = $request->get('conditions', []);\n+        $conditions['user_id'] = Auth::id();\n+\n+        $data = $this->bookingRepository->getAllWithCond(\n+            $conditions,\n+            $request->get('with', []),\n+            (int) $request->get('limit', 15),\n+            (int) $request->get('page', 1),\n+            (int) $request->get('skip', 0),\n+            $request->get('sort')\n+        );\n+\n+        $pagination = [\n+            'total' => $data->total(),\n+            'count' => $data->count(),\n+            'per_page' => $data->perPage(),\n+            'current_page' => $data->currentPage(),\n+            'total_pages' => $data->lastPage(),\n+        ];\n+\n+        $response = [\n+            'data' => $data->items(),\n+            'pagination' => $pagination,\n+            'error' => false,\n+            'message' => __('Booking::booking.messages.success')\n+        ];\n+\n+        return $response;\n+    }\n+\n+    public function findById($id)\n+    {\n+        $data = $this->bookingRepository->findById($id);\n+        if (!$data) {\n+            return [\n+                'error' => true,\n+                'data' => [],\n+                'message' => __('Booking::booking.messages.not_found')\n+            ];\n+        }\n+        return [\n+            'data' => $data,\n+            'error' => false,\n+            'message' => __('Booking::booking.messages.success')\n+        ];\n+    }\n+\n+    public function create(array $data)\n+    {",
+      "body": "What do you mean?\r\n",
+      "url": "https://github.com/mitchdesigns-com/gobus-ksa/pull/165#discussion_r2204680765",
+      "in_reply_to": 2204219058,
+      "created_at": "2025-07-14T11:36:17Z"
+    },
+    {
+      "kind": "pr_conversation_comment",
+      "reviewer": "yossef-ashraf-MD",
+      "body": "@nadermohamed1998 pls check \r\n",
+      "url": "https://github.com/mitchdesigns-com/gobus-ksa/pull/165#issuecomment-3048564832",
+      "created_at": "2025-07-08T11:44:11Z"
+    },
+    {
+      "kind": "pr_conversation_comment",
+      "reviewer": "Ahmed-Fathy-1",
+      "body": " I haven’t reviewed the `update`, `destroy`, or `cancel` Booking, \r\n @yossef-ashraf-MD ",
+      "url": "https://github.com/mitchdesigns-com/gobus-ksa/pull/165#issuecomment-3068656574",
+      "created_at": "2025-07-14T09:39:18Z"
+    },
+    {
+      "kind": "pr_conversation_comment",
+      "reviewer": "yossef-ashraf-MD",
+      "body": "@Ahmed-Fathy-1 @nadermohamed1998 Check again.",
+      "url": "https://github.com/mitchdesigns-com/gobus-ksa/pull/165#issuecomment-3069224169",
+      "created_at": "2025-07-14T12:01:22Z"
+    }
+  ]
+}

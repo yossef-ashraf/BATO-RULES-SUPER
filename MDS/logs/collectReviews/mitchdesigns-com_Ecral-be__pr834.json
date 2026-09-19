@@ -1,0 +1,114 @@
+{
+  "repo": "mitchdesigns-com/Ecral-be",
+  "pr_number": 834,
+  "title": "feat(users): add document expiry validation and status tracking",
+  "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/834",
+  "state": "closed",
+  "author": "yossef-ashraf-MD",
+  "created_at": "2026-01-25T10:10:46Z",
+  "updated_at": "2026-01-26T14:05:07Z",
+  "exported_at": "2026-09-10T09:44:29.065Z",
+  "counts": {
+    "review_summaries": 2,
+    "inline_comments": 7,
+    "conversation_comments": 0
+  },
+  "reviewers": [
+    "nadermohamed1998"
+  ],
+  "comments": [
+    {
+      "kind": "review_summary",
+      "reviewer": "nadermohamed1998",
+      "state": "CHANGES_REQUESTED",
+      "body": "",
+      "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/834#pullrequestreview-3703846446",
+      "submitted_at": "2026-01-25T13:09:05Z"
+    },
+    {
+      "kind": "review_summary",
+      "reviewer": "nadermohamed1998",
+      "state": "CHANGES_REQUESTED",
+      "body": "",
+      "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/834#pullrequestreview-3703954085",
+      "submitted_at": "2026-01-25T15:03:43Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "nadermohamed1998",
+      "file": "Modules/Booking/app/Http/Services/Site/RentalBookingService.php",
+      "line": 131,
+      "code_context": "@@ -128,7 +129,7 @@ public function create($data)\n                 }\n             }\n             $customerDocumentsValid = ($customer->documents->count() >= 2 && !$customer->documents->contains(function ($doc) {",
+      "body": "Recommended to use scope for this condition instead of re-writing the code more than once,\r\nAlso the newly added function isExpired() should be removed and replaced with a new status inside the DB named \"expired\", all the documents must be updated using a cronJob if expiry date has come",
+      "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/834#discussion_r2725500222",
+      "in_reply_to": null,
+      "created_at": "2026-01-25T13:07:29Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "nadermohamed1998",
+      "file": "Modules/Payment/app/Http/Services/Site/MpgsService.php",
+      "line": 297,
+      "code_context": "@@ -295,7 +295,7 @@ public function callback($requestData)\n \n         $customer = $booking->customer;\n         $customerDocumentsValid = ($customer->documents->count() >= 2 && !$customer->documents->contains(function ($doc) {",
+      "body": "Recommended to use scope for this condition instead of re-writing the code more than once,\r\nAlso the newly added function isExpired() should be removed and replaced with a new status inside the DB named \"expired\", all the documents must be updated using a cronJob if expiry date has come",
+      "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/834#discussion_r2725500383",
+      "in_reply_to": null,
+      "created_at": "2026-01-25T13:07:36Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "nadermohamed1998",
+      "file": "Modules/Users/app/Models/Document.php",
+      "line": 33,
+      "code_context": "@@ -20,8 +21,25 @@ class Document extends Model\n         'status',\n     ];\n \n+    protected $casts = [\n+        'expiry_date' => 'date',\n+    ];\n+\n     public function user()\n     {\n         return $this->belongsTo(User::class);\n     }\n+\n+    public function isExpired(): bool",
+      "body": "No need for this function",
+      "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/834#discussion_r2725500543",
+      "in_reply_to": null,
+      "created_at": "2026-01-25T13:07:50Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "nadermohamed1998",
+      "file": "Modules/Users/app/Transformers/DocumentResource.php",
+      "line": 16,
+      "code_context": "@@ -12,6 +13,8 @@ class DocumentResource extends JsonResource\n \n     public function toArray(Request $request): array\n     {\n+        $isExpired = $this->expiry_date && Carbon::parse($this->expiry_date)->isPast();",
+      "body": "update this to check on the status value if equal to \"expired\"",
+      "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/834#discussion_r2725500929",
+      "in_reply_to": null,
+      "created_at": "2026-01-25T13:08:29Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "nadermohamed1998",
+      "file": "app/Models/User.php",
+      "line": 176,
+      "code_context": "@@ -173,6 +173,13 @@ public function getDocumentsStatusAttribute(): string\n             return 'Pending';\n         }\n \n+        $hasExpiredDocument = $this->documents->contains(function ($doc) {",
+      "body": "update this condition to use the new status \"expired\"",
+      "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/834#discussion_r2725501266",
+      "in_reply_to": null,
+      "created_at": "2026-01-25T13:09:01Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "nadermohamed1998",
+      "file": "Modules/Booking/app/Http/Services/Site/RentalBookingService.php",
+      "line": 131,
+      "code_context": "@@ -127,9 +128,7 @@ public function create($data)\n                     }\n                 }\n             }\n-            $customerDocumentsValid = ($customer->documents->count() >= 2 && !$customer->documents->contains(function ($doc) {\n-                return in_array($doc->status, ['rejected', 'not_approved', 'pending']);\n-            }));\n+            $customerDocumentsValid = ($customer->documents->count() >= 2 && !$customer->documents->invalid()->exists());",
+      "body": "⚠️ documents here is an Eloquent collection, so query scopes (invalid()) and exists() won’t work as intended.\r\nUse the relationship query instead:\r\n$customerDocumentsValid =\r\n    ($customer->documents()->count() >= 2 &&\r\n     !$customer->documents()->invalid()->exists());\r\nThis ensures the scope is applied at the DB level and avoids unnecessary loading.",
+      "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/834#discussion_r2725606163",
+      "in_reply_to": null,
+      "created_at": "2026-01-25T15:03:07Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "nadermohamed1998",
+      "file": "Modules/Payment/app/Http/Services/Site/MpgsService.php",
+      "line": 297,
+      "code_context": "@@ -294,9 +294,7 @@ public function callback($requestData)\n         $this->logInfo('Payment Transaction Response For Booking # ' . $booking_id, $payResponse->json());\n \n         $customer = $booking->customer;\n-        $customerDocumentsValid = ($customer->documents->count() >= 2 && !$customer->documents->contains(function ($doc) {\n-            return in_array($doc->status, ['rejected', 'not_approved', 'pending']);\n-        }));\n+        $customerDocumentsValid = ($customer->documents->count() >= 2 && !$customer->documents->invalid()->exists());",
+      "body": "⚠️ documents here is an Eloquent collection, so query scopes (invalid()) and exists() won’t work as intended.\r\nUse the relationship query instead:\r\n$customerDocumentsValid =\r\n    ($customer->documents()->count() >= 2 &&\r\n     !$customer->documents()->invalid()->exists());\r\nThis ensures the scope is applied at the DB level and avoids unnecessary loading.",
+      "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/834#discussion_r2725606263",
+      "in_reply_to": null,
+      "created_at": "2026-01-25T15:03:14Z"
+    }
+  ]
+}

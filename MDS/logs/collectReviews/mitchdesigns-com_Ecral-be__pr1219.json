@@ -1,0 +1,35 @@
+{
+  "repo": "mitchdesigns-com/Ecral-be",
+  "pr_number": 1219,
+  "title": "Remove unused avg_rating field from limousine booking report",
+  "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/1219",
+  "state": "closed",
+  "author": "yossef-ashraf-MD",
+  "created_at": "2026-06-01T12:43:10Z",
+  "updated_at": "2026-06-01T12:53:29Z",
+  "exported_at": "2026-09-10T09:47:10.303Z",
+  "counts": {
+    "review_summaries": 0,
+    "inline_comments": 0,
+    "conversation_comments": 2
+  },
+  "reviewers": [
+    "qodo-code-review[bot]"
+  ],
+  "comments": [
+    {
+      "kind": "pr_conversation_comment",
+      "reviewer": "qodo-code-review[bot]",
+      "body": "<h3>Review Summary by Qodo</h3>\n\nRemove unused avg_rating field from limousine report\n\n<code>🐞 Bug fix</code>\n\n<img src=\"https://www.qodo.ai/wp-content/uploads/2025/11/light-grey-line.svg\" height=\"10%\" alt=\"Grey Divider\">\n\n<h3>Walkthroughs</h3>\n\n<details open>\n<summary>Description</summary>\n\n<br/>\n\n<pre>\n• Remove unused <b><i>avg_rating</i></b> field from limousine booking report\n• Simplify report response by eliminating null field\n• Reduce unnecessary data in API response payload\n</pre>\n</details>\n\n<details>\n<summary>Diagram</summary>\n\n<br/>\n\n```mermaid\nflowchart LR\n  A[\"LimousineBookingReportService\"] -- \"removes null field\" --> B[\"Report Data Transformation\"]\n  B -- \"cleaner response\" --> C[\"API Response\"]\n\n```\n\n</details>\n\n\n\n\n<img src=\"https://www.qodo.ai/wp-content/uploads/2025/11/light-grey-line.svg\" height=\"10%\" alt=\"Grey Divider\">\n\n<h3>File Changes</h3>\n\n<details>\n<summary>1. Modules/Reports/app/Http/Services/LimousineBookingReportService.php\n <code>🐞 Bug fix</code> <code> +0/-1 </code>  </summary>  \n\n<br/>\n\n>Remove null avg_rating field from report mapping\n><pre>\n>• Removed <b><i>&#x27;avg_rating&#x27; =&gt; null</i></b> from the report data mapping\n>• Simplified the report item structure by eliminating unused field\n>• Reduces payload size in API responses\n></pre>\n>\n><a href=\"https://github.com/mitchdesigns-com/Ecral-be/pull/1219/files#diff-e900f97aa25c8c2f5ff393cbd3eda4c4d3dc592a7ad1955989c083a9f278ad8e\"> Modules/Reports/app/Http/Services/LimousineBookingReportService.php\n </a>\n<hr/>\n\n</details>\n\n\n<img src=\"https://www.qodo.ai/wp-content/uploads/2025/11/light-grey-line.svg\" height=\"10%\" alt=\"Grey Divider\">\n\n\n<a href=\"https://www.qodo.ai\"><img src=\"https://www.qodo.ai/wp-content/uploads/2025/03/qodo-logo.svg\" width=\"80\" alt=\"Qodo Logo\"></a>",
+      "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/1219#issuecomment-4592681883",
+      "created_at": "2026-06-01T12:43:21Z"
+    },
+    {
+      "kind": "pr_conversation_comment",
+      "reviewer": "qodo-code-review[bot]",
+      "body": "<h3>Code Review by Qodo</h3>\n\n<code>🐞 Bugs (1)</code>  <code>📘 Rule violations (0)</code>\n\n<img src=\"https://www.qodo.ai/wp-content/uploads/2025/11/light-grey-line.svg\" height=\"10%\" alt=\"Grey Divider\">\n\n<br/>\n\n<img src=\"https://www.qodo.ai/wp-content/uploads/2026/01/review-recommended.png\" height=\"20\" alt=\"Remediation recommended\">\n\n<details>\n<summary>  1.  Breaking response schema <code>🐞 Bug</code> <code>≡ Correctness</code></summary>\n\n<br/>\n\n> <details open>\n><summary>Description</summary>\n><br/>\n>\n><pre>\n><b><i>LimousineBookingReportService::getList()</i></b> no longer includes the <b><i>avg_rating</i></b> key in each list\n>item, and <b><i>LimousineBookingReportController::list()</i></b> returns these items directly in the API\n>response, changing the endpoint’s response schema. Any consumer relying on a fixed item shape (e.g.,\n>strict DTO/deserializer or fixed table columns) will now receive items without this key.\n></pre>\n></details>\n\n> <details open>\n><summary>Code</summary>\n><br/>\n>\n><code>[Modules/Reports/app/Http/Services/LimousineBookingReportService.php[26]](https://github.com/mitchdesigns-com/Ecral-be/pull/1219/files#diff-e900f97aa25c8c2f5ff393cbd3eda4c4d3dc592a7ad1955989c083a9f278ad8eL26-L26)</code>\n></details>\n\n> <details>\n><summary>Evidence</summary>\n><br/>\n>\n><pre>\n>The service defines the exact per-item shape for the list endpoint, and the controller returns that\n>array as the API payload; removing a key from the service mapping therefore removes it from the API\n>response.\n></pre>\n>\n> <code>[Modules/Reports/app/Http/Services/LimousineBookingReportService.php[15-27]](https://github.com/mitchdesigns-com/Ecral-be/blob/703874d2a899f1bece09b4e2c1b4058ddb174fc9/Modules/Reports/app/Http/Services/LimousineBookingReportService.php/#L15-L27)</code>\n> <code>[Modules/Reports/app/Http/Controllers/Admin/LimousineBookingReportController.php[16-22]](https://github.com/mitchdesigns-com/Ecral-be/blob/703874d2a899f1bece09b4e2c1b4058ddb174fc9/Modules/Reports/app/Http/Controllers/Admin/LimousineBookingReportController.php/#L16-L22)</code>\n></details>\n\n> <details>\n><summary>Agent prompt</summary>\n><br/>\n>\n>```\n>The issue below was found during a code review. Follow the provided context and guidance below and implement a solution\n>\n>## Issue description\n>The `/reports/limousine-bookings/list` endpoint response schema changed because the `avg_rating` key was removed from each item. Since the controller returns the service output directly, this is a backward-incompatible API change.\n>\n>## Issue Context\n>Previously, each list item always included `avg_rating` (set to `null`). The PR removes it, so downstream consumers expecting the key may break.\n>\n>## Fix Focus Areas\n>- Modules/Reports/app/Http/Services/LimousineBookingReportService.php[19-26]\n>- Modules/Reports/app/Http/Controllers/Admin/LimousineBookingReportController.php[16-22]\n>\n>## Suggested fix\n>Choose one:\n>1) **Backward compatible**: Add `'avg_rating' => null` back to the list item mapping (and remove it later with a coordinated client update/deprecation).\n>2) **Intentional breaking change**: Introduce an API versioning/deprecation mechanism for this endpoint and update any internal contract/tests/docs accordingly.\n>```\n> <code>ⓘ Copy this prompt and use it to remediate the issue with your preferred AI generation tools</code>\n></details>\n\n<hr/>\n</details>\n\n\n<img src=\"https://www.qodo.ai/wp-content/uploads/2025/11/light-grey-line.svg\" height=\"10%\" alt=\"Grey Divider\">\n\n\n<!-- https://github.com/mitchdesigns-com/Ecral-be/commit/703874d2a899f1bece09b4e2c1b4058ddb174fc9 -->\n\n<a href=\"https://www.qodo.ai\"><img src=\"https://www.qodo.ai/wp-content/uploads/2025/03/qodo-logo.svg\" width=\"80\" alt=\"Qodo Logo\"></a>",
+      "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/1219#issuecomment-4592682051",
+      "created_at": "2026-06-01T12:43:23Z"
+    }
+  ]
+}

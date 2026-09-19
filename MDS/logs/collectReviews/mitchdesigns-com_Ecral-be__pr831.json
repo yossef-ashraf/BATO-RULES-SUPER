@@ -1,0 +1,55 @@
+{
+  "repo": "mitchdesigns-com/Ecral-be",
+  "pr_number": 831,
+  "title": "add `refund_method` as a required validation",
+  "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/831",
+  "state": "closed",
+  "author": "yossef-ashraf-MD",
+  "created_at": "2026-01-22T12:16:30Z",
+  "updated_at": "2026-01-25T12:54:53Z",
+  "exported_at": "2026-09-10T09:44:30.660Z",
+  "counts": {
+    "review_summaries": 0,
+    "inline_comments": 3,
+    "conversation_comments": 0
+  },
+  "reviewers": [
+    "nadermohamed1998",
+    "yossef-ashraf-MD"
+  ],
+  "comments": [
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "nadermohamed1998",
+      "file": "Modules/Booking/app/Http/Requests/CancelBookingRequest.php",
+      "line": 1,
+      "code_context": "",
+      "body": "What is this used for",
+      "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/831#discussion_r2717538368",
+      "in_reply_to": null,
+      "created_at": "2026-01-22T15:57:57Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "yossef-ashraf-MD",
+      "file": "Modules/Booking/app/Http/Requests/CancelBookingRequest.php",
+      "line": 1,
+      "code_context": "",
+      "body": "\"CancelBookingRequest\" use in admins controller and we need complete cancel logic in admin",
+      "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/831#discussion_r2725069110",
+      "in_reply_to": 2717538368,
+      "created_at": "2026-01-25T08:04:13Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "nadermohamed1998",
+      "file": "Modules/Booking/app/Http/Requests/CancelBookingRequest.php",
+      "line": 1,
+      "code_context": "",
+      "body": "Wrong file path! if the file used in the admin APIs it should be inside the Admin directory",
+      "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/831#discussion_r2725487984",
+      "in_reply_to": 2717538368,
+      "created_at": "2026-01-25T12:52:59Z"
+    }
+  ]
+}

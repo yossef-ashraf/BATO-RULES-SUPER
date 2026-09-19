@@ -1,0 +1,29 @@
+{
+  "repo": "mitchdesigns-com/orderbase-core",
+  "pr_number": 1209,
+  "title": "Hotfix/flash sale notification time display issue",
+  "url": "https://github.com/mitchdesigns-com/orderbase-core/pull/1209",
+  "state": "closed",
+  "author": "yossef-ashraf-MD",
+  "created_at": "2025-07-13T07:43:51Z",
+  "updated_at": "2025-07-13T11:19:22Z",
+  "exported_at": "2026-09-10T09:42:24.495Z",
+  "counts": {
+    "review_summaries": 1,
+    "inline_comments": 0,
+    "conversation_comments": 0
+  },
+  "reviewers": [
+    "nadermohamed1998"
+  ],
+  "comments": [
+    {
+      "kind": "review_summary",
+      "reviewer": "nadermohamed1998",
+      "state": "CHANGES_REQUESTED",
+      "body": "When I try to create new flash sale all the fields are disabled",
+      "url": "https://github.com/mitchdesigns-com/orderbase-core/pull/1209#pullrequestreview-3014107671",
+      "submitted_at": "2025-07-13T10:55:23Z"
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "repo": "mitchdesigns-com/Kemetland-Bord",
+  "pr_number": 72,
+  "title": "Feature/register hostaway webhook",
+  "url": "https://github.com/mitchdesigns-com/Kemetland-Bord/pull/72",
+  "state": "closed",
+  "author": "yossef-ashraf-MD",
+  "created_at": "2026-01-28T15:31:00Z",
+  "updated_at": "2026-02-19T09:36:54Z",
+  "exported_at": "2026-09-10T09:44:23.367Z",
+  "counts": {
+    "review_summaries": 1,
+    "inline_comments": 6,
+    "conversation_comments": 0
+  },
+  "reviewers": [
+    "nadermohamed1998",
+    "yossef-ashraf-MD"
+  ],
+  "comments": [
+    {
+      "kind": "review_summary",
+      "reviewer": "nadermohamed1998",
+      "state": "CHANGES_REQUESTED",
+      "body": "",
+      "url": "https://github.com/mitchdesigns-com/Kemetland-Bord/pull/72#pullrequestreview-3809445672",
+      "submitted_at": "2026-02-16T16:18:04Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "nadermohamed1998",
+      "file": "app/Console/Commands/RegisterHostawayWebhook.php",
+      "line": 1,
+      "code_context": "",
+      "body": "There is no need for this command, please remove it",
+      "url": "https://github.com/mitchdesigns-com/Kemetland-Bord/pull/72#discussion_r2813155046",
+      "in_reply_to": null,
+      "created_at": "2026-02-16T16:09:49Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "nadermohamed1998",
+      "file": "app/Jobs/SyncReservationsFromHostawayJob.php",
+      "line": 1,
+      "code_context": "",
+      "body": "There is no need for this file, better to be deleted",
+      "url": "https://github.com/mitchdesigns-com/Kemetland-Bord/pull/72#discussion_r2813179150",
+      "in_reply_to": null,
+      "created_at": "2026-02-16T16:15:44Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "nadermohamed1998",
+      "file": "app/Services/Hostaway/Reservations/SyncReservationToHostawayService.php",
+      "line": 1,
+      "code_context": "",
+      "body": "There is no need for this file",
+      "url": "https://github.com/mitchdesigns-com/Kemetland-Bord/pull/72#discussion_r2813188140",
+      "in_reply_to": null,
+      "created_at": "2026-02-16T16:17:53Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "yossef-ashraf-MD",
+      "file": "app/Console/Commands/RegisterHostawayWebhook.php",
+      "line": 1,
+      "code_context": "",
+      "body": "removed\r\n",
+      "url": "https://github.com/mitchdesigns-com/Kemetland-Bord/pull/72#discussion_r2817366839",
+      "in_reply_to": 2813155046,
+      "created_at": "2026-02-17T14:36:17Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "yossef-ashraf-MD",
+      "file": "app/Jobs/SyncReservationsFromHostawayJob.php",
+      "line": 1,
+      "code_context": "",
+      "body": "removed",
+      "url": "https://github.com/mitchdesigns-com/Kemetland-Bord/pull/72#discussion_r2817393884",
+      "in_reply_to": 2813179150,
+      "created_at": "2026-02-17T14:40:57Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "yossef-ashraf-MD",
+      "file": "app/Services/Hostaway/Reservations/SyncReservationToHostawayService.php",
+      "line": 1,
+      "code_context": "",
+      "body": "This file is very important because it is responsible for syncing reservations with Hostaway.\r\n\r\nIts main function is that once the reservation is confirmed in our system (for example, after a successful payment in the MPGS Callback – POST /api/payment/callback), it sends the reservation data to the Hostaway API to immediately block the dates in the calendar there.\r\n\r\nI removed unnecessary cases such as the update scenario from our side and limited the sync to the actual required cases (reservation confirmation after payment).\r\n",
+      "url": "https://github.com/mitchdesigns-com/Kemetland-Bord/pull/72#discussion_r2817460131",
+      "in_reply_to": 2813188140,
+      "created_at": "2026-02-17T14:52:22Z"
+    }
+  ]
+}

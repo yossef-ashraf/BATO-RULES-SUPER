@@ -1,0 +1,73 @@
+{
+  "repo": "mitchdesigns-com/Kemetland-Bord",
+  "pr_number": 237,
+  "title": "Implement global pricing management and financial tracking for reservations",
+  "url": "https://github.com/mitchdesigns-com/Kemetland-Bord/pull/237",
+  "state": "closed",
+  "author": "yossef-ashraf-MD",
+  "created_at": "2026-03-19T03:49:59Z",
+  "updated_at": "2026-04-15T11:26:50Z",
+  "exported_at": "2026-09-10T09:45:43.951Z",
+  "counts": {
+    "review_summaries": 1,
+    "inline_comments": 2,
+    "conversation_comments": 3
+  },
+  "reviewers": [
+    "nadermohamed1998",
+    "yossef-ashraf-MD"
+  ],
+  "comments": [
+    {
+      "kind": "review_summary",
+      "reviewer": "nadermohamed1998",
+      "state": "CHANGES_REQUESTED",
+      "body": "",
+      "url": "https://github.com/mitchdesigns-com/Kemetland-Bord/pull/237#pullrequestreview-4049264408",
+      "submitted_at": "2026-04-02T09:03:37Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "nadermohamed1998",
+      "file": "app/Http/Controllers/Api/ReservationController.php",
+      "line": 1,
+      "code_context": "",
+      "body": "- There is multiple usage for this line $this->currencyService->convert($extraPersonFee, $propertyCurrency, $selectedCurrency); and it could be called once and used in all the lines\n- Recommended better naming convention for the variables\n- Recommended to implement a one simple line equation to calculate the total_amount\n- Remove any un-wanted variables",
+      "url": "https://github.com/mitchdesigns-com/Kemetland-Bord/pull/237#discussion_r3026753456",
+      "in_reply_to": null,
+      "created_at": "2026-04-02T08:51:17Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "nadermohamed1998",
+      "file": "app/Models/Reservation.php",
+      "line": 1,
+      "code_context": "",
+      "body": "Remove any un-wanted columns that could case unnecessary headache ",
+      "url": "https://github.com/mitchdesigns-com/Kemetland-Bord/pull/237#discussion_r3026756203",
+      "in_reply_to": null,
+      "created_at": "2026-04-02T08:51:52Z"
+    },
+    {
+      "kind": "pr_conversation_comment",
+      "reviewer": "yossef-ashraf-MD",
+      "body": "```\r\n\r\ncurl --location 'https://kemetland-bord-clone-n.test/api/reservations' \\\r\n--header 'Content-Type: application/json' \\\r\n--header 'Accept: application/json' \\\r\n--data-raw '{\r\n    \"property_id\": 468624,\r\n    \"check_in\": \"2026-08-21\",\r\n    \"check_out\": \"2026-08-22\",\r\n    \"guests_count\": 1,\r\n    \"adults\": 1,\r\n    \"children\": 0,\r\n    \"infants\": 0,\r\n    \"guest_name\": \"yoosef ashraf\",\r\n    \"guest_email\": \"youssef.ashraf@mitchdesigns.com\",\r\n    \"guest_phone\": \"01033661929\",\r\n    \"payment_method_id\": 1,\r\n    \"currency\": \"EGP\",\r\n    \"session_id\": \"SESSION0002974399538I19623545E0\"\r\n}'\r\n\r\n\r\n```",
+      "url": "https://github.com/mitchdesigns-com/Kemetland-Bord/pull/237#issuecomment-4087622503",
+      "created_at": "2026-03-19T03:51:04Z"
+    },
+    {
+      "kind": "pr_conversation_comment",
+      "reviewer": "yossef-ashraf-MD",
+      "body": "\r\n## 🔵 Base Pricing (From API)\r\n\r\n### `total_amount`\r\n\r\n* **Source:** `pricing['total_price']` from `calculate-price` API\r\n* **Description:** Final total price of the reservation\r\n* **Formula:**\r\n\r\n  ```\r\n  base + fees + taxes - discounts\r\n  ```\r\n* **Currency:** Converted to the selected currency\r\n\r\n---\r\n\r\n### `sub_total`\r\n\r\n* **Source:** `pricing['subtotal']`\r\n* **Description:** Total amount before taxes\r\n* **Currency:** Converted to selected currency\r\n\r\n---\r\n\r\n### `taxes`\r\n\r\n* **Source:** `pricing['total_taxes']`\r\n* **Description:** Sum of all taxes\r\n* **Currency:** Converted to selected currency\r\n\r\n---\r\n\r\n### `discount`\r\n\r\n* **Source:** `pricing['total_discounts']`\r\n* **Description:** Total discounts applied\r\n* **Currency:** Converted to selected currency\r\n\r\n---\r\n\r\n## 🟡 Markup Details\r\n\r\n### `base_price_before_markup`\r\n\r\n* **Source:** `pricing['base_rate_before_markup']`\r\n* **Description:** Base accommodation price before markup\r\n* **Currency:** Converted to selected currency\r\n\r\n---\r\n\r\n### `markup_percentage`\r\n\r\n* **Source:** `GlobalSetting::getMarkup()`\r\n* **Description:** Markup percentage\r\n* **Currency:** Not converted (percentage)\r\n\r\n---\r\n\r\n### `markup_amount`\r\n\r\n* **Source:** `pricing['markup_amount']`\r\n* **Formula:**\r\n\r\n  ```\r\n  base_price_before_markup × markup_percentage ÷ 100\r\n  ```\r\n* **Currency:** Converted to selected currency\r\n\r\n---\r\n\r\n### `base_price_after_markup`\r\n\r\n* **Source:** `pricing['base_rate_after_markup']`\r\n* **Formula:**\r\n\r\n  ```\r\n  base_price_before_markup + markup_amount\r\n  ```\r\n* **Currency:** Converted to selected currency\r\n\r\n---\r\n\r\n## 🟢 Fees Breakdown\r\n\r\n### `extra_person_fee`\r\n\r\n* **Source:** `pricing['extra_person_fee']`\r\n* **Description:** Extra guest fees\r\n* **Currency:** Converted to selected currency\r\n\r\n---\r\n\r\n### `accommodation_total`\r\n\r\n* **Source:** `pricing['accommodation_total']`\r\n* **Formula:**\r\n\r\n  ```\r\n  base_price_after_markup + extra_person_fee\r\n  ```\r\n* **Currency:** Converted to selected currency\r\n\r\n---\r\n\r\n### `cleaning_fee`\r\n\r\n* **Source:** `pricing['cleaning_fee']`\r\n* **Description:** Cleaning fees\r\n* **Currency:** Converted to selected currency\r\n\r\n---\r\n\r\n### `security_deposit`\r\n\r\n* **Source:** `pricing['security_deposit']`\r\n* **Description:** Security deposit (usually excluded from totals)\r\n* **Currency:** Converted to selected currency\r\n\r\n---\r\n\r\n### `pet_fee`\r\n\r\n* **Source:** `pricing['pet_fee']`\r\n* **Description:** Pet fees\r\n* **Currency:** Converted to selected currency\r\n\r\n---\r\n\r\n### `checkin_fee`\r\n\r\n* **Source:** `pricing['checkin_fee']`\r\n* **Description:** Check-in fees\r\n* **Currency:** Converted to selected currency\r\n\r\n---\r\n\r\n### `other_fees`\r\n\r\n* **Source:** `pricing['other_fees']`\r\n* **Description:** Other miscellaneous fees\r\n* **Currency:** Converted to selected currency\r\n\r\n---\r\n\r\n### `total_fees`\r\n\r\n* **Source:** `pricing['total_fees']`\r\n* **Formula:**\r\n\r\n  ```\r\n  cleaning_fee + checkin_fee + pet_fee + other_fees\r\n  ```\r\n* **Currency:** Converted to selected currency\r\n\r\n---\r\n\r\n## 🔴 Payment Calculations\r\n\r\n### `gross_amount`\r\n\r\n* **Source:** Same as `total_amount`\r\n* **Description:** Total amount paid by the guest\r\n* **Currency:** Selected currency\r\n\r\n---\r\n\r\n### `payment_fees_percentage`\r\n\r\n* **Source:** `GlobalSetting::getPaymentFees()`\r\n* **Description:** Payment processing fee percentage\r\n* **Currency:** Not converted (percentage)\r\n\r\n---\r\n\r\n### `payment_fees_amount`\r\n\r\n* **Source:** Calculated in `ReservationController`\r\n* **Formula:**\r\n\r\n  ```\r\n  gross_amount × payment_fees_percentage ÷ 100\r\n  ```\r\n* **Currency:** Selected currency\r\n\r\n---\r\n\r\n### `net_amount`\r\n\r\n* **Source:** Calculated in `ReservationController`\r\n* **Formula:**\r\n\r\n  ```\r\n  gross_amount - payment_fees_amount\r\n  ```\r\n* **Currency:** Selected currency\r\n\r\n---\r\n\r\n## 🟣 Currency Information\r\n\r\n### `currency`\r\n\r\n* **Source:** Client request or property default\r\n* **Description:** Reservation currency\r\n\r\n---\r\n\r\n### `exchange_rate`\r\n\r\n* **Description:** Conversion rate used between base and selected currency\r\n\r\n---\r\n",
+      "url": "https://github.com/mitchdesigns-com/Kemetland-Bord/pull/237#issuecomment-4087623871",
+      "created_at": "2026-03-19T03:51:17Z"
+    },
+    {
+      "kind": "pr_conversation_comment",
+      "reviewer": "yossef-ashraf-MD",
+      "body": "# Comprehensive Guide to All Fields and Formulas in the Reservation System\r\n\r\n## Table of Contents\r\n\r\n1. Database Fields (Reservations Table)\r\n2. Formulas in CalculatePriceDetailsService\r\n3. Formulas in ReservationController\r\n4. Hostaway Integration\r\n5. Full Practical Example\r\n\r\n---\r\n\r\n## Database Fields\r\n\r\n### 1. User & Property Information\r\n\r\n```sql\r\nuser_id                 -- Customer ID\r\nproperty_id             -- Property ID in local database\r\nhostaway_reservation_id -- Reservation ID in Hostaway (after sync)\r\n```\r\n\r\n### 2. Primary Guest Information\r\n\r\n```sql\r\nprimary_guest_name      -- Main guest name\r\nprimary_guest_email     -- Guest email\r\nprimary_guest_phone     -- Guest phone number\r\n```\r\n\r\n### 3. Reservation Details\r\n\r\n```sql\r\ncheck_in_date           -- Check-in date\r\ncheck_out_date          -- Check-out date\r\nnights                  -- Number of nights = check_out - check_in\r\nguests_count            -- Total guests\r\nadults                  -- Adults count\r\nchildren                -- Children count\r\ninfants                 -- Infants count\r\nguest_notes             -- Guest notes\r\n```\r\n\r\n---\r\n\r\n## Financial Fields\r\n\r\n### Base Price\r\n\r\n```\r\nSource: Hostaway API (with markup applied)\r\n\r\nbase_price = amount_total × (1 + markup_percentage / 100)\r\n```\r\n\r\n### Accommodation Total\r\n\r\n```\r\naccommodation_total = base_price + extra_person_fee\r\n```\r\n\r\n### Extra Person Fee\r\n\r\n```\r\nFee for additional guests beyond allowed number\r\n```\r\n\r\n### Fees\r\n\r\n```\r\ncleaning_fee       -- Cleaning fee\r\nsecurity_deposit   -- Refundable deposit\r\npet_fee            -- Pet fee\r\ncheckin_fee        -- Late check-in fee\r\nother_fees         -- Any additional fees\r\n```\r\n\r\n### Total Fees\r\n\r\n```\r\ntotal_fees = cleaning_fee + security_deposit + pet_fee + checkin_fee + other_fees\r\n```\r\n\r\n### Subtotal\r\n\r\n```\r\nsub_total = accommodation_total + total_fees - discount\r\n```\r\n\r\n### Taxes\r\n\r\n```\r\ntaxes = sub_total × tax_percentage\r\n```\r\n\r\n### Discount\r\n\r\n```\r\nTotal discount (coupon, weekly/monthly discount)\r\n```\r\n\r\n### Total Amount\r\n\r\n```\r\ntotal_amount = sub_total + taxes - discount\r\n```\r\n\r\n### Payment Fees\r\n\r\n```\r\npayment_fees_amount = total_amount × (payment_fees_percentage / 100)\r\n```\r\n\r\n### Net Amount\r\n\r\n```\r\nnet_amount = total_amount - payment_fees_amount\r\n```\r\n\r\n---\r\n\r\n## Currency & Exchange Rate\r\n\r\n```sql\r\ncurrency        -- Selected currency\r\nexchange_rate   -- Conversion rate\r\n```\r\n\r\n```\r\nconverted_amount = original_amount × exchange_rate\r\n```\r\n\r\n---\r\n\r\n## CalculatePriceDetailsService Logic\r\n\r\n1. Call Hostaway API\r\n2. Extract pricing components\r\n3. Apply markup\r\n4. Calculate subtotal\r\n5. Calculate total price\r\n6. Extract fees, taxes, and discounts\r\n\r\n---\r\n\r\n## ReservationController Logic\r\n\r\n1. Get pricing data\r\n2. Detect currency and exchange rate\r\n3. Convert all amounts\r\n4. Calculate total:\r\n\r\n```\r\ntotal_amount = sub_total + taxes - discount\r\n```\r\n\r\n5. Calculate fees and net:\r\n\r\n```\r\npayment_fees = total_amount × %\r\nnet_amount = total_amount - payment_fees\r\n```\r\n\r\n6. Save reservation\r\n\r\n---\r\n\r\n## Hostaway Integration\r\n\r\n### Sent Fields\r\n\r\n* `totalPrice`\r\n* `currency`\r\n* `financeField[]`\r\n\r\n### Notes\r\n\r\n* Discounts are sent as negative values\r\n* Payment fees are negative but NOT included in total\r\n* Total price remains what the customer paid\r\n\r\n---\r\n\r\n## Full Example\r\n\r\n### Input\r\n\r\n```\r\nBase Price: 100 USD/night\r\nNights: 3\r\nMarkup: 10%\r\nCleaning Fee: 50 USD\r\nTaxes: 15%\r\nDiscount: 10 USD\r\nPayment Fees: 3%\r\nExchange Rate: 1 USD = 52 EGP\r\n```\r\n\r\n### Step 1 (USD)\r\n\r\n```\r\namount_total = 300\r\nbase_price = 330\r\nsubtotal = 380\r\ntaxes = 57\r\ntotal = 427 USD\r\n```\r\n\r\n### Step 2 (EGP)\r\n\r\n```\r\nsubtotal = 19,760\r\ntaxes = 2,964\r\ndiscount = 520\r\n\r\ntotal_amount = 22,204 EGP\r\npayment_fees = 666.12\r\nnet_amount = 21,537.88\r\n```\r\n\r\n---\r\n\r\n## Final Result\r\n\r\n```\r\nCustomer pays: 22,204 EGP\r\nPayment fees: 666.12 EGP\r\nNet received: 21,537.88 EGP\r\n```\r\n\r\n---\r\n\r\n## Key Formulas Summary\r\n\r\n```\r\nbase_price = amount_total × (1 + markup/100)\r\nsubtotal = base_price + fees - discount\r\ntotal_amount = subtotal + taxes - discount\r\npayment_fees = total_amount × %\r\nnet_amount = total_amount - payment_fees\r\nconverted_amount = amount × exchange_rate\r\n```\r\n",
+      "url": "https://github.com/mitchdesigns-com/Kemetland-Bord/pull/237#issuecomment-4196310094",
+      "created_at": "2026-04-07T03:39:31Z"
+    }
+  ]
+}

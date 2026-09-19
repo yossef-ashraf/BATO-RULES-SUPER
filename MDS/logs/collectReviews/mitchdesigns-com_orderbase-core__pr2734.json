@@ -1,0 +1,37 @@
+{
+  "repo": "mitchdesigns-com/orderbase-core",
+  "pr_number": 2734,
+  "title": "Feature/add order milestone offers",
+  "url": "https://github.com/mitchdesigns-com/orderbase-core/pull/2734",
+  "state": "closed",
+  "author": "yossef-ashraf-MD",
+  "created_at": "2026-08-13T15:29:56Z",
+  "updated_at": "2026-08-17T12:08:12Z",
+  "exported_at": "2026-09-10T09:48:06.502Z",
+  "counts": {
+    "review_summaries": 1,
+    "inline_comments": 0,
+    "conversation_comments": 1
+  },
+  "reviewers": [
+    "nadermohamed1998",
+    "qodo-code-review[bot]"
+  ],
+  "comments": [
+    {
+      "kind": "review_summary",
+      "reviewer": "nadermohamed1998",
+      "state": "CHANGES_REQUESTED",
+      "body": "- The offers feature will be in OrderBase not only in SaleSucre\n- Each order should have only one active offer in a time\n- Modify the \"order_number\" to be better logic, to accept that the offer could be applied on one order or more than one order (like in the ticket: the same offer should be applied on the first 2 orders)\n- Add a rule that manage either the offer will be applied on the website order OR the Mobile APP orders OR both",
+      "url": "https://github.com/mitchdesigns-com/orderbase-core/pull/2734#pullrequestreview-4945788054",
+      "submitted_at": "2026-08-16T08:32:26Z"
+    },
+    {
+      "kind": "pr_conversation_comment",
+      "reviewer": "qodo-code-review[bot]",
+      "body": "### Qodo reviews are paused for this user.\n\nTroubleshooting steps vary by plan [Learn more →](https://docs.qodo.ai/subscription-plans#what-you%E2%80%99ll-see-when-reviews-are-paused)\n\n\n**On a Teams plan?**\nReviews resume once this user has a paid seat *and* their Git account is linked in Qodo.\n[Link Git account →](https://docs.qodo.ai/subscription-plans#linking-a-git-account)\n\n**Using GitHub Enterprise Server, GitLab Self-Managed, or Bitbucket Data Center?**\nThese require an Enterprise plan - Contact us\n[Contact us →](https://docs.qodo.ai/qodo-support#support)\n",
+      "url": "https://github.com/mitchdesigns-com/orderbase-core/pull/2734#issuecomment-5282472719",
+      "created_at": "2026-08-13T15:30:04Z"
+    }
+  ]
+}

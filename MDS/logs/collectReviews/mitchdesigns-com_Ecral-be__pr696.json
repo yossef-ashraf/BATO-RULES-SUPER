@@ -1,0 +1,28 @@
+{
+  "repo": "mitchdesigns-com/Ecral-be",
+  "pr_number": 696,
+  "title": "handle unpaid status in paid amount calculation",
+  "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/696",
+  "state": "closed",
+  "author": "yossef-ashraf-MD",
+  "created_at": "2025-12-09T09:34:58Z",
+  "updated_at": "2025-12-31T15:09:24Z",
+  "exported_at": "2026-09-10T09:44:18.338Z",
+  "counts": {
+    "review_summaries": 0,
+    "inline_comments": 0,
+    "conversation_comments": 1
+  },
+  "reviewers": [
+    "qodo-code-review[bot]"
+  ],
+  "comments": [
+    {
+      "kind": "pr_conversation_comment",
+      "reviewer": "qodo-code-review[bot]",
+      "body": "## PR Code Suggestions ✨\n\n<!-- 6b764bc -->\n\nExplore these optional code suggestions:\n\n<table><thead><tr><td><strong>Category</strong></td><td align=left><strong>Suggestion&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </strong></td><td align=center><strong>Impact</strong></td></tr><tbody><tr><td rowspan=1>General</td>\n<td>\n\n\n\n<details><summary>Move duplicated logic to a model accessor</summary>\n\n___\n\n**Refactor the duplicated logic for calculating the paid amount by moving it into <br>an accessor on the base booking model. This will centralize the logic, remove <br>duplication, and improve maintainability.**\n\n[Modules/Booking/app/Transformers/Site/SingleLimousineBookingResource.php [21]](https://github.com/mitchdesigns-com/Ecral-be/pull/696/files#diff-f0c17324eaf6df1e6b9173554890c5e456dcbba7b20f2067730f2d8658c2db53R21-R21)\n\n```diff\n-$paidAmount = $this->payment_status === 'not-paid' ? 0 : $this->paymentTransactions->sum('paid_amount');\n+// In your Booking model (or a relevant base model/trait)\n+// It's also recommended to define status constants\n+public const PAYMENT_STATUS_NOT_PAID = 'not-paid';\n \n+public function getCalculatedPaidAmountAttribute(): float\n+{\n+    if ($this->payment_status === self::PAYMENT_STATUS_NOT_PAID) {\n+        return 0.0;\n+    }\n+\n+    return (float) $this->paymentTransactions->sum('paid_amount');\n+}\n+\n+// In SingleLimousineBookingResource.php\n+$paidAmount = $this->calculated_paid_amount;\n+\n```\n\n\n\n`[To ensure code accuracy, apply this suggestion manually]`\n\n\n<details><summary>Suggestion importance[1-10]: 7</summary>\n\n__\n\nWhy: The suggestion correctly identifies duplicated logic introduced in the PR and proposes a valid architectural improvement by moving business logic to a model accessor, which improves maintainability and code structure.\n\n</details></details></td><td align=center>Medium\n\n</td></tr>\n<tr><td align=\"center\" colspan=\"2\">\n\n- [ ] Update <!-- /improve_multi --more_suggestions=true -->\n\n</td><td></td></tr></tbody></table>",
+      "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/696#issuecomment-3631253118",
+      "created_at": "2025-12-09T09:36:44Z"
+    }
+  ]
+}

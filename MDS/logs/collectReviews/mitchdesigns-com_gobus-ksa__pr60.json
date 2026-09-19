@@ -1,0 +1,28 @@
+{
+  "repo": "mitchdesigns-com/gobus-ksa",
+  "pr_number": 60,
+  "title": "feat(models): add translatable attributes to multiple models",
+  "url": "https://github.com/mitchdesigns-com/gobus-ksa/pull/60",
+  "state": "closed",
+  "author": "yossef-ashraf-MD",
+  "created_at": "2025-05-04T08:19:06Z",
+  "updated_at": "2025-05-04T08:22:46Z",
+  "exported_at": "2026-09-10T09:41:50.945Z",
+  "counts": {
+    "review_summaries": 0,
+    "inline_comments": 0,
+    "conversation_comments": 1
+  },
+  "reviewers": [
+    "yossef-ashraf-MD"
+  ],
+  "comments": [
+    {
+      "kind": "pr_conversation_comment",
+      "reviewer": "yossef-ashraf-MD",
+      "body": "![Screenshot 2025-05-04 at 11 19 40 AM](https://github.com/user-attachments/assets/22709029-863c-4220-a4a0-41c49ddecb52)\r\n",
+      "url": "https://github.com/mitchdesigns-com/gobus-ksa/pull/60#issuecomment-2849077003",
+      "created_at": "2025-05-04T08:19:55Z"
+    }
+  ]
+}

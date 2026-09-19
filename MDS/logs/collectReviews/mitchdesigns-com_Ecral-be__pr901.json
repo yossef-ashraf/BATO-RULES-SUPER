@@ -1,0 +1,51 @@
+{
+  "repo": "mitchdesigns-com/Ecral-be",
+  "pr_number": 901,
+  "title": "feat(booking): add email customization to booking confirmation emails",
+  "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/901",
+  "state": "closed",
+  "author": "yossef-ashraf-MD",
+  "created_at": "2026-02-09T11:52:31Z",
+  "updated_at": "2026-02-09T13:16:39Z",
+  "exported_at": "2026-09-10T09:45:31.174Z",
+  "counts": {
+    "review_summaries": 1,
+    "inline_comments": 2,
+    "conversation_comments": 0
+  },
+  "reviewers": [
+    "nadermohamed1998"
+  ],
+  "comments": [
+    {
+      "kind": "review_summary",
+      "reviewer": "nadermohamed1998",
+      "state": "CHANGES_REQUESTED",
+      "body": "",
+      "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/901#pullrequestreview-3772881536",
+      "submitted_at": "2026-02-09T11:55:53Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "nadermohamed1998",
+      "file": "Modules/Booking/app/Http/Services/Admin/LimousineBookingService.php",
+      "line": 1,
+      "code_context": "",
+      "body": "The email should be sent through the queue not instant",
+      "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/901#discussion_r2782226650",
+      "in_reply_to": null,
+      "created_at": "2026-02-09T11:55:45Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "nadermohamed1998",
+      "file": "Modules/Booking/app/Http/Services/Admin/RentalBookingService.php",
+      "line": 1,
+      "code_context": "",
+      "body": "The email should be sent through the queue not instant",
+      "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/901#discussion_r2782226873",
+      "in_reply_to": null,
+      "created_at": "2026-02-09T11:55:49Z"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "repo": "mitchdesigns-com/slae-scure-egp",
+  "pr_number": 69,
+  "title": "feat(ProductResource): enhance ingredient section with multilingual support",
+  "url": "https://github.com/mitchdesigns-com/slae-scure-egp/pull/69",
+  "state": "closed",
+  "author": "yossef-ashraf-MD",
+  "created_at": "2025-06-30T07:54:14Z",
+  "updated_at": "2025-06-30T11:37:52Z",
+  "exported_at": "2026-09-10T09:42:32.168Z",
+  "counts": {
+    "review_summaries": 1,
+    "inline_comments": 0,
+    "conversation_comments": 0
+  },
+  "reviewers": [
+    "nadermohamed1998"
+  ],
+  "comments": [
+    {
+      "kind": "review_summary",
+      "reviewer": "nadermohamed1998",
+      "state": "CHANGES_REQUESTED",
+      "body": "Need the translation to follow the parent translation not to be separated\r\n\r\n![Screenshot 2025-06-30 at 12 10 35 PM](https://github.com/user-attachments/assets/15189752-55cb-450a-9cc1-78718aa1c751)\r\n",
+      "url": "https://github.com/mitchdesigns-com/slae-scure-egp/pull/69#pullrequestreview-2970486748",
+      "submitted_at": "2025-06-30T09:11:04Z"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "repo": "mitchdesigns-com/Ecral-be",
+  "pr_number": 60,
+  "title": "Enhance Landmark validation and resource representation",
+  "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/60",
+  "state": "closed",
+  "author": "yossef-ashraf-MD",
+  "created_at": "2025-07-28T08:56:26Z",
+  "updated_at": "2025-07-28T09:35:15Z",
+  "exported_at": "2026-09-10T09:42:11.765Z",
+  "counts": {
+    "review_summaries": 0,
+    "inline_comments": 2,
+    "conversation_comments": 2
+  },
+  "reviewers": [
+    "nadermohamed1998",
+    "yossef-ashraf-MD",
+    "john0132"
+  ],
+  "comments": [
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "nadermohamed1998",
+      "file": "Modules/Setting/database/migrations/2025_07_27_155727_add_area_id_to_landmarks_table.php",
+      "line": 1,
+      "code_context": "",
+      "body": "Add the new column in the landmarks_table migration file, we still in the development phase don't create new migrations file",
+      "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/60#discussion_r2235463754",
+      "in_reply_to": null,
+      "created_at": "2025-07-28T09:06:20Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "yossef-ashraf-MD",
+      "file": "Modules/Setting/database/migrations/2025_07_27_155727_add_area_id_to_landmarks_table.php",
+      "line": 1,
+      "code_context": "",
+      "body": "Done",
+      "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/60#discussion_r2235501399",
+      "in_reply_to": 2235463754,
+      "created_at": "2025-07-28T09:15:34Z"
+    },
+    {
+      "kind": "pr_conversation_comment",
+      "reviewer": "john0132",
+      "body": "@yossef-ashraf-MD task ticket please ",
+      "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/60#issuecomment-3126298844",
+      "created_at": "2025-07-28T09:13:51Z"
+    },
+    {
+      "kind": "pr_conversation_comment",
+      "reviewer": "yossef-ashraf-MD",
+      "body": "@john0132 No ticket has been created.",
+      "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/60#issuecomment-3126308225",
+      "created_at": "2025-07-28T09:16:18Z"
+    }
+  ]
+}

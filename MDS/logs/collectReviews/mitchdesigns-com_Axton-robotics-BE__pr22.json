@@ -1,0 +1,74 @@
+{
+  "repo": "mitchdesigns-com/Axton-robotics-BE",
+  "pr_number": 22,
+  "title": "Add weight range retrieval endpoint for robotic arm",
+  "url": "https://github.com/mitchdesigns-com/Axton-robotics-BE/pull/22",
+  "state": "closed",
+  "author": "yossef-ashraf-MD",
+  "created_at": "2026-03-30T14:24:45Z",
+  "updated_at": "2026-03-31T09:34:38Z",
+  "exported_at": "2026-09-10T09:45:39.188Z",
+  "counts": {
+    "review_summaries": 1,
+    "inline_comments": 4,
+    "conversation_comments": 0
+  },
+  "reviewers": [
+    "nadermohamed1998",
+    "yossef-ashraf-MD"
+  ],
+  "comments": [
+    {
+      "kind": "review_summary",
+      "reviewer": "nadermohamed1998",
+      "state": "CHANGES_REQUESTED",
+      "body": "",
+      "url": "https://github.com/mitchdesigns-com/Axton-robotics-BE/pull/22#pullrequestreview-4031113523",
+      "submitted_at": "2026-03-30T14:41:23Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "nadermohamed1998",
+      "file": "routes/api.php",
+      "line": 1,
+      "code_context": "",
+      "body": "- remove /machine-arms API\n- rename /machine-arms/weight-range API to be /weight-range",
+      "url": "https://github.com/mitchdesigns-com/Axton-robotics-BE/pull/22#discussion_r3010269494",
+      "in_reply_to": null,
+      "created_at": "2026-03-30T14:41:01Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "nadermohamed1998",
+      "file": "app/Services/Implementation/RoboticArmServiceImplementation.php",
+      "line": 15,
+      "code_context": "@@ -0,0 +1,64 @@\n+<?php\n+\n+namespace Modules\\Axton\\Services\\Implementation;\n+\n+use Modules\\Axton\\Services\\Queries\\RoboticArmQueries;\n+use Illuminate\\Support\\Facades\\Log;\n+\n+class RoboticArmServiceImplementation\n+{\n+    public function __construct(protected RoboticArmQueries $roboticArmQueries)\n+    {\n+    }\n+\n+    public function getAllRoboticArms($request): array\n+    {",
+      "body": "remove this function",
+      "url": "https://github.com/mitchdesigns-com/Axton-robotics-BE/pull/22#discussion_r3010270977",
+      "in_reply_to": null,
+      "created_at": "2026-03-30T14:41:16Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "yossef-ashraf-MD",
+      "file": "routes/api.php",
+      "line": 1,
+      "code_context": "",
+      "body": "done\r\n",
+      "url": "https://github.com/mitchdesigns-com/Axton-robotics-BE/pull/22#discussion_r3010388338",
+      "in_reply_to": 3010269494,
+      "created_at": "2026-03-30T14:59:13Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "yossef-ashraf-MD",
+      "file": "app/Services/Implementation/RoboticArmServiceImplementation.php",
+      "line": 15,
+      "code_context": "@@ -0,0 +1,64 @@\n+<?php\n+\n+namespace Modules\\Axton\\Services\\Implementation;\n+\n+use Modules\\Axton\\Services\\Queries\\RoboticArmQueries;\n+use Illuminate\\Support\\Facades\\Log;\n+\n+class RoboticArmServiceImplementation\n+{\n+    public function __construct(protected RoboticArmQueries $roboticArmQueries)\n+    {\n+    }\n+\n+    public function getAllRoboticArms($request): array\n+    {",
+      "body": "done",
+      "url": "https://github.com/mitchdesigns-com/Axton-robotics-BE/pull/22#discussion_r3010388743",
+      "in_reply_to": 3010270977,
+      "created_at": "2026-03-30T14:59:17Z"
+    }
+  ]
+}

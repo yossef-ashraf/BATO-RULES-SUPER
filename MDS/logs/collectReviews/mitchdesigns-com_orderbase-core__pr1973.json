@@ -1,0 +1,81 @@
+{
+  "repo": "mitchdesigns-com/orderbase-core",
+  "pr_number": 1973,
+  "title": "Consolidate authentication models",
+  "url": "https://github.com/mitchdesigns-com/orderbase-core/pull/1973",
+  "state": "closed",
+  "author": "yossef-ashraf-MD",
+  "created_at": "2026-03-08T12:44:28Z",
+  "updated_at": "2026-03-25T08:48:16Z",
+  "exported_at": "2026-09-10T09:45:56.658Z",
+  "counts": {
+    "review_summaries": 1,
+    "inline_comments": 4,
+    "conversation_comments": 1
+  },
+  "reviewers": [
+    "nadermohamed1998",
+    "yossef-ashraf-MD"
+  ],
+  "comments": [
+    {
+      "kind": "review_summary",
+      "reviewer": "nadermohamed1998",
+      "state": "CHANGES_REQUESTED",
+      "body": "",
+      "url": "https://github.com/mitchdesigns-com/orderbase-core/pull/1973#pullrequestreview-3920896775",
+      "submitted_at": "2026-03-10T09:17:10Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "nadermohamed1998",
+      "file": "app/Models/User.php",
+      "line": 1,
+      "code_context": "",
+      "body": "@yossef-ashraf-MD \nWhat are \"account_type\", \"accept_marketing\" & \"otp_verified_at\" needed for?",
+      "url": "https://github.com/mitchdesigns-com/orderbase-core/pull/1973#discussion_r2910371255",
+      "in_reply_to": null,
+      "created_at": "2026-03-10T09:13:57Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "nadermohamed1998",
+      "file": "database/migrations/2026_03_08_150311_add_columns_to_otp_table.php",
+      "line": 12,
+      "code_context": "@@ -0,0 +1,31 @@\n+<?php\n+\n+use Illuminate\\Database\\Migrations\\Migration;\n+use Illuminate\\Database\\Schema\\Blueprint;\n+use Illuminate\\Support\\Facades\\Schema;\n+\n+return new class extends Migration {\n+    public function up(): void\n+    {\n+        Schema::table('otp', function (Blueprint $table) {\n+            if (!Schema::hasColumn('otp', 'expires_at')) {\n+                $table->timestamp('expires_at')->nullable();",
+      "body": "The current implementation in Titan uses the created_at column to checkout if it's expired or not, so no need for this new column",
+      "url": "https://github.com/mitchdesigns-com/orderbase-core/pull/1973#discussion_r2910375483",
+      "in_reply_to": null,
+      "created_at": "2026-03-10T09:14:51Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "nadermohamed1998",
+      "file": "app/Models/RegisterOTP.php",
+      "line": 15,
+      "code_context": "@@ -3,15 +3,42 @@\n namespace App\\Models;\n \n use Illuminate\\Database\\Eloquent\\Model;\n+use Illuminate\\Database\\Eloquent\\Relations\\BelongsTo;\n \n class RegisterOTP extends Model\n {\n     protected $table = 'otp';\n-    protected $fillable =[\n+\n+    protected $fillable = [\n         'user_id',\n         'otp',\n+        'expires_at',",
+      "body": "@yossef-ashraf-MD No need for the expires_at column",
+      "url": "https://github.com/mitchdesigns-com/orderbase-core/pull/1973#discussion_r2910382512",
+      "in_reply_to": null,
+      "created_at": "2026-03-10T09:16:19Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "nadermohamed1998",
+      "file": "app/Models/RegisterOTP.php",
+      "line": 28,
+      "code_context": "@@ -3,15 +3,42 @@\n namespace App\\Models;\n \n use Illuminate\\Database\\Eloquent\\Model;\n+use Illuminate\\Database\\Eloquent\\Relations\\BelongsTo;\n \n class RegisterOTP extends Model\n {\n     protected $table = 'otp';\n-    protected $fillable =[\n+\n+    protected $fillable = [\n         'user_id',\n         'otp',\n+        'expires_at',\n+        'is_verified',\n+        'attempts',\n+    ];\n+\n+    protected $casts = [\n+        'expires_at' => 'datetime',\n+        'is_verified' => 'boolean',\n     ];\n-    public function user(){\n+\n+    public function user(): BelongsTo\n+    {\n         return $this->belongsTo(User::class);\n     }\n+\n+    public function isExpired(): bool",
+      "body": "@yossef-ashraf-MD This function can use the created_at column instead of the new expired_at column",
+      "url": "https://github.com/mitchdesigns-com/orderbase-core/pull/1973#discussion_r2910386379",
+      "in_reply_to": null,
+      "created_at": "2026-03-10T09:17:05Z"
+    },
+    {
+      "kind": "pr_conversation_comment",
+      "reviewer": "yossef-ashraf-MD",
+      "body": "@nadermohamed1998 All your comments have been fixed. You can review now.",
+      "url": "https://github.com/mitchdesigns-com/orderbase-core/pull/1973#issuecomment-4067994233",
+      "created_at": "2026-03-16T14:17:32Z"
+    }
+  ]
+}

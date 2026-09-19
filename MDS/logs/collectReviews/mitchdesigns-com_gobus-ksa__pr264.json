@@ -1,0 +1,29 @@
+{
+  "repo": "mitchdesigns-com/gobus-ksa",
+  "pr_number": 264,
+  "title": "feat(users): enhance user management with role id and profile image",
+  "url": "https://github.com/mitchdesigns-com/gobus-ksa/pull/264",
+  "state": "closed",
+  "author": "yossef-ashraf-MD",
+  "created_at": "2025-09-09T13:58:17Z",
+  "updated_at": "2025-09-09T14:21:18Z",
+  "exported_at": "2026-09-10T09:43:07.415Z",
+  "counts": {
+    "review_summaries": 1,
+    "inline_comments": 0,
+    "conversation_comments": 0
+  },
+  "reviewers": [
+    "ezzatmakar"
+  ],
+  "comments": [
+    {
+      "kind": "review_summary",
+      "reviewer": "ezzatmakar",
+      "state": "APPROVED",
+      "body": "",
+      "url": "https://github.com/mitchdesigns-com/gobus-ksa/pull/264#pullrequestreview-3201882040",
+      "submitted_at": "2025-09-09T14:21:12Z"
+    }
+  ]
+}

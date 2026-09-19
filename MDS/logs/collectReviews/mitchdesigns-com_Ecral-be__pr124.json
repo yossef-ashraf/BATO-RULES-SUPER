@@ -1,0 +1,40 @@
+{
+  "repo": "mitchdesigns-com/Ecral-be",
+  "pr_number": 124,
+  "title": "fix(BaseRepository): prevent deletion of models with relations",
+  "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/124",
+  "state": "closed",
+  "author": "yossef-ashraf-MD",
+  "created_at": "2025-08-13T14:00:55Z",
+  "updated_at": "2025-08-14T08:08:58Z",
+  "exported_at": "2026-09-10T09:42:40.782Z",
+  "counts": {
+    "review_summaries": 1,
+    "inline_comments": 1,
+    "conversation_comments": 0
+  },
+  "reviewers": [
+    "nadermohamed1998"
+  ],
+  "comments": [
+    {
+      "kind": "review_summary",
+      "reviewer": "nadermohamed1998",
+      "state": "APPROVED",
+      "body": "",
+      "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/124#pullrequestreview-3119471776",
+      "submitted_at": "2025-08-14T08:08:43Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "nadermohamed1998",
+      "file": "app/Http/Abstract/BaseRepository.php",
+      "line": 104,
+      "code_context": "@@ -90,18 +94,48 @@ public function update($id, array $data)\n \n     public function delete($id)\n     {\n-        $record = $this->Model->find($id);\n+            $record = $this->Model->find($id);\n+            if (!$record) {\n+                return null;\n+            }\n+            $relations = $this->getModelRelations($this->Model); \n+            foreach ($relations as $relation) {\n+                if ($record->$relation()->exists() && $relation != 'translations') {\n+                    throw new \\Exception(__('lang.relation_error').\" {$relation}\");",
+      "body": "What will happen when the Exception will be thrown? not all the APIs is in try{}catch{} scope!",
+      "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/124#discussion_r2273602984",
+      "in_reply_to": null,
+      "created_at": "2025-08-13T14:10:50Z"
+    }
+  ]
+}

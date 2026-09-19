@@ -1,0 +1,28 @@
+{
+  "repo": "mitchdesigns-com/AbuAuf-Titan-BE",
+  "pr_number": 64,
+  "title": "Implement OTP-based authentication with email and phone verification",
+  "url": "https://github.com/mitchdesigns-com/AbuAuf-Titan-BE/pull/64",
+  "state": "closed",
+  "author": "yossef-ashraf-MD",
+  "created_at": "2026-08-23T11:27:22Z",
+  "updated_at": "2026-08-24T10:53:35Z",
+  "exported_at": "2026-09-10T09:47:57.778Z",
+  "counts": {
+    "review_summaries": 0,
+    "inline_comments": 0,
+    "conversation_comments": 1
+  },
+  "reviewers": [
+    "nadermohamed1998"
+  ],
+  "comments": [
+    {
+      "kind": "pr_conversation_comment",
+      "reviewer": "nadermohamed1998",
+      "body": "Closed: the feature must be inside the main app not inside the module",
+      "url": "https://github.com/mitchdesigns-com/AbuAuf-Titan-BE/pull/64#issuecomment-5394210451",
+      "created_at": "2026-08-24T10:53:35Z"
+    }
+  ]
+}

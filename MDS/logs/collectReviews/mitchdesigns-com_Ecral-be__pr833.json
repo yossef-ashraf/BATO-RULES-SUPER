@@ -1,0 +1,48 @@
+{
+  "repo": "mitchdesigns-com/Ecral-be",
+  "pr_number": 833,
+  "title": "feat: add limousine_available and rental_available filters to vehicle listing",
+  "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/833",
+  "state": "closed",
+  "author": "yossef-ashraf-MD",
+  "created_at": "2026-01-22T15:20:01Z",
+  "updated_at": "2026-01-22T16:24:38Z",
+  "exported_at": "2026-09-10T09:44:29.662Z",
+  "counts": {
+    "review_summaries": 2,
+    "inline_comments": 1,
+    "conversation_comments": 0
+  },
+  "reviewers": [
+    "nadermohamed1998"
+  ],
+  "comments": [
+    {
+      "kind": "review_summary",
+      "reviewer": "nadermohamed1998",
+      "state": "CHANGES_REQUESTED",
+      "body": "Recommended to use the existing param \"available\" and not to add new params that do the exact same functionality ",
+      "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/833#pullrequestreview-3693070289",
+      "submitted_at": "2026-01-22T15:30:11Z"
+    },
+    {
+      "kind": "review_summary",
+      "reviewer": "nadermohamed1998",
+      "state": "CHANGES_REQUESTED",
+      "body": "",
+      "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/833#pullrequestreview-3693250521",
+      "submitted_at": "2026-01-22T16:02:12Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "nadermohamed1998",
+      "file": "Modules/Vehicles/app/Http/Requests/Vehicle/Admin/AvailableVehiclesRequest.php",
+      "line": 22,
+      "code_context": "@@ -19,7 +19,9 @@ public function rules(): array\n             'vehicle_type_id' => ['required_if:available,rental', 'integer', 'exists:vehicle_types,id'],\n             'page' => ['nullable', 'numeric'],\n             'limit' => ['nullable', 'numeric'],\n-            'conditions' => ['nullable', 'array']\n+            'conditions' => ['nullable', 'array'],",
+      "body": "Send them inside the conditions array ",
+      "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/833#discussion_r2717556600",
+      "in_reply_to": null,
+      "created_at": "2026-01-22T16:02:02Z"
+    }
+  ]
+}

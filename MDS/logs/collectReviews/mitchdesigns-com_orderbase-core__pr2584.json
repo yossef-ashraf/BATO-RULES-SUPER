@@ -1,0 +1,51 @@
+{
+  "repo": "mitchdesigns-com/orderbase-core",
+  "pr_number": 2584,
+  "title": "Implement backup functionality with Google Drive and email notifications",
+  "url": "https://github.com/mitchdesigns-com/orderbase-core/pull/2584",
+  "state": "closed",
+  "author": "yossef-ashraf-MD",
+  "created_at": "2026-07-09T07:40:35Z",
+  "updated_at": "2026-07-22T13:09:21Z",
+  "exported_at": "2026-09-10T09:47:48.413Z",
+  "counts": {
+    "review_summaries": 0,
+    "inline_comments": 2,
+    "conversation_comments": 1
+  },
+  "reviewers": [
+    "nadermohamed1998",
+    "qodo-code-review[bot]"
+  ],
+  "comments": [
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "nadermohamed1998",
+      "file": ".claude/settings.json",
+      "line": 1,
+      "code_context": "",
+      "body": "Remove this file",
+      "url": "https://github.com/mitchdesigns-com/orderbase-core/pull/2584#discussion_r3549804614",
+      "in_reply_to": null,
+      "created_at": "2026-07-09T07:41:04Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "nadermohamed1998",
+      "file": "app/Console/Commands/RunBackup.php",
+      "line": 1,
+      "code_context": "",
+      "body": "Wrong naming convention, recommended to be RunBackupCommand.php",
+      "url": "https://github.com/mitchdesigns-com/orderbase-core/pull/2584#discussion_r3549808639",
+      "in_reply_to": null,
+      "created_at": "2026-07-09T07:41:45Z"
+    },
+    {
+      "kind": "pr_conversation_comment",
+      "reviewer": "qodo-code-review[bot]",
+      "body": "### Qodo reviews are paused for this user.\n\nTroubleshooting steps vary by plan [Learn more →](https://docs.qodo.ai/subscription-plans#what-you%E2%80%99ll-see-when-reviews-are-paused)\n\n\n**On a Teams plan?**\nReviews resume once this user has a paid seat *and* their Git account is linked in Qodo.\n[Link Git account →](https://docs.qodo.ai/subscription-plans#linking-a-git-account)\n\n**Using GitHub Enterprise Server, GitLab Self-Managed, or Bitbucket Data Center?**\nThese require an Enterprise plan - Contact us\n[Contact us →](https://docs.qodo.ai/qodo-support#support)\n",
+      "url": "https://github.com/mitchdesigns-com/orderbase-core/pull/2584#issuecomment-4922774658",
+      "created_at": "2026-07-09T07:40:39Z"
+    }
+  ]
+}

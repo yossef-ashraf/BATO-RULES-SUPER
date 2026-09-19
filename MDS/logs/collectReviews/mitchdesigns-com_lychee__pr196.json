@@ -1,0 +1,29 @@
+{
+  "repo": "mitchdesigns-com/lychee",
+  "pr_number": 196,
+  "title": "Fix SQL injection vulnerability in local pickup branch lookup",
+  "url": "https://github.com/mitchdesigns-com/lychee/pull/196",
+  "state": "closed",
+  "author": "yossef-ashraf-MD",
+  "created_at": "2026-07-12T01:39:25Z",
+  "updated_at": "2026-07-12T09:35:24Z",
+  "exported_at": "2026-09-10T09:47:47.774Z",
+  "counts": {
+    "review_summaries": 1,
+    "inline_comments": 0,
+    "conversation_comments": 0
+  },
+  "reviewers": [
+    "ezzatmakar"
+  ],
+  "comments": [
+    {
+      "kind": "review_summary",
+      "reviewer": "ezzatmakar",
+      "state": "APPROVED",
+      "body": "",
+      "url": "https://github.com/mitchdesigns-com/lychee/pull/196#pullrequestreview-4679799586",
+      "submitted_at": "2026-07-12T09:35:18Z"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "repo": "mitchdesigns-com/Ecral-be",
+  "pr_number": 411,
+  "title": "fix(rental-booking): add office_id filter condition to rental booking pagination",
+  "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/411",
+  "state": "closed",
+  "author": "yossef-ashraf-MD",
+  "created_at": "2025-10-08T13:50:53Z",
+  "updated_at": "2025-10-08T13:52:18Z",
+  "exported_at": "2026-09-10T09:43:31.483Z",
+  "counts": {
+    "review_summaries": 0,
+    "inline_comments": 0,
+    "conversation_comments": 2
+  },
+  "reviewers": [
+    "qodo-code-review[bot]"
+  ],
+  "comments": [
+    {
+      "kind": "pr_conversation_comment",
+      "reviewer": "qodo-code-review[bot]",
+      "body": "## PR Compliance Guide 🔍\n\n\n<!-- https://github.com/mitchdesigns-com/Ecral-be/commit/7551bebc8147b4aa35ad067cfbf6f882760c8129 -->\nBelow is a summary of compliance checks for this PR:<br>\n<table><tbody><tr><td colspan='2'><strong>Security Compliance</strong></td></tr>\n<tr><td>🟢</td><td><details><summary><strong>No security concerns identified</strong></summary>\nNo security vulnerabilities detected by AI analysis. Human verification advised for critical code.\n</details></td></tr>\n<tr><td colspan='2'><strong>Ticket Compliance</strong></td></tr>\n<tr><td>⚪</td><td><details><summary>🎫 <strong>No ticket provided </summary></strong>\n\n\n- [ ] Create ticket/issue <!-- /create_ticket --create_ticket=true -->\n\n</details></td></tr>\n<tr><td colspan='2'><strong>Codebase Duplication Compliance</strong></td></tr>\n<tr><td>⚪</td><td><details><summary><strong>Codebase context is not defined </strong></summary>\n\n\nFollow the <a href='https://qodo-merge-docs.qodo.ai/core-abilities/rag_context_enrichment/'>guide</a> to enable codebase context checks.\n\n</details></td></tr>\n<tr><td colspan='2'><strong>Custom Compliance</strong></td></tr>\n<tr><td>⚪</td><td><details><summary><strong>No custom compliance provided</strong></summary>\n\n\nFollow the <a href='https://qodo-merge-docs.qodo.ai/tools/compliance/'>guide</a> to enable custom compliance check.\n\n</details></td></tr>\n\n<tr><td align=\"center\" colspan=\"2\">\n\n<!-- placeholder --> <!-- /compliance --update_compliance=true -->\n\n</td></tr></tbody></table>\n<details><summary>Compliance status legend</summary>\n🟢 - Fully Compliant<br>\n🟡 - Partial Compliant<br>\n🔴 - Not Compliant<br>\n⚪ - Requires Further Human Verification<br>\n🏷️ - Compliance label<br>\n</details>\n",
+      "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/411#issuecomment-3381650997",
+      "created_at": "2025-10-08T13:51:16Z"
+    },
+    {
+      "kind": "pr_conversation_comment",
+      "reviewer": "qodo-code-review[bot]",
+      "body": "## PR Code Suggestions ✨\n\n<!-- 7551beb -->\n\nExplore these optional code suggestions:\n\n<table><thead><tr><td><strong>Category</strong></td><td align=left><strong>Suggestion&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </strong></td><td align=center><strong>Impact</strong></td></tr><tbody><tr><td rowspan=1>Possible issue</td>\n<td>\n\n\n\n<details><summary>Prevent filter conditions from overwriting</summary>\n\n___\n\n**To prevent filter conditions from overwriting each other, use a unique key like <br><code>$conditions['office_or']</code> for the office filter instead of the generic <br><code>$conditions['or']</code> key, which is also used by the search query filter.**\n\n[Modules/Booking/app/Http/Services/Admin/RentalBookingService.php [57-68]](https://github.com/mitchdesigns-com/Ecral-be/pull/411/files#diff-b7ee227bb29387cc3528b5874e77e08abb72740509906247d3c1d30299f5a8b6R57-R68)\n\n```diff\n if (isset($conditions['office_id'])) {\n     $officeId = $conditions['office_id'];\n     unset($conditions['office_id']);\n     \n-    $conditions['or'] = [\n-        ['pickup_office_id', $officeId],\n-        ['dropoff_office_id', $officeId]\n+    $conditions['office_or'] = [\n+        'pickup_office_id' => $officeId,\n+        'dropoff_office_id' => $officeId\n     ];\n }\n if (isset($conditions['q'])) {\n     $search = '%' . $conditions['q'] . '%';\n     $searchExact = $conditions['q'];\n```\n\n\n- [ ] **Apply / Chat** <!-- /improve --apply_suggestion=0 -->\n\n\n<details><summary>Suggestion importance[1-10]: 8</summary>\n\n__\n\nWhy: The suggestion correctly identifies a significant bug where using the new `office_id` filter concurrently with the existing search filter (`q`) would cause the office filter to be ignored, as both modify the same `or` key in the `$conditions` array.\n\n</details></details></td><td align=center>Medium\n\n</td></tr>\n<tr><td align=\"center\" colspan=\"2\">\n\n- [ ] More <!-- /improve --more_suggestions=true -->\n\n</td><td></td></tr></tbody></table>\n\n",
+      "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/411#issuecomment-3381655104",
+      "created_at": "2025-10-08T13:52:18Z"
+    }
+  ]
+}

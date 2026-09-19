@@ -1,0 +1,35 @@
+{
+  "repo": "mitchdesigns-com/Kemetland-Bord",
+  "pr_number": 103,
+  "title": "refactor(locations): Replace many-to-many display relations with direct foreign keys",
+  "url": "https://github.com/mitchdesigns-com/Kemetland-Bord/pull/103",
+  "state": "closed",
+  "author": "yossef-ashraf-MD",
+  "created_at": "2026-02-09T13:44:41Z",
+  "updated_at": "2026-02-15T09:01:48Z",
+  "exported_at": "2026-09-10T09:45:30.691Z",
+  "counts": {
+    "review_summaries": 0,
+    "inline_comments": 0,
+    "conversation_comments": 2
+  },
+  "reviewers": [
+    "yossef-ashraf-MD"
+  ],
+  "comments": [
+    {
+      "kind": "pr_conversation_comment",
+      "reviewer": "yossef-ashraf-MD",
+      "body": "@nadermohamed1998 \r\nplz run this after merge \r\n\r\n```\r\n\r\n-- 1. Sync States to Display States\r\n-- Insert display states for states that DON'T have a linked display_state_id\r\nINSERT IGNORE INTO display_states (display_name, created_at, updated_at)\r\nSELECT DISTINCT name, NOW(), NOW()\r\nFROM states s\r\nWHERE display_state_id IS NULL\r\nAND name NOT IN (SELECT display_name FROM display_states);\r\n\r\n-- Update display_state_id on states table\r\nUPDATE states s\r\nJOIN display_states ds ON s.name = ds.display_name\r\nSET s.display_state_id = ds.id\r\nWHERE s.display_state_id IS NULL;\r\n\r\n\r\n-- 2. Sync Cities to Display Cities\r\n-- Insert display cities for cities that DON'T have a linked display_city_id\r\nINSERT IGNORE INTO display_cities (display_name, created_at, updated_at)\r\nSELECT DISTINCT name, NOW(), NOW()\r\nFROM cities c\r\nWHERE display_city_id IS NULL\r\nAND name NOT IN (SELECT display_name FROM display_cities);\r\n\r\n-- Update display_city_id on cities table\r\nUPDATE cities c\r\nJOIN display_cities dc ON c.name = dc.display_name\r\nSET c.display_city_id = dc.id\r\nWHERE c.display_city_id IS NULL;\r\n```",
+      "url": "https://github.com/mitchdesigns-com/Kemetland-Bord/pull/103#issuecomment-3885061889",
+      "created_at": "2026-02-11T15:09:12Z"
+    },
+    {
+      "kind": "pr_conversation_comment",
+      "reviewer": "yossef-ashraf-MD",
+      "body": "@nadermohamed1998\r\nGood morning, Nader.\r\nThe “Delete Action” for State and City has been added and is working well.",
+      "url": "https://github.com/mitchdesigns-com/Kemetland-Bord/pull/103#issuecomment-3889806081",
+      "created_at": "2026-02-12T09:42:28Z"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "repo": "mitchdesigns-com/Ecral-be",
+  "pr_number": 1001,
+  "title": "Improve booking extension validation and datetime parsing",
+  "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/1001",
+  "state": "closed",
+  "author": "yossef-ashraf-MD",
+  "created_at": "2026-03-26T13:51:07Z",
+  "updated_at": "2026-03-30T08:59:30Z",
+  "exported_at": "2026-09-10T09:45:41.909Z",
+  "counts": {
+    "review_summaries": 0,
+    "inline_comments": 0,
+    "conversation_comments": 1
+  },
+  "reviewers": [
+    "yossef-ashraf-MD"
+  ],
+  "comments": [
+    {
+      "kind": "pr_conversation_comment",
+      "reviewer": "yossef-ashraf-MD",
+      "body": "<img width=\"550\" height=\"911\" alt=\"image\" src=\"https://github.com/user-attachments/assets/797f1685-e011-4fba-9654-9aa8742c8feb\" />\r\n@nadermohamed1998 ",
+      "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/1001#issuecomment-4135042476",
+      "created_at": "2026-03-26T13:54:30Z"
+    }
+  ]
+}

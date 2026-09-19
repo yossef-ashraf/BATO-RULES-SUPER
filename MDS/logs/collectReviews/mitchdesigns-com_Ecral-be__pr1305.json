@@ -1,0 +1,122 @@
+{
+  "repo": "mitchdesigns-com/Ecral-be",
+  "pr_number": 1305,
+  "title": "Fix authorization issues and improve validation and booking logic",
+  "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/1305",
+  "state": "open",
+  "author": "yossef-ashraf-MD",
+  "created_at": "2026-06-21T11:09:37Z",
+  "updated_at": "2026-06-29T15:22:59Z",
+  "exported_at": "2026-09-10T09:46:53.610Z",
+  "counts": {
+    "review_summaries": 1,
+    "inline_comments": 7,
+    "conversation_comments": 2
+  },
+  "reviewers": [
+    "nadermohamed1998",
+    "qodo-code-review[bot]",
+    "yossef-ashraf-MD"
+  ],
+  "comments": [
+    {
+      "kind": "review_summary",
+      "reviewer": "nadermohamed1998",
+      "state": "CHANGES_REQUESTED",
+      "body": "",
+      "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/1305#pullrequestreview-4590584926",
+      "submitted_at": "2026-06-29T09:49:04Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "nadermohamed1998",
+      "file": "Modules/Booking/app/Http/Services/Admin/MapService.php",
+      "line": 1,
+      "code_context": "",
+      "body": "Using the Latitude and Longitude as he cache key is not the best choice, it could be different for the same place.",
+      "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/1305#discussion_r3490678092",
+      "in_reply_to": null,
+      "created_at": "2026-06-29T09:34:41Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "nadermohamed1998",
+      "file": "Modules/Booking/app/Http/Services/Site/LimousineBookingService.php",
+      "line": 108,
+      "code_context": "@@ -104,6 +104,21 @@ public function create($request)\n \n             $calculatedData = $this->limousineCalculatorService->calculate($request, $distance);\n \n+            $clientTotal = (float) ($paymentAndNotes['total_amount'] ?? 0);\n+            if (abs($clientTotal - (float) $calculatedData['total_amount']) > 0.01) {",
+      "body": "Recommended to simplify the code and use the !== operator directly ",
+      "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/1305#discussion_r3490727308",
+      "in_reply_to": null,
+      "created_at": "2026-06-29T09:42:38Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "nadermohamed1998",
+      "file": "Modules/Booking/app/Http/Services/Site/LimousineBookingService.php",
+      "line": 112,
+      "code_context": "@@ -104,6 +104,21 @@ public function create($request)\n \n             $calculatedData = $this->limousineCalculatorService->calculate($request, $distance);\n \n+            $clientTotal = (float) ($paymentAndNotes['total_amount'] ?? 0);\n+            if (abs($clientTotal - (float) $calculatedData['total_amount']) > 0.01) {\n+                return ['data' => null, 'error' => true, 'message' => __('Booking::LimousineBooking.total_amount_mismatch')];\n+            }\n+            $paidAmount = (float) ($paymentAndNotes['paid_amount'] ?? 0);\n+            $serverTotal = (float) $calculatedData['total_amount'];",
+      "body": "Bad naming convention ",
+      "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/1305#discussion_r3490741207",
+      "in_reply_to": null,
+      "created_at": "2026-06-29T09:44:51Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "nadermohamed1998",
+      "file": "Modules/Booking/app/Http/Services/Site/LimousineBookingService.php",
+      "line": 107,
+      "code_context": "@@ -104,6 +104,21 @@ public function create($request)\n \n             $calculatedData = $this->limousineCalculatorService->calculate($request, $distance);\n \n+            $clientTotal = (float) ($paymentAndNotes['total_amount'] ?? 0);",
+      "body": "Setting a default value for variables that MUST has values could lead into a disaster ",
+      "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/1305#discussion_r3490746457",
+      "in_reply_to": null,
+      "created_at": "2026-06-29T09:45:34Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "nadermohamed1998",
+      "file": "Modules/Booking/app/Http/Services/Site/LimousineBookingService.php",
+      "line": 113,
+      "code_context": "@@ -104,6 +104,21 @@ public function create($request)\n \n             $calculatedData = $this->limousineCalculatorService->calculate($request, $distance);\n \n+            $clientTotal = (float) ($paymentAndNotes['total_amount'] ?? 0);\n+            if (abs($clientTotal - (float) $calculatedData['total_amount']) > 0.01) {\n+                return ['data' => null, 'error' => true, 'message' => __('Booking::LimousineBooking.total_amount_mismatch')];\n+            }\n+            $paidAmount = (float) ($paymentAndNotes['paid_amount'] ?? 0);\n+            $serverTotal = (float) $calculatedData['total_amount'];\n+            $computedPaymentStatus = $paidAmount <= 0",
+      "body": "Need to re-check this logic and make sure that it's suitable with the available conditions in the website. (not to handle conditions that should not happen like $paidAmount <= 0)",
+      "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/1305#discussion_r3490762420",
+      "in_reply_to": null,
+      "created_at": "2026-06-29T09:47:45Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "nadermohamed1998",
+      "file": "Modules/Booking/app/Http/Services/Site/LimousineBookingService.php",
+      "line": 224,
+      "code_context": "@@ -204,6 +219,12 @@ public function update($id, $request)\n             $oldPaymentStatus = $booking->payment_status;\n             $oldTotalAmount = $booking->total_amount;\n             $calculatedDataForUpdateBooking = $this->limousineCalculatorService->calculate($request, $distance);\n+\n+            $clientTotal = (float) ($paymentAndNotes['total_amount'] ?? 0);\n+            if (abs($clientTotal - (float) $calculatedDataForUpdateBooking['total_amount']) > 0.01) {",
+      "body": "Recommended to simplify the code and use the !== operator directly",
+      "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/1305#discussion_r3490767549",
+      "in_reply_to": null,
+      "created_at": "2026-06-29T09:48:28Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "nadermohamed1998",
+      "file": "Modules/Booking/app/Http/Services/Site/RentalBookingService.php",
+      "line": 1,
+      "code_context": "",
+      "body": "Same comments in the Limo Class",
+      "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/1305#discussion_r3490770124",
+      "in_reply_to": null,
+      "created_at": "2026-06-29T09:48:49Z"
+    },
+    {
+      "kind": "pr_conversation_comment",
+      "reviewer": "qodo-code-review[bot]",
+      "body": "### Qodo reviews are paused for this user.\n\nTroubleshooting steps vary by plan [Learn more →](https://docs.qodo.ai/subscription-plans#what-you%E2%80%99ll-see-when-reviews-are-paused)\n\n\n**On a Teams plan?**\nReviews resume once this user has a paid seat *and* their Git account is linked in Qodo.\n[Link Git account →](https://docs.qodo.ai/subscription-plans#linking-a-git-account)\n\n**Using GitHub Enterprise Server, GitLab Self-Managed, or Bitbucket Data Center?**\nThese require an Enterprise plan - Contact us\n[Contact us →](https://docs.qodo.ai/qodo-support#support)\n",
+      "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/1305#issuecomment-4761752584",
+      "created_at": "2026-06-21T11:09:41Z"
+    },
+    {
+      "kind": "pr_conversation_comment",
+      "reviewer": "yossef-ashraf-MD",
+      "body": "@nadermohamed1998 Done\r\n",
+      "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/1305#issuecomment-4834182984",
+      "created_at": "2026-06-29T15:22:59Z"
+    }
+  ]
+}

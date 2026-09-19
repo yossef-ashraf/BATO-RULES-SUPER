@@ -1,0 +1,35 @@
+{
+  "repo": "mitchdesigns-com/exception",
+  "pr_number": 157,
+  "title": "feat(mobile-app): Add payment callback API endpoint for mobile app payments",
+  "url": "https://github.com/mitchdesigns-com/exception/pull/157",
+  "state": "closed",
+  "author": "yossef-ashraf-MD",
+  "created_at": "2025-12-30T10:56:38Z",
+  "updated_at": "2025-12-30T11:47:23Z",
+  "exported_at": "2026-09-10T09:44:08.467Z",
+  "counts": {
+    "review_summaries": 0,
+    "inline_comments": 0,
+    "conversation_comments": 2
+  },
+  "reviewers": [
+    "yossef-ashraf-MD"
+  ],
+  "comments": [
+    {
+      "kind": "pr_conversation_comment",
+      "reviewer": "yossef-ashraf-MD",
+      "body": "@nadermohamed1998 \r\n\r\n```\r\n\r\ncurl -X POST https://yoursite.com/wp-json/api/v2/payment/callback \\\r\n  -H \"Content-Type: application/json\" \\\r\n  -d '{\r\n    \"order_id\": \"RESERVATION_123_241230120000\",\r\n    \"result\": \"SUCCESS\",\r\n    \"amount\": 250.00,\r\n    \"currency\": \"EGP\",\r\n    \"response\": {\r\n        \"gatewayCode\": \"APPROVED\",\r\n        \"acquirerCode\": \"00\",\r\n        \"acquirerMessage\": \"Approved\"\r\n    },\r\n    \"sourceOfFunds\": {\r\n        \"provided\": {\r\n            \"card\": {\r\n                \"brand\": \"MASTERCARD\",\r\n                \"number\": \"511111xxxxxx1118\",\r\n                \"expiry\": {\r\n                    \"month\": \"1\",\r\n                    \"year\": \"39\"\r\n                },\r\n                \"fundingMethod\": \"DEBIT\"\r\n            }\r\n        },\r\n        \"type\": \"CARD\"\r\n    },\r\n    \"transaction\": [{\r\n        \"transaction\": {\r\n            \"id\": \"TRX_123_241230120000\",\r\n            \"authorizationCode\": \"155188\"\r\n        },\r\n        \"response\": {\r\n            \"gatewayCode\": \"APPROVED\",\r\n            \"acquirerCode\": \"00\"\r\n        }\r\n    }]\r\n}'\r\n\r\n```",
+      "url": "https://github.com/mitchdesigns-com/exception/pull/157#issuecomment-3699010354",
+      "created_at": "2025-12-30T10:57:00Z"
+    },
+    {
+      "kind": "pr_conversation_comment",
+      "reviewer": "yossef-ashraf-MD",
+      "body": "<img width=\"1011\" height=\"988\" alt=\"image\" src=\"https://github.com/user-attachments/assets/d137f3aa-f8ff-4a5a-975a-dd1f5cb75fae\" />\r\n",
+      "url": "https://github.com/mitchdesigns-com/exception/pull/157#issuecomment-3699106562",
+      "created_at": "2025-12-30T11:43:53Z"
+    }
+  ]
+}

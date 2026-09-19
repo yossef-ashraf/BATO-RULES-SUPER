@@ -1,0 +1,28 @@
+{
+  "repo": "mitchdesigns-com/Kemetland-Bord",
+  "pr_number": 136,
+  "title": "Fix Map Markers",
+  "url": "https://github.com/mitchdesigns-com/Kemetland-Bord/pull/136",
+  "state": "closed",
+  "author": "yossef-ashraf-MD",
+  "created_at": "2026-02-17T10:16:49Z",
+  "updated_at": "2026-02-17T10:20:06Z",
+  "exported_at": "2026-09-10T09:45:21.452Z",
+  "counts": {
+    "review_summaries": 0,
+    "inline_comments": 0,
+    "conversation_comments": 1
+  },
+  "reviewers": [
+    "yossef-ashraf-MD"
+  ],
+  "comments": [
+    {
+      "kind": "pr_conversation_comment",
+      "reviewer": "yossef-ashraf-MD",
+      "body": "<img width=\"516\" height=\"350\" alt=\"image\" src=\"https://github.com/user-attachments/assets/5c9da713-d9df-441e-a136-41fe9747da6a\" />\r\n",
+      "url": "https://github.com/mitchdesigns-com/Kemetland-Bord/pull/136#issuecomment-3913662615",
+      "created_at": "2026-02-17T10:17:14Z"
+    }
+  ]
+}

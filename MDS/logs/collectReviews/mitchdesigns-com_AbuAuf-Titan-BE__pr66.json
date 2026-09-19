@@ -1,0 +1,95 @@
+{
+  "repo": "mitchdesigns-com/AbuAuf-Titan-BE",
+  "pr_number": 66,
+  "title": "Add new ERP configuration settings",
+  "url": "https://github.com/mitchdesigns-com/AbuAuf-Titan-BE/pull/66",
+  "state": "closed",
+  "author": "yossef-ashraf-MD",
+  "created_at": "2026-08-30T14:31:36Z",
+  "updated_at": "2026-08-30T15:43:24Z",
+  "exported_at": "2026-09-10T09:47:53.274Z",
+  "counts": {
+    "review_summaries": 1,
+    "inline_comments": 6,
+    "conversation_comments": 0
+  },
+  "reviewers": [
+    "nadermohamed1998"
+  ],
+  "comments": [
+    {
+      "kind": "review_summary",
+      "reviewer": "nadermohamed1998",
+      "state": "CHANGES_REQUESTED",
+      "body": "",
+      "url": "https://github.com/mitchdesigns-com/AbuAuf-Titan-BE/pull/66#pullrequestreview-5061119369",
+      "submitted_at": "2026-08-30T15:08:16Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "nadermohamed1998",
+      "file": "app/Jobs/SyncOrderStatusToErpJob.php",
+      "line": 1,
+      "code_context": "",
+      "body": "No need for this extra condition, or this new extra column \"erp_last_synced_status\"",
+      "url": "https://github.com/mitchdesigns-com/AbuAuf-Titan-BE/pull/66#discussion_r3889681046",
+      "in_reply_to": null,
+      "created_at": "2026-08-30T14:50:41Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "nadermohamed1998",
+      "file": "app/Services/Implementation/Erp/CategoryServiceImplementation.php",
+      "line": 1,
+      "code_context": "",
+      "body": "Code is not readable at all!",
+      "url": "https://github.com/mitchdesigns-com/AbuAuf-Titan-BE/pull/66#discussion_r3889685464",
+      "in_reply_to": null,
+      "created_at": "2026-08-30T14:52:36Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "nadermohamed1998",
+      "file": "app/Services/Implementation/Erp/OrderServiceImplementation.php",
+      "line": 1,
+      "code_context": "",
+      "body": "- Used design pattern was broken! please use the repo class when dealing with the DB transactions like \n$order = Order::where(function ($query) use ($orderNo) { ....\n- No need for the try{} catch(){} snippet in the function, we already have formValidationClass!\n- Replace the order number param to accept the order ID \n- No need for this column in the DB \"erp_last_synced_status\"",
+      "url": "https://github.com/mitchdesigns-com/AbuAuf-Titan-BE/pull/66#discussion_r3889707654",
+      "in_reply_to": null,
+      "created_at": "2026-08-30T15:02:28Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "nadermohamed1998",
+      "file": "routes/erp.php",
+      "line": 33,
+      "code_context": "@@ -42,13 +28,15 @@\n         Route::group(['prefix' => 'inventory'], function () {\n             Route::put('/', [InventoryController::class, 'update']);\n         });\n+\n+        Route::group(['prefix' => 'orders'], function () {\n+            Route::post('status', [OrderController::class, 'updateStatus']);",
+      "body": "Update this API to be PUT and accept the ID as a url param not in the request body",
+      "url": "https://github.com/mitchdesigns-com/AbuAuf-Titan-BE/pull/66#discussion_r3889709643",
+      "in_reply_to": null,
+      "created_at": "2026-08-30T15:03:22Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "nadermohamed1998",
+      "file": "Services/Implementation/Erp/ProductServiceImplementation.php",
+      "line": 1,
+      "code_context": "",
+      "body": "Please keep the old implementation for updating the product data",
+      "url": "https://github.com/mitchdesigns-com/AbuAuf-Titan-BE/pull/66#discussion_r3889719713",
+      "in_reply_to": null,
+      "created_at": "2026-08-30T15:07:50Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "nadermohamed1998",
+      "file": "app/Http/Requests/Erp/UpdateProductRequest.php",
+      "line": 1,
+      "code_context": "",
+      "body": "name, prices fields are required",
+      "url": "https://github.com/mitchdesigns-com/AbuAuf-Titan-BE/pull/66#discussion_r3889720451",
+      "in_reply_to": null,
+      "created_at": "2026-08-30T15:08:12Z"
+    }
+  ]
+}

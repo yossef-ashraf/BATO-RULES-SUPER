@@ -1,0 +1,32 @@
+{
+  "repo": "mitchdesigns-com/orderbase-core",
+  "pr_number": 785,
+  "title": "Feature/notify",
+  "url": "https://github.com/mitchdesigns-com/orderbase-core/pull/785",
+  "state": "closed",
+  "author": "yossef-ashraf-MD",
+  "created_at": "2025-04-28T15:40:00Z",
+  "updated_at": "2025-04-28T16:15:41Z",
+  "exported_at": "2026-09-10T09:41:28.491Z",
+  "counts": {
+    "review_summaries": 0,
+    "inline_comments": 1,
+    "conversation_comments": 0
+  },
+  "reviewers": [
+    "ezzatmakar"
+  ],
+  "comments": [
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "ezzatmakar",
+      "file": "routes/api.php",
+      "line": 243,
+      "code_context": "@@ -234,6 +234,8 @@\n         Route::post('/register/otp/verify', [MobileAuthController::class, 'verifyOTP']);\n         Route::post('login', [MobileAuthController::class, 'login']);\n         Route::post('/register/otp/resend', [MobileAuthController::class, 'resendOTP']);\n+        Route::post('/devices-token', [MobileAuthController::class, 'updateDevicesToken']);",
+      "body": "Remove this space @yossef-ashraf-MD ",
+      "url": "https://github.com/mitchdesigns-com/orderbase-core/pull/785#discussion_r2064031132",
+      "in_reply_to": null,
+      "created_at": "2025-04-28T16:15:35Z"
+    }
+  ]
+}

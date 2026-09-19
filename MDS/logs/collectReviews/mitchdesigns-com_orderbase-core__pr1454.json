@@ -1,0 +1,84 @@
+{
+  "repo": "mitchdesigns-com/orderbase-core",
+  "pr_number": 1454,
+  "title": "feat(coupon): add requires_login field to coupon system",
+  "url": "https://github.com/mitchdesigns-com/orderbase-core/pull/1454",
+  "state": "closed",
+  "author": "yossef-ashraf-MD",
+  "created_at": "2025-09-22T15:15:41Z",
+  "updated_at": "2025-09-23T17:01:13Z",
+  "exported_at": "2026-09-10T09:42:55.051Z",
+  "counts": {
+    "review_summaries": 1,
+    "inline_comments": 5,
+    "conversation_comments": 0
+  },
+  "reviewers": [
+    "nadermohamed1998"
+  ],
+  "comments": [
+    {
+      "kind": "review_summary",
+      "reviewer": "nadermohamed1998",
+      "state": "CHANGES_REQUESTED",
+      "body": "",
+      "url": "https://github.com/mitchdesigns-com/orderbase-core/pull/1454#pullrequestreview-3253673221",
+      "submitted_at": "2025-09-22T15:55:26Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "nadermohamed1998",
+      "file": "app/Services/Implementation/CouponServiceImplementation.php",
+      "line": 19,
+      "code_context": "@@ -10,12 +10,14 @@ public function __construct(protected CouponQueries $couponQueries) {}\n \n     public function getCouponByCode($code)\n     {\n-        $coupon = $this->couponQueries->getCouponByCode($code);\n+        $user = auth()->user();\n+        $isUserRegistered = $user && $user->role === 'registered';\n+        $coupon = $this->couponQueries->getCouponByCode($code, $isUserRegistered);        \n         if (!$coupon) {\n             return [\n-                'error' => false,\n-                'message' => __('data_retrieved_successfully'),\n-                'data' => $coupon\n+                'error' => true,\n+                'message' => $isUserRegistered ? 'Coupon not found' : 'Coupon not found or requires login',",
+      "body": "Please use the translation function ",
+      "url": "https://github.com/mitchdesigns-com/orderbase-core/pull/1454#discussion_r2369112381",
+      "in_reply_to": null,
+      "created_at": "2025-09-22T15:48:59Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "nadermohamed1998",
+      "file": "app/Services/Implementation/CouponServiceImplementation.php",
+      "line": 14,
+      "code_context": "@@ -10,12 +10,14 @@ public function __construct(protected CouponQueries $couponQueries) {}\n \n     public function getCouponByCode($code)\n     {\n-        $coupon = $this->couponQueries->getCouponByCode($code);\n+        $user = auth()->user();\n+        $isUserRegistered = $user && $user->role === 'registered';",
+      "body": "Please re-check the logic here to use the $user->role",
+      "url": "https://github.com/mitchdesigns-com/orderbase-core/pull/1454#discussion_r2369132882",
+      "in_reply_to": null,
+      "created_at": "2025-09-22T15:53:25Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "nadermohamed1998",
+      "file": "app/Services/Implementation/Mobile/CartItemServiceImplementation.php",
+      "line": 66,
+      "code_context": "@@ -63,9 +63,10 @@ public function calculateCart($request)\n         }\n \n         if ($couponCode) {\n-            $coupon = $this->couponQueries->getCouponByCode($couponCode);\n+            $isUserRegistered = $user && $user->role === 'registered';",
+      "body": "please re-check for this logic of using the $user->role == registered, it's not right",
+      "url": "https://github.com/mitchdesigns-com/orderbase-core/pull/1454#discussion_r2369136264",
+      "in_reply_to": null,
+      "created_at": "2025-09-22T15:54:06Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "nadermohamed1998",
+      "file": "app/Services/Implementation/Mobile/UserServiceImplementation.php",
+      "line": 98,
+      "code_context": "@@ -95,7 +95,8 @@ public function getUserCoupons($request)\n         $user = Auth::user();\n         $now = now()->format('Y-m-d H:i:s');\n         $status = $request->get('status') ?? null;\n-        $userCoupons = $this->couponQueries->getUserCoupons();\n+        $isUserRegistered = $user && $user->role === 'registered';",
+      "body": "here too\r\n",
+      "url": "https://github.com/mitchdesigns-com/orderbase-core/pull/1454#discussion_r2369137950",
+      "in_reply_to": null,
+      "created_at": "2025-09-22T15:54:22Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "nadermohamed1998",
+      "file": "app/Services/Queries/CouponQueries.php",
+      "line": 1,
+      "code_context": "",
+      "body": "excluding the coupons of user is logged in is not the task purpose ",
+      "url": "https://github.com/mitchdesigns-com/orderbase-core/pull/1454#discussion_r2369143577",
+      "in_reply_to": null,
+      "created_at": "2025-09-22T15:55:16Z"
+    }
+  ]
+}

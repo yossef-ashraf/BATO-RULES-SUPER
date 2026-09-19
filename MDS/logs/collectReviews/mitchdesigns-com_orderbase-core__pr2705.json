@@ -1,0 +1,29 @@
+{
+  "repo": "mitchdesigns-com/orderbase-core",
+  "pr_number": 2705,
+  "title": "Refactor address_info validation and normalization for orders",
+  "url": "https://github.com/mitchdesigns-com/orderbase-core/pull/2705",
+  "state": "closed",
+  "author": "yossef-ashraf-MD",
+  "created_at": "2026-08-03T10:13:17Z",
+  "updated_at": "2026-08-03T10:16:41Z",
+  "exported_at": "2026-09-10T09:48:18.024Z",
+  "counts": {
+    "review_summaries": 1,
+    "inline_comments": 0,
+    "conversation_comments": 0
+  },
+  "reviewers": [
+    "ezzatmakar"
+  ],
+  "comments": [
+    {
+      "kind": "review_summary",
+      "reviewer": "ezzatmakar",
+      "state": "APPROVED",
+      "body": "",
+      "url": "https://github.com/mitchdesigns-com/orderbase-core/pull/2705#pullrequestreview-4843014388",
+      "submitted_at": "2026-08-03T10:16:11Z"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "repo": "mitchdesigns-com/gobus-ksa",
+  "pr_number": 1073,
+  "title": "Enhance trip capacity validation and add bookings report module",
+  "url": "https://github.com/mitchdesigns-com/gobus-ksa/pull/1073",
+  "state": "closed",
+  "author": "yossef-ashraf-MD",
+  "created_at": "2026-05-12T12:36:32Z",
+  "updated_at": "2026-05-14T14:32:36Z",
+  "exported_at": "2026-09-10T09:46:36.821Z",
+  "counts": {
+    "review_summaries": 3,
+    "inline_comments": 1,
+    "conversation_comments": 3
+  },
+  "reviewers": [
+    "nadermohamed1998",
+    "yossef-ashraf-MD"
+  ],
+  "comments": [
+    {
+      "kind": "review_summary",
+      "reviewer": "nadermohamed1998",
+      "state": "CHANGES_REQUESTED",
+      "body": "@yossef-ashraf-MD I've reviewed your code and I see that the structure is not the best one, It's recommended to create generic classes for the reports with this structure:\n- ReportsController \n- ReportsService\n- Use the existing repositories for the model you want to get it's data\n\nThis structure will be more readable and scalable as all the reports are being collected in one class. Only new function for each new report.",
+      "url": "https://github.com/mitchdesigns-com/gobus-ksa/pull/1073#pullrequestreview-4279733618",
+      "submitted_at": "2026-05-13T08:23:39Z"
+    },
+    {
+      "kind": "review_summary",
+      "reviewer": "nadermohamed1998",
+      "state": "CHANGES_REQUESTED",
+      "body": "@yossef-ashraf-MD \n- Move the files into the Reports module\n- Separate the APIs to be API per section",
+      "url": "https://github.com/mitchdesigns-com/gobus-ksa/pull/1073#pullrequestreview-4288640321",
+      "submitted_at": "2026-05-14T08:57:21Z"
+    },
+    {
+      "kind": "review_summary",
+      "reviewer": "nadermohamed1998",
+      "state": "CHANGES_REQUESTED",
+      "body": "",
+      "url": "https://github.com/mitchdesigns-com/gobus-ksa/pull/1073#pullrequestreview-4289700724",
+      "submitted_at": "2026-05-14T12:01:04Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "nadermohamed1998",
+      "file": "Modules/Reports/app/Http/Services/Admin/BookingsReportService.php",
+      "line": 1,
+      "code_context": "",
+      "body": "Move the DB transactions inside the bookingRepository class",
+      "url": "https://github.com/mitchdesigns-com/gobus-ksa/pull/1073#discussion_r3241167866",
+      "in_reply_to": null,
+      "created_at": "2026-05-14T12:00:46Z"
+    },
+    {
+      "kind": "pr_conversation_comment",
+      "reviewer": "yossef-ashraf-MD",
+      "body": "# Bookings Report API\r\n\r\n## Endpoint\r\n\r\n```\r\nGET /admin/dashboard/bookings-report\r\n```\r\n\r\n## Authentication\r\n\r\nRequires JWT token in Authorization header\r\n\r\n## Query Parameters\r\n\r\n| Parameter             | Type    | Description                    | Example    |\r\n| --------------------- | ------- | ------------------------------ | ---------- |\r\n| `date_from`         | date    | Filter by booking date from    | 2026-01-01 |\r\n| `date_to`           | date    | Filter by booking date to      | 2026-12-31 |\r\n| `trip_date_from`    | date    | Filter by trip start date from | 2026-06-01 |\r\n| `trip_date_to`      | date    | Filter by trip start date to   | 2026-06-30 |\r\n| `status`            | string  | Filter by booking status       | confirmed  |\r\n| `payment_status`    | string  | Filter by payment status       | fully-paid |\r\n| `package_id`        | integer | Filter by package ID           | 5          |\r\n| `payment_method_id` | integer | Filter by payment method ID    | 2          |\r\n| `per_page`          | integer | Results per page (max 100)     | 20         |\r\n\r\n### Valid Status Values\r\n\r\n- `pending-payment` - Waiting for payment\r\n- `in-review` - Under review\r\n- `confirmed` - Confirmed booking\r\n- `completed` - Trip completed\r\n- `cancelled` - Cancelled by customer/admin\r\n- `declined` - Declined by admin\r\n\r\n### Valid Payment Status Values\r\n\r\n- `pending` - Payment pending\r\n- `not-paid` - Not paid yet\r\n- `fully-paid` - Fully paid\r\n\r\n## Response Structure\r\n\r\n```json\r\n{\r\n  \"status\": 200,\r\n  \"message\": \"Bookings report retrieved successfully.\",\r\n  \"data\": {\r\n    \"bookings\": [\r\n      {\r\n        \"id\": 1,\r\n        \"booking_id\": \"BK-2026-001\",\r\n        \"booking_date\": \"2026-05-10\",\r\n        \"customer_name\": \"Ahmed Mohamed\",\r\n        \"customer_email\": \"ahmed@example.com\",\r\n        \"customer_phone\": \"+20123456789\",\r\n        \"package_name\": \"Cairo & Alexandria Tour\",\r\n        \"trip_date\": \"2026-06-15\",\r\n        \"trip_end_date\": \"2026-06-20\",\r\n        \"status\": \"confirmed\",\r\n        \"payment_status\": \"fully-paid\",\r\n        \"payment_method\": \"Credit Card\",\r\n        \"total_amount\": 5000.00,\r\n        \"currency\": \"EGP\",\r\n        \"currency_symbol\": \"ج.م\",\r\n        \"adults_count\": 2,\r\n        \"child_count\": 1,\r\n        \"total_travelers\": 3\r\n      }\r\n    ],\r\n    \"summary\": {\r\n      \"total_bookings\": 150,\r\n      \"total_revenue\": 750000.00,\r\n      \"confirmed_bookings\": 120,\r\n      \"pending_bookings\": 25,\r\n      \"completed_bookings\": 100,\r\n      \"no_show_bookings\": 5\r\n    },\r\n    \"bookings_graph\": [\r\n      {\r\n        \"date\": \"Mon, Nov 10\",\r\n        \"count\": 5\r\n      },\r\n      {\r\n        \"date\": \"Tue, Nov 11\",\r\n        \"count\": 8\r\n      }\r\n    ],\r\n    \"pagination\": {\r\n      \"current_page\": 1,\r\n      \"per_page\": 20,\r\n      \"total\": 150,\r\n      \"last_page\": 8,\r\n      \"from\": 1,\r\n      \"to\": 20\r\n    }\r\n  }\r\n}\r\n```\r\n\r\n## Summary Statistics Explained\r\n\r\n### `confirmed_bookings`\r\n\r\nBookings with status = `confirmed`\r\n\r\n### `pending_bookings`\r\n\r\nBookings with status = `pending-payment` OR `in-review`\r\n\r\n### `completed_bookings`\r\n\r\nBookings with status = `completed`\r\n\r\n### `no_show_bookings`\r\n\r\nBookings with status = `cancelled` OR `declined`\r\n\r\n## Frontend Usage Examples\r\n\r\n### 1. Display Statistics Cards\r\n\r\n```javascript\r\nconst { summary } = response.data;\r\n\r\n// Total Bookings Card\r\n<Card value={summary.total_bookings} />\r\n\r\n// Total Revenue Card\r\n<Card value={summary.total_revenue} />\r\n\r\n// Confirmed Card\r\n<Card value={summary.confirmed_bookings} />\r\n\r\n// Pending Card\r\n<Card value={summary.pending_bookings} />\r\n```\r\n\r\n### 2. Display Bookings Graph\r\n\r\n```javascript\r\nconst { bookings_graph } = response.data;\r\n\r\n// For Chart.js or similar\r\nconst chartData = {\r\n  labels: bookings_graph.map(item => item.date),\r\n  datasets: [{\r\n    label: 'Bookings Count',\r\n    data: bookings_graph.map(item => item.count)\r\n  }]\r\n};\r\n```\r\n\r\n### 3. Display Bookings Table\r\n\r\n```javascript\r\nconst { bookings } = response.data;\r\n\r\nbookings.map(booking => (\r\n  <TableRow>\r\n    <td>{booking.booking_id}</td>\r\n    <td>{booking.customer_name}</td>\r\n    <td>{booking.package_name}</td>\r\n    <td>{booking.trip_date}</td>\r\n    <td><Badge status={booking.status} /></td>\r\n    <td><Badge status={booking.payment_status} /></td>\r\n    <td>{booking.total_amount} {booking.currency_symbol}</td>\r\n    <td>{booking.booking_date}</td>\r\n  </TableRow>\r\n))\r\n```\r\n\r\n### 4. Filter Bookings\r\n\r\n```javascript\r\n// Filter by date range\r\nGET /admin/dashboard/bookings-report?date_from=2026-01-01&date_to=2026-12-31\r\n\r\n// Filter by status\r\nGET /admin/dashboard/bookings-report?status=confirmed\r\n\r\n// Filter by payment status\r\nGET /admin/dashboard/bookings-report?payment_status=fully-paid\r\n\r\n// Combined filters\r\nGET /admin/dashboard/bookings-report?date_from=2026-01-01&status=confirmed&per_page=50\r\n```\r\n\r\n## Notes\r\n\r\n- All dates are in `Y-m-d` format\r\n- All monetary values are floats with 2 decimal places\r\n- Graph data is grouped by booking creation date\r\n- Pagination is automatic (default 20 per page)",
+      "url": "https://github.com/mitchdesigns-com/gobus-ksa/pull/1073#issuecomment-4430551430",
+      "created_at": "2026-05-12T12:37:13Z"
+    },
+    {
+      "kind": "pr_conversation_comment",
+      "reviewer": "yossef-ashraf-MD",
+      "body": "<img width=\"843\" height=\"647\" alt=\"image\" src=\"https://github.com/user-attachments/assets/606da65f-18e6-4505-8083-71e3f2ba7659\" />\r\n<img width=\"782\" height=\"858\" alt=\"image\" src=\"https://github.com/user-attachments/assets/b423feb1-ba61-4a1b-8af2-f7f81fc30671\" />\r\n```\r\ncurl --location 'https://holidayers.test/admin/dashboard/bookings-report' \\\r\n--header 'Accept: application/json' \\\r\n--header 'Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2hvbGlkYXllcnMudGVzdC9hZG1pbi9hdXRoL2xvZ2luIiwiaWF0IjoxNzc4NTg3NzI0LCJleHAiOjE3ODExNzk3MjQsIm5iZiI6MTc3ODU4NzcyNCwianRpIjoicnlzNUlwaWk2OHFrRURxOCIsInN1YiI6IjMiLCJwcnYiOiIyM2JkNWM4OTQ5ZjYwMGFkYjM5ZTcwMWM0MDA4NzJkYjdhNTk3NmY3In0.SEdDIEKhQGcq-WSb7QyyZ9rMgb5_xa4-yzl_LTDMb4U'\r\n```",
+      "url": "https://github.com/mitchdesigns-com/gobus-ksa/pull/1073#issuecomment-4430558643",
+      "created_at": "2026-05-12T12:38:12Z"
+    },
+    {
+      "kind": "pr_conversation_comment",
+      "reviewer": "yossef-ashraf-MD",
+      "body": "@nadermohamed1998 Done\r\n",
+      "url": "https://github.com/mitchdesigns-com/gobus-ksa/pull/1073#issuecomment-4450445632",
+      "created_at": "2026-05-14T11:57:05Z"
+    }
+  ]
+}

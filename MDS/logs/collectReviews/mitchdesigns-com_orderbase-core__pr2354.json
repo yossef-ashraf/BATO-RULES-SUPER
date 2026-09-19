@@ -1,0 +1,28 @@
+{
+  "repo": "mitchdesigns-com/orderbase-core",
+  "pr_number": 2354,
+  "title": "Update minimum spend validation for coupons",
+  "url": "https://github.com/mitchdesigns-com/orderbase-core/pull/2354",
+  "state": "closed",
+  "author": "yossef-ashraf-MD",
+  "created_at": "2026-05-25T11:38:52Z",
+  "updated_at": "2026-05-25T11:39:22Z",
+  "exported_at": "2026-09-10T09:46:23.105Z",
+  "counts": {
+    "review_summaries": 0,
+    "inline_comments": 0,
+    "conversation_comments": 1
+  },
+  "reviewers": [
+    "qodo-code-review[bot]"
+  ],
+  "comments": [
+    {
+      "kind": "pr_conversation_comment",
+      "reviewer": "qodo-code-review[bot]",
+      "body": "### Qodo reviews are paused for this user.\n\nTroubleshooting steps vary by plan [Learn more →](https://docs.qodo.ai/subscription-plans#what-you%E2%80%99ll-see-when-reviews-are-paused)\n\n\n**On a Teams plan?**\nReviews resume once this user has a paid seat *and* their Git account is linked in Qodo.\n[Link Git account →](https://docs.qodo.ai/subscription-plans#linking-a-git-account)\n\n**Using GitHub Enterprise Server, GitLab Self-Managed, or Bitbucket Data Center?**\nThese require an Enterprise plan - Contact us\n[Contact us →](https://docs.qodo.ai/qodo-support#support)\n",
+      "url": "https://github.com/mitchdesigns-com/orderbase-core/pull/2354#issuecomment-4533953999",
+      "created_at": "2026-05-25T11:38:56Z"
+    }
+  ]
+}

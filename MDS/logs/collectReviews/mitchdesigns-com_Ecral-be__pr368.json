@@ -1,0 +1,40 @@
+{
+  "repo": "mitchdesigns-com/Ecral-be",
+  "pr_number": 368,
+  "title": "Feature/setting header footer management",
+  "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/368",
+  "state": "closed",
+  "author": "yossef-ashraf-MD",
+  "created_at": "2025-09-29T15:59:33Z",
+  "updated_at": "2026-01-04T12:36:41Z",
+  "exported_at": "2026-09-10T09:42:49.092Z",
+  "counts": {
+    "review_summaries": 1,
+    "inline_comments": 1,
+    "conversation_comments": 0
+  },
+  "reviewers": [
+    "nadermohamed1998"
+  ],
+  "comments": [
+    {
+      "kind": "review_summary",
+      "reviewer": "nadermohamed1998",
+      "state": "CHANGES_REQUESTED",
+      "body": "@yossef-ashraf-MD \r\n- All of these controllers, services and repositories will not be used, there only should be 2 Controllers, 2 Services & the needed Repositories based on how many models you need to deal with\r\n- All the created routes are not needed only 4 APIs are needed\r\n- Don't work without knowing how the front-end needs to act, this affects the quality of the work and the delivery time of the tasks  ",
+      "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/368#pullrequestreview-3301690613",
+      "submitted_at": "2025-10-04T08:49:26Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "nadermohamed1998",
+      "file": "Modules/Setting/routes/admin.php",
+      "line": 1,
+      "code_context": "",
+      "body": "All of these routes are not needed for the front-end !!\r\n\r\nthey only needs 2 APIs for the header and 2 APIs for the footer, one for the update and the other one if for the retrieve.\r\n\r\nPlease don't do your work without thinking how the Front-end will need to act, we are not working alone.",
+      "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/368#discussion_r2403858659",
+      "in_reply_to": null,
+      "created_at": "2025-10-04T08:46:34Z"
+    }
+  ]
+}

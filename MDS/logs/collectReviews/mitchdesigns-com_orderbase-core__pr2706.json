@@ -1,0 +1,37 @@
+{
+  "repo": "mitchdesigns-com/orderbase-core",
+  "pr_number": 2706,
+  "title": "Add validation for city_id and area_id in shipping address",
+  "url": "https://github.com/mitchdesigns-com/orderbase-core/pull/2706",
+  "state": "closed",
+  "author": "yossef-ashraf-MD",
+  "created_at": "2026-08-03T10:23:20Z",
+  "updated_at": "2026-08-03T10:49:21Z",
+  "exported_at": "2026-09-10T09:48:17.046Z",
+  "counts": {
+    "review_summaries": 2,
+    "inline_comments": 0,
+    "conversation_comments": 0
+  },
+  "reviewers": [
+    "ezzatmakar"
+  ],
+  "comments": [
+    {
+      "kind": "review_summary",
+      "reviewer": "ezzatmakar",
+      "state": "APPROVED",
+      "body": "",
+      "url": "https://github.com/mitchdesigns-com/orderbase-core/pull/2706#pullrequestreview-4843141849",
+      "submitted_at": "2026-08-03T10:34:32Z"
+    },
+    {
+      "kind": "review_summary",
+      "reviewer": "ezzatmakar",
+      "state": "APPROVED",
+      "body": "",
+      "url": "https://github.com/mitchdesigns-com/orderbase-core/pull/2706#pullrequestreview-4843244277",
+      "submitted_at": "2026-08-03T10:49:12Z"
+    }
+  ]
+}

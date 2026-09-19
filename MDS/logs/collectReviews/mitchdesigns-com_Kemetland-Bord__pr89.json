@@ -1,0 +1,40 @@
+{
+  "repo": "mitchdesigns-com/Kemetland-Bord",
+  "pr_number": 89,
+  "title": "feat: Implement social login functionality with new API endpoints, service, and user table fields.",
+  "url": "https://github.com/mitchdesigns-com/Kemetland-Bord/pull/89",
+  "state": "closed",
+  "author": "yossef-ashraf-MD",
+  "created_at": "2026-02-03T11:24:20Z",
+  "updated_at": "2026-02-03T11:39:10Z",
+  "exported_at": "2026-09-10T09:45:35.672Z",
+  "counts": {
+    "review_summaries": 1,
+    "inline_comments": 1,
+    "conversation_comments": 0
+  },
+  "reviewers": [
+    "nadermohamed1998"
+  ],
+  "comments": [
+    {
+      "kind": "review_summary",
+      "reviewer": "nadermohamed1998",
+      "state": "CHANGES_REQUESTED",
+      "body": "",
+      "url": "https://github.com/mitchdesigns-com/Kemetland-Bord/pull/89#pullrequestreview-3744720492",
+      "submitted_at": "2026-02-03T11:27:50Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "nadermohamed1998",
+      "file": "app/Services/SocialLogin/SocialLoginService.php",
+      "line": 1,
+      "code_context": "",
+      "body": "Recommended to use better naming convention for the file to be SocialLoginService.php instead of SocialLogin.php",
+      "url": "https://github.com/mitchdesigns-com/Kemetland-Bord/pull/89#discussion_r2758603345",
+      "in_reply_to": null,
+      "created_at": "2026-02-03T11:27:31Z"
+    }
+  ]
+}

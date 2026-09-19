@@ -1,0 +1,40 @@
+{
+  "repo": "mitchdesigns-com/Kemetland-Bord",
+  "pr_number": 169,
+  "title": "feat(reservations): add guest portal URL to reservations",
+  "url": "https://github.com/mitchdesigns-com/Kemetland-Bord/pull/169",
+  "state": "closed",
+  "author": "yossef-ashraf-MD",
+  "created_at": "2026-02-23T14:08:37Z",
+  "updated_at": "2026-03-11T11:28:00Z",
+  "exported_at": "2026-09-10T09:45:09.621Z",
+  "counts": {
+    "review_summaries": 1,
+    "inline_comments": 1,
+    "conversation_comments": 0
+  },
+  "reviewers": [
+    "nadermohamed1998"
+  ],
+  "comments": [
+    {
+      "kind": "review_summary",
+      "reviewer": "nadermohamed1998",
+      "state": "CHANGES_REQUESTED",
+      "body": "",
+      "url": "https://github.com/mitchdesigns-com/Kemetland-Bord/pull/169#pullrequestreview-3841389937",
+      "submitted_at": "2026-02-23T14:31:00Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "nadermohamed1998",
+      "file": "app/Services/Hostaway/Reservations/HostawayCreateReservationService.php",
+      "line": 1,
+      "code_context": "",
+      "body": "Rename the class to be descriptive for it's usage",
+      "url": "https://github.com/mitchdesigns-com/Kemetland-Bord/pull/169#discussion_r2841170250",
+      "in_reply_to": null,
+      "created_at": "2026-02-23T14:30:55Z"
+    }
+  ]
+}

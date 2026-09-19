@@ -1,0 +1,29 @@
+{
+  "repo": "mitchdesigns-com/Ecral-be",
+  "pr_number": 30,
+  "title": "Hotfix/translation landmark and extra and office and segment",
+  "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/30",
+  "state": "closed",
+  "author": "yossef-ashraf-MD",
+  "created_at": "2025-06-11T14:36:44Z",
+  "updated_at": "2025-06-11T14:54:15Z",
+  "exported_at": "2026-09-10T09:42:04.491Z",
+  "counts": {
+    "review_summaries": 1,
+    "inline_comments": 0,
+    "conversation_comments": 0
+  },
+  "reviewers": [
+    "nadermohamed1998"
+  ],
+  "comments": [
+    {
+      "kind": "review_summary",
+      "reviewer": "nadermohamed1998",
+      "state": "CHANGES_REQUESTED",
+      "body": "Form Requests :\r\n- make name unique (Add - Edit)\r\n- enum values should be snake_case",
+      "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/30#pullrequestreview-2917547847",
+      "submitted_at": "2025-06-11T14:43:03Z"
+    }
+  ]
+}

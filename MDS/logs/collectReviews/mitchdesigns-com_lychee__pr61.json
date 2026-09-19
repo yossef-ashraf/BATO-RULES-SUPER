@@ -1,0 +1,28 @@
+{
+  "repo": "mitchdesigns-com/lychee",
+  "pr_number": 61,
+  "title": "implement and deploy sahel_branch_regular_price",
+  "url": "https://github.com/mitchdesigns-com/lychee/pull/61",
+  "state": "closed",
+  "author": "yossef-ashraf-MD",
+  "created_at": "2025-05-22T08:25:02Z",
+  "updated_at": "2025-07-27T07:58:02Z",
+  "exported_at": "2026-09-10T09:41:41.760Z",
+  "counts": {
+    "review_summaries": 0,
+    "inline_comments": 0,
+    "conversation_comments": 1
+  },
+  "reviewers": [
+    "yossef-ashraf-MD"
+  ],
+  "comments": [
+    {
+      "kind": "pr_conversation_comment",
+      "reviewer": "yossef-ashraf-MD",
+      "body": "[Untitled spreadsheet - Sheet1 (1).csv](https://github.com/user-attachments/files/20563814/Untitled.spreadsheet.-.Sheet1.1.csv)\r\n",
+      "url": "https://github.com/mitchdesigns-com/lychee/pull/61#issuecomment-2933833515",
+      "created_at": "2025-06-03T07:13:32Z"
+    }
+  ]
+}

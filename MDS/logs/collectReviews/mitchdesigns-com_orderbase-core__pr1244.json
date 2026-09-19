@@ -1,0 +1,28 @@
+{
+  "repo": "mitchdesigns-com/orderbase-core",
+  "pr_number": 1244,
+  "title": "Feature/laravel pint",
+  "url": "https://github.com/mitchdesigns-com/orderbase-core/pull/1244",
+  "state": "closed",
+  "author": "yossef-ashraf-MD",
+  "created_at": "2025-07-15T15:00:38Z",
+  "updated_at": "2025-08-24T12:08:50Z",
+  "exported_at": "2026-09-10T09:42:19.886Z",
+  "counts": {
+    "review_summaries": 0,
+    "inline_comments": 0,
+    "conversation_comments": 1
+  },
+  "reviewers": [
+    "yossef-ashraf-MD"
+  ],
+  "comments": [
+    {
+      "kind": "pr_conversation_comment",
+      "reviewer": "yossef-ashraf-MD",
+      "body": "@nadermohamed1998 @ezzatmakar \r\n**_source_**\r\n\r\n- https://laraveldaily.com/post/laravel-pint-pre-commit-hooks-github-actions\r\n- https://laravel.com/docs/12.x/pint\r\n- https://www.youtube.com/watch?v=5khyIHIYIK4&ab_channel=LaravelDaily\r\n",
+      "url": "https://github.com/mitchdesigns-com/orderbase-core/pull/1244#issuecomment-3073994702",
+      "created_at": "2025-07-15T15:03:25Z"
+    }
+  ]
+}

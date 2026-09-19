@@ -1,0 +1,35 @@
+{
+  "repo": "mitchdesigns-com/slae-scure-egp",
+  "pr_number": 76,
+  "title": "fix(OrderQueries): remove total_sales increment from order handling",
+  "url": "https://github.com/mitchdesigns-com/slae-scure-egp/pull/76",
+  "state": "closed",
+  "author": "yossef-ashraf-MD",
+  "created_at": "2025-09-08T09:20:57Z",
+  "updated_at": "2025-09-14T10:46:52Z",
+  "exported_at": "2026-09-10T09:43:08.842Z",
+  "counts": {
+    "review_summaries": 0,
+    "inline_comments": 0,
+    "conversation_comments": 2
+  },
+  "reviewers": [
+    "qodo-code-review[bot]"
+  ],
+  "comments": [
+    {
+      "kind": "pr_conversation_comment",
+      "reviewer": "qodo-code-review[bot]",
+      "body": "## PR Reviewer Guide 🔍\n\nHere are some key observations to aid the review process:\n\n<table>\n<tr><td>⏱️&nbsp;<strong>Estimated effort to review</strong>: 2 🔵🔵⚪⚪⚪</td></tr>\n<tr><td>🧪&nbsp;<strong>No relevant tests</strong></td></tr>\n<tr><td>🔒&nbsp;<strong>No security concerns identified</strong></td></tr>\n<tr><td>⚡&nbsp;<strong>Recommended focus areas for review</strong><br><br>\n\n<details><summary><a href='https://github.com/mitchdesigns-com/SaleSucre-BE/pull/76/files#diff-2ee0be613bfc9cad498d2b6da7a35f1f396254aafb31d47614ee943cc0c08d4bR103-R116'><strong>Data Consistency</strong></a>\n\nRemoving total sales increments may affect external reports or caches still reading this field. Verify that all downstream consumers (reports, admin dashboards, webhooks) no longer depend on product or variation total_sales and that any denormalized stores are updated accordingly.\n</summary>\n\n```php\nif ($createdOrderItem) { // manage the stock quantity if manage stock is enabled\n    if ($product_type == 'variable') {\n        if ($variation->manage_stock == 1) {\n            $variation->stock_qtn -= $quantity;\n        }\n        $variation->save();\n    } else {\n        if ($product->manage_stock == 1) {\n            $product->stock_qtn -= $quantity;\n        }\n    }\n\n    $product->save();\n}\n```\n\n</details>\n\n<details><summary><a href='https://github.com/mitchdesigns-com/SaleSucre-BE/pull/76/files#diff-2ee0be613bfc9cad498d2b6da7a35f1f396254aafb31d47614ee943cc0c08d4bR103-R116'><strong>Business Logic Alignment</strong></a>\n\nConfirm that decreasing stock on order item creation is correct for all order states (e.g., pending, failed, canceled) and that any previous coupling to total_sales wasn’t also guarding when to apply these changes. Ensure reversals exist on refunds/cancellations without relying on total_sales.\n</summary>\n\n```php\nif ($createdOrderItem) { // manage the stock quantity if manage stock is enabled\n    if ($product_type == 'variable') {\n        if ($variation->manage_stock == 1) {\n            $variation->stock_qtn -= $quantity;\n        }\n        $variation->save();\n    } else {\n        if ($product->manage_stock == 1) {\n            $product->stock_qtn -= $quantity;\n        }\n    }\n\n    $product->save();\n}\n```\n\n</details>\n\n</td></tr>\n</table>\n",
+      "url": "https://github.com/mitchdesigns-com/slae-scure-egp/pull/76#issuecomment-3265380374",
+      "created_at": "2025-09-08T09:21:25Z"
+    },
+    {
+      "kind": "pr_conversation_comment",
+      "reviewer": "qodo-code-review[bot]",
+      "body": "## PR Code Suggestions ✨\n\nNo code suggestions found for the PR.",
+      "url": "https://github.com/mitchdesigns-com/slae-scure-egp/pull/76#issuecomment-3265381544",
+      "created_at": "2025-09-08T09:21:45Z"
+    }
+  ]
+}

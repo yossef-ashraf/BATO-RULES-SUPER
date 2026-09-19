@@ -1,0 +1,126 @@
+{
+  "repo": "mitchdesigns-com/Kemetland-Bord",
+  "pr_number": 74,
+  "title": "Feature/display location names",
+  "url": "https://github.com/mitchdesigns-com/Kemetland-Bord/pull/74",
+  "state": "closed",
+  "author": "yossef-ashraf-MD",
+  "created_at": "2026-01-28T18:06:12Z",
+  "updated_at": "2026-02-03T13:25:44Z",
+  "exported_at": "2026-09-10T09:44:22.515Z",
+  "counts": {
+    "review_summaries": 2,
+    "inline_comments": 8,
+    "conversation_comments": 0
+  },
+  "reviewers": [
+    "nadermohamed1998",
+    "yossef-ashraf-MD"
+  ],
+  "comments": [
+    {
+      "kind": "review_summary",
+      "reviewer": "nadermohamed1998",
+      "state": "CHANGES_REQUESTED",
+      "body": "",
+      "url": "https://github.com/mitchdesigns-com/Kemetland-Bord/pull/74#pullrequestreview-3739194738",
+      "submitted_at": "2026-02-02T12:54:29Z"
+    },
+    {
+      "kind": "review_summary",
+      "reviewer": "nadermohamed1998",
+      "state": "CHANGES_REQUESTED",
+      "body": "",
+      "url": "https://github.com/mitchdesigns-com/Kemetland-Bord/pull/74#pullrequestreview-3744708430",
+      "submitted_at": "2026-02-03T11:26:02Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "nadermohamed1998",
+      "file": "app/Filament/Resources/DisplayCities/Pages/ListDisplayCities.php",
+      "line": 1,
+      "code_context": "",
+      "body": "Enhance the Button label",
+      "url": "https://github.com/mitchdesigns-com/Kemetland-Bord/pull/74#discussion_r2754177637",
+      "in_reply_to": null,
+      "created_at": "2026-02-02T12:49:36Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "nadermohamed1998",
+      "file": "app/Filament/Resources/DisplayStates/Pages/ListDisplayStates.php",
+      "line": 1,
+      "code_context": "",
+      "body": "Enhance the Button label",
+      "url": "https://github.com/mitchdesigns-com/Kemetland-Bord/pull/74#discussion_r2754178292",
+      "in_reply_to": null,
+      "created_at": "2026-02-02T12:49:46Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "nadermohamed1998",
+      "file": "app/Models/DisplayCityRelation.php",
+      "line": 1,
+      "code_context": "",
+      "body": "No need for this model, better to delete it",
+      "url": "https://github.com/mitchdesigns-com/Kemetland-Bord/pull/74#discussion_r2754194202",
+      "in_reply_to": null,
+      "created_at": "2026-02-02T12:53:50Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "nadermohamed1998",
+      "file": "app/Models/DisplayStateRelation.php",
+      "line": 1,
+      "code_context": "",
+      "body": "No need for this model, better to delete it",
+      "url": "https://github.com/mitchdesigns-com/Kemetland-Bord/pull/74#discussion_r2754194479",
+      "in_reply_to": null,
+      "created_at": "2026-02-02T12:53:53Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "nadermohamed1998",
+      "file": "app/Filament/Resources/DisplayCities/Pages/EditDisplayCity.php",
+      "line": 16,
+      "code_context": "@@ -0,0 +1,20 @@\n+<?php\n+\n+namespace App\\Filament\\Resources\\DisplayCities\\Pages;\n+\n+use App\\Filament\\Resources\\DisplayCities\\DisplayCityResource;\n+use Filament\\Actions;\n+use Filament\\Resources\\Pages\\EditRecord;\n+\n+class EditDisplayCity extends EditRecord\n+{\n+    protected static string $resource = DisplayCityResource::class;\n+\n+    protected function getHeaderActions(): array\n+    {\n+        return [\n+            Actions\\DeleteAction::make(),",
+      "body": "Remove the delete button, if any of them deleted after being used in the reservations this will cause major issues",
+      "url": "https://github.com/mitchdesigns-com/Kemetland-Bord/pull/74#discussion_r2758593828",
+      "in_reply_to": null,
+      "created_at": "2026-02-03T11:24:51Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "nadermohamed1998",
+      "file": "app/Filament/Resources/DisplayStates/Pages/EditDisplayState.php",
+      "line": 16,
+      "code_context": "@@ -0,0 +1,20 @@\n+<?php\n+\n+namespace App\\Filament\\Resources\\DisplayStates\\Pages;\n+\n+use App\\Filament\\Resources\\DisplayStates\\DisplayStateResource;\n+use Filament\\Actions;\n+use Filament\\Resources\\Pages\\EditRecord;\n+\n+class EditDisplayState extends EditRecord\n+{\n+    protected static string $resource = DisplayStateResource::class;\n+\n+    protected function getHeaderActions(): array\n+    {\n+        return [\n+            Actions\\DeleteAction::make(),",
+      "body": "Remove the delete button, if any of them deleted after being used in the reservations this will cause major issues",
+      "url": "https://github.com/mitchdesigns-com/Kemetland-Bord/pull/74#discussion_r2758595767",
+      "in_reply_to": null,
+      "created_at": "2026-02-03T11:25:24Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "yossef-ashraf-MD",
+      "file": "app/Filament/Resources/DisplayCities/Pages/EditDisplayCity.php",
+      "line": 16,
+      "code_context": "@@ -0,0 +1,20 @@\n+<?php\n+\n+namespace App\\Filament\\Resources\\DisplayCities\\Pages;\n+\n+use App\\Filament\\Resources\\DisplayCities\\DisplayCityResource;\n+use Filament\\Actions;\n+use Filament\\Resources\\Pages\\EditRecord;\n+\n+class EditDisplayCity extends EditRecord\n+{\n+    protected static string $resource = DisplayCityResource::class;\n+\n+    protected function getHeaderActions(): array\n+    {\n+        return [\n+            Actions\\DeleteAction::make(),",
+      "body": "What is the relationship between the display name and the reservations? It’s just a name, nothing more. It will show the city name that comes from Hostaway.",
+      "url": "https://github.com/mitchdesigns-com/Kemetland-Bord/pull/74#discussion_r2758620076",
+      "in_reply_to": 2758593828,
+      "created_at": "2026-02-03T11:31:27Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "yossef-ashraf-MD",
+      "file": "app/Filament/Resources/DisplayStates/Pages/EditDisplayState.php",
+      "line": 16,
+      "code_context": "@@ -0,0 +1,20 @@\n+<?php\n+\n+namespace App\\Filament\\Resources\\DisplayStates\\Pages;\n+\n+use App\\Filament\\Resources\\DisplayStates\\DisplayStateResource;\n+use Filament\\Actions;\n+use Filament\\Resources\\Pages\\EditRecord;\n+\n+class EditDisplayState extends EditRecord\n+{\n+    protected static string $resource = DisplayStateResource::class;\n+\n+    protected function getHeaderActions(): array\n+    {\n+        return [\n+            Actions\\DeleteAction::make(),",
+      "body": "What is the relationship between the display name and the reservations? It’s just a name, nothing more. It will show the city name that comes from Hostaway.\r\n",
+      "url": "https://github.com/mitchdesigns-com/Kemetland-Bord/pull/74#discussion_r2758620132",
+      "in_reply_to": 2758595767,
+      "created_at": "2026-02-03T11:31:28Z"
+    }
+  ]
+}

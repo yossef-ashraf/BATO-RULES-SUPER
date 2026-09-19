@@ -1,0 +1,46 @@
+{
+  "repo": "mitchdesigns-com/Ecral-be",
+  "pr_number": 489,
+  "title": "fix migrations",
+  "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/489",
+  "state": "closed",
+  "author": "yossef-ashraf-MD",
+  "created_at": "2025-10-31T12:42:29Z",
+  "updated_at": "2026-01-15T11:31:09Z",
+  "exported_at": "2026-09-10T09:44:06.912Z",
+  "counts": {
+    "review_summaries": 3,
+    "inline_comments": 0,
+    "conversation_comments": 0
+  },
+  "reviewers": [
+    "yossef-ashraf-MD",
+    "ezzatmakar"
+  ],
+  "comments": [
+    {
+      "kind": "review_summary",
+      "reviewer": "yossef-ashraf-MD",
+      "state": "COMMENTED",
+      "body": "fixed",
+      "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/489#pullrequestreview-3408439055",
+      "submitted_at": "2025-11-02T09:57:48Z"
+    },
+    {
+      "kind": "review_summary",
+      "reviewer": "yossef-ashraf-MD",
+      "state": "COMMENTED",
+      "body": "fix",
+      "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/489#pullrequestreview-3408440134",
+      "submitted_at": "2025-11-02T09:58:07Z"
+    },
+    {
+      "kind": "review_summary",
+      "reviewer": "ezzatmakar",
+      "state": "APPROVED",
+      "body": "",
+      "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/489#pullrequestreview-3665171961",
+      "submitted_at": "2026-01-15T11:31:02Z"
+    }
+  ]
+}

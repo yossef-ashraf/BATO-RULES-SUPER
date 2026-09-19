@@ -1,0 +1,51 @@
+{
+  "repo": "mitchdesigns-com/Ecral-be",
+  "pr_number": 259,
+  "title": "feat(booking): add relations and office assignment logic",
+  "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/259",
+  "state": "closed",
+  "author": "yossef-ashraf-MD",
+  "created_at": "2025-09-18T12:17:00Z",
+  "updated_at": "2025-09-21T07:24:42Z",
+  "exported_at": "2026-09-10T09:42:59.827Z",
+  "counts": {
+    "review_summaries": 1,
+    "inline_comments": 2,
+    "conversation_comments": 0
+  },
+  "reviewers": [
+    "nadermohamed1998"
+  ],
+  "comments": [
+    {
+      "kind": "review_summary",
+      "reviewer": "nadermohamed1998",
+      "state": "CHANGES_REQUESTED",
+      "body": "",
+      "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/259#pullrequestreview-3239443002",
+      "submitted_at": "2025-09-18T12:44:33Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "nadermohamed1998",
+      "file": "Modules/Booking/app/Http/Services/Admin/LimousineBookingService.php",
+      "line": 232,
+      "code_context": "@@ -204,4 +225,37 @@ public function destroy($id)\n             'message' => __('Booking::LimousineBooking.success')\n         ];\n     }\n+\n+\n+\n+\n+        private function getOfficeIdFromAirport(int $airportId): ?int",
+      "body": "Wrong position to set the getOffice function, this function must be inside the OfficeService so it could be reusable",
+      "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/259#discussion_r2359059850",
+      "in_reply_to": null,
+      "created_at": "2025-09-18T12:43:21Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "nadermohamed1998",
+      "file": "Modules/Booking/app/Http/Services/Admin/LimousineBookingService.php",
+      "line": 247,
+      "code_context": "@@ -204,4 +225,37 @@ public function destroy($id)\n             'message' => __('Booking::LimousineBooking.success')\n         ];\n     }\n+\n+\n+\n+\n+        private function getOfficeIdFromAirport(int $airportId): ?int\n+        {\n+            $airport = $this->airportRepository->find($airportId);\n+            if (!$airport) {\n+                return null;\n+            }\n+            return $this->getOfficeIdFromCity($airport->city_id);\n+        }\n+\n+        private function getOfficeIdFromCity(int $cityId): ?int\n+        {\n+            $city = $this->cityRepository->find($cityId);\n+            if (!$city) {\n+                return null;\n+            }\n+            $office = Office::where('city_id', $cityId)->first();",
+      "body": "Design pattern is broken, please don't use model inside the service",
+      "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/259#discussion_r2359064353",
+      "in_reply_to": null,
+      "created_at": "2025-09-18T12:44:25Z"
+    }
+  ]
+}

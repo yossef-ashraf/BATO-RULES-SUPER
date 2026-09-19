@@ -1,0 +1,947 @@
+{
+  "exported_at": "2026-09-10T09:18:07.488Z",
+  "claude_dir": "/Users/yossefashraf/.claude/projects",
+  "session_count": 63,
+  "total_messages": 12842,
+  "total_parse_errors": 0,
+  "sessions": [
+    {
+      "file": "-Users-yossefashraf-Documents-ME-ME__ed7c22f0-2042-401c-add7-524538a3819f.json",
+      "project": "-Users-yossefashraf-Documents-ME-ME",
+      "session_id": "ed7c22f0-2042-401c-add7-524538a3819f",
+      "title": "شرح logs.md",
+      "messages": 96,
+      "by_role": {
+        "user": 34,
+        "attachment": 4,
+        "assistant": 53,
+        "system": 5
+      },
+      "first_timestamp": "2026-09-10T09:09:28.037Z",
+      "last_timestamp": "2026-09-10T09:18:05.883Z",
+      "parse_errors": 0
+    },
+    {
+      "file": "-Users-yossefashraf-Documents-CodexMitchDesigns-Titan__2bee7508-4aca-40c9-93fa-ea4c3fc28634.json",
+      "project": "-Users-yossefashraf-Documents-CodexMitchDesigns-Titan",
+      "session_id": "2bee7508-4aca-40c9-93fa-ea4c3fc28634",
+      "title": "جدول حالة المهام والـ PRs",
+      "messages": 1194,
+      "by_role": {
+        "user": 441,
+        "assistant": 684,
+        "attachment": 6,
+        "system": 63
+      },
+      "first_timestamp": "2026-09-03T10:05:51.601Z",
+      "last_timestamp": "2026-09-10T08:52:02.556Z",
+      "parse_errors": 0
+    },
+    {
+      "file": "-Users-yossefashraf-Documents-CodexMitchDesigns-Titan__0491ba40-50ad-4c2b-8169-6b125e61b9d9.json",
+      "project": "-Users-yossefashraf-Documents-CodexMitchDesigns-Titan",
+      "session_id": "0491ba40-50ad-4c2b-8169-6b125e61b9d9",
+      "title": "إضافة حقل الحد الأدنى للسعر",
+      "messages": 155,
+      "by_role": {
+        "user": 57,
+        "assistant": 89,
+        "system": 5,
+        "attachment": 4
+      },
+      "first_timestamp": "2026-09-08T14:21:45.735Z",
+      "last_timestamp": "2026-09-08T14:45:42.133Z",
+      "parse_errors": 0
+    },
+    {
+      "file": "-Users-yossefashraf-Documents-CodexMitchDesigns-Titan__a17ef396-d74c-4b26-adab-b79a17e398cb.json",
+      "project": "-Users-yossefashraf-Documents-CodexMitchDesigns-Titan",
+      "session_id": "a17ef396-d74c-4b26-adab-b79a17e398cb",
+      "title": "مشكلة mitch_titan_abuauf في الداتا بيز",
+      "messages": 95,
+      "by_role": {
+        "user": 35,
+        "assistant": 56,
+        "attachment": 2,
+        "system": 2
+      },
+      "first_timestamp": "2026-09-08T13:42:06.408Z",
+      "last_timestamp": "2026-09-08T13:58:19.449Z",
+      "parse_errors": 0
+    },
+    {
+      "file": "-Users-yossefashraf-Documents-CodexMitchDesigns-Titan__7f244d60-8817-42ba-ae87-d25e5dea9119.json",
+      "project": "-Users-yossefashraf-Documents-CodexMitchDesigns-Titan",
+      "session_id": "7f244d60-8817-42ba-ae87-d25e5dea9119",
+      "title": "Code.md تحديثات جديدة",
+      "messages": 269,
+      "by_role": {
+        "user": 97,
+        "assistant": 154,
+        "system": 6,
+        "attachment": 12
+      },
+      "first_timestamp": "2026-09-08T10:04:41.384Z",
+      "last_timestamp": "2026-09-08T11:00:50.501Z",
+      "parse_errors": 0
+    },
+    {
+      "file": "-Users-yossefashraf-Documents-CodexMitchDesigns-Titan__0d314f02-dab3-4717-8a0e-3a78cdf59ab1.json",
+      "project": "-Users-yossefashraf-Documents-CodexMitchDesigns-Titan",
+      "session_id": "0d314f02-dab3-4717-8a0e-3a78cdf59ab1",
+      "title": "Mobile API docs",
+      "messages": 131,
+      "by_role": {
+        "user": 49,
+        "assistant": 78,
+        "system": 2,
+        "attachment": 2
+      },
+      "first_timestamp": "2026-09-08T07:38:03.221Z",
+      "last_timestamp": "2026-09-08T07:53:53.644Z",
+      "parse_errors": 0
+    },
+    {
+      "file": "-Users-yossefashraf-Documents-CodexMitchDesigns-Titan__28693d6a-d7a7-4c15-ae25-5b48f49769c3.json",
+      "project": "-Users-yossefashraf-Documents-CodexMitchDesigns-Titan",
+      "session_id": "28693d6a-d7a7-4c15-ae25-5b48f49769c3",
+      "title": "Postman JSON لملف erp.php",
+      "messages": 86,
+      "by_role": {
+        "user": 34,
+        "assistant": 48,
+        "system": 3,
+        "attachment": 1
+      },
+      "first_timestamp": "2026-09-06T13:51:52.461Z",
+      "last_timestamp": "2026-09-06T14:25:31.582Z",
+      "parse_errors": 0
+    },
+    {
+      "file": "-Users-yossefashraf-Documents-CodexMitchDesigns-Ecral__56dd47b7-54e8-46a5-823b-f9dc4b34de65.json",
+      "project": "-Users-yossefashraf-Documents-CodexMitchDesigns-Ecral",
+      "session_id": "56dd47b7-54e8-46a5-823b-f9dc4b34de65",
+      "title": "Social login email conflict resolution",
+      "messages": 326,
+      "by_role": {
+        "user": 119,
+        "assistant": 187,
+        "attachment": 4,
+        "system": 16
+      },
+      "first_timestamp": "2026-09-03T10:54:57.655Z",
+      "last_timestamp": "2026-09-03T15:20:27.333Z",
+      "parse_errors": 0
+    },
+    {
+      "file": "-Users-yossefashraf-Documents-CodexMitchDesigns-Ecral__0824c745-5117-4eee-91b6-677c8ac185c1.json",
+      "project": "-Users-yossefashraf-Documents-CodexMitchDesigns-Ecral",
+      "session_id": "0824c745-5117-4eee-91b6-677c8ac185c1",
+      "title": "ISS-1272 ملفات القراءة",
+      "messages": 357,
+      "by_role": {
+        "user": 114,
+        "assistant": 194,
+        "system": 47,
+        "attachment": 2
+      },
+      "first_timestamp": "2026-09-03T08:29:36.412Z",
+      "last_timestamp": "2026-09-03T14:28:28.879Z",
+      "parse_errors": 0
+    },
+    {
+      "file": "-Users-yossefashraf-Documents-CodexMitchDesigns-Titan__5968f5a5-3a53-4102-a12f-7a6c10b5db8f.json",
+      "project": "-Users-yossefashraf-Documents-CodexMitchDesigns-Titan",
+      "session_id": "5968f5a5-3a53-4102-a12f-7a6c10b5db8f",
+      "title": null,
+      "messages": 88,
+      "by_role": {
+        "user": 36,
+        "assistant": 52
+      },
+      "first_timestamp": "2026-09-03T13:31:39.172Z",
+      "last_timestamp": "2026-09-03T13:31:39.259Z",
+      "parse_errors": 0
+    },
+    {
+      "file": "-Users-yossefashraf-Documents-CodexMitchDesigns-Ecral__f1d865d9-ed9b-45bf-89c9-68b8c3486ded.json",
+      "project": "-Users-yossefashraf-Documents-CodexMitchDesigns-Ecral",
+      "session_id": "f1d865d9-ed9b-45bf-89c9-68b8c3486ded",
+      "title": "ADMIN-API-STATUS والـ SESSION-LOG",
+      "messages": 9,
+      "by_role": {
+        "user": 4,
+        "assistant": 5
+      },
+      "first_timestamp": "2026-09-03T08:27:58.985Z",
+      "last_timestamp": "2026-09-03T08:28:25.580Z",
+      "parse_errors": 0
+    },
+    {
+      "file": "-Users-yossefashraf-Documents-CodexMitchDesigns-Titan__613aa1f6-ec6d-44bc-aa9b-7fe21a6ebecb.json",
+      "project": "-Users-yossefashraf-Documents-CodexMitchDesigns-Titan",
+      "session_id": "613aa1f6-ec6d-44bc-aa9b-7fe21a6ebecb",
+      "title": "Profile update mobile number validation",
+      "messages": 89,
+      "by_role": {
+        "user": 36,
+        "assistant": 52,
+        "attachment": 1
+      },
+      "first_timestamp": "2026-09-01T14:02:54.075Z",
+      "last_timestamp": "2026-09-01T14:17:29.011Z",
+      "parse_errors": 0
+    },
+    {
+      "file": "-Users-yossefashraf-Documents-CodexMitchDesigns-lychee__6f527d28-54ed-4a69-acfd-e0853372beb8.json",
+      "project": "-Users-yossefashraf-Documents-CodexMitchDesigns-lychee",
+      "session_id": "6f527d28-54ed-4a69-acfd-e0853372beb8",
+      "title": "ISS-1247 Base deletion logic",
+      "messages": 62,
+      "by_role": {
+        "user": 24,
+        "assistant": 36,
+        "attachment": 1,
+        "system": 1
+      },
+      "first_timestamp": "2026-09-01T12:06:11.115Z",
+      "last_timestamp": "2026-09-01T12:43:39.022Z",
+      "parse_errors": 0
+    },
+    {
+      "file": "-Users-yossefashraf-Documents-CodexMitchDesigns-Ecral__af314d34-3f97-4db0-aaeb-358bb2988d71.json",
+      "project": "-Users-yossefashraf-Documents-CodexMitchDesigns-Ecral",
+      "session_id": "af314d34-3f97-4db0-aaeb-358bb2988d71",
+      "title": "ISS-1233 booking endpoint duplicate documents",
+      "messages": 135,
+      "by_role": {
+        "user": 51,
+        "assistant": 78,
+        "system": 5,
+        "attachment": 1
+      },
+      "first_timestamp": "2026-09-01T07:57:20.795Z",
+      "last_timestamp": "2026-09-01T10:11:08.142Z",
+      "parse_errors": 0
+    },
+    {
+      "file": "-Users-yossefashraf-Documents-CodexMitchDesigns-Titan__fe0d6715-706a-43c5-b21b-86d004c03c7c.json",
+      "project": "-Users-yossefashraf-Documents-CodexMitchDesigns-Titan",
+      "session_id": "fe0d6715-706a-43c5-b21b-86d004c03c7c",
+      "title": "Abu Auf WooCommerce Business Central integration",
+      "messages": 590,
+      "by_role": {
+        "user": 215,
+        "assistant": 336,
+        "system": 15,
+        "attachment": 24
+      },
+      "first_timestamp": "2026-08-30T10:21:28.756Z",
+      "last_timestamp": "2026-08-30T15:17:54.687Z",
+      "parse_errors": 0
+    },
+    {
+      "file": "-Users-yossefashraf-Documents-CodexMitchDesigns-Titan__ebdbe054-58e9-4c4e-83e9-aef2f3eebdce.json",
+      "project": "-Users-yossefashraf-Documents-CodexMitchDesigns-Titan",
+      "session_id": "ebdbe054-58e9-4c4e-83e9-aef2f3eebdce",
+      "title": "Admin Orders API implementation plan",
+      "messages": 1429,
+      "by_role": {
+        "user": 463,
+        "assistant": 850,
+        "attachment": 64,
+        "system": 52
+      },
+      "first_timestamp": "2026-08-25T06:50:36.003Z",
+      "last_timestamp": "2026-08-30T10:13:38.442Z",
+      "parse_errors": 0
+    },
+    {
+      "file": "-Users-yossefashraf-Documents-CodexMitchDesigns-Titan__91ddb852-e0ad-4f6e-8ce9-31b27572a0f6.json",
+      "project": "-Users-yossefashraf-Documents-CodexMitchDesigns-Titan",
+      "session_id": "91ddb852-e0ad-4f6e-8ce9-31b27572a0f6",
+      "title": null,
+      "messages": 1045,
+      "by_role": {
+        "user": 342,
+        "assistant": 636,
+        "attachment": 29,
+        "system": 38
+      },
+      "first_timestamp": "2026-08-25T06:50:36.003Z",
+      "last_timestamp": "2026-08-30T10:00:47.114Z",
+      "parse_errors": 0
+    },
+    {
+      "file": "subagents__agent-adbe6ac1f0cdea4bf.json",
+      "project": "subagents",
+      "session_id": "agent-adbe6ac1f0cdea4bf",
+      "title": null,
+      "messages": 101,
+      "by_role": {
+        "user": 36,
+        "assistant": 65
+      },
+      "first_timestamp": "2026-08-25T10:02:00.719Z",
+      "last_timestamp": "2026-08-25T10:09:24.059Z",
+      "parse_errors": 0
+    },
+    {
+      "file": "-Users-yossefashraf-Documents-CodexMitchDesigns-Titancopy__7a1d92a0-e4fc-476c-9049-2eb8dc7ab46e.json",
+      "project": "-Users-yossefashraf-Documents-CodexMitchDesigns-Titancopy",
+      "session_id": "7a1d92a0-e4fc-476c-9049-2eb8dc7ab46e",
+      "title": "Passwordless email login plan",
+      "messages": 446,
+      "by_role": {
+        "user": 161,
+        "assistant": 258,
+        "system": 13,
+        "attachment": 14
+      },
+      "first_timestamp": "2026-08-23T08:45:17.803Z",
+      "last_timestamp": "2026-08-23T11:03:39.630Z",
+      "parse_errors": 0
+    },
+    {
+      "file": "-Users-yossefashraf-Documents-CodexMitchDesigns-Titan__b3957333-2074-4c8b-8b87-888d9affb017.json",
+      "project": "-Users-yossefashraf-Documents-CodexMitchDesigns-Titan",
+      "session_id": "b3957333-2074-4c8b-8b87-888d9affb017",
+      "title": "قراءة ملفات Titan",
+      "messages": 629,
+      "by_role": {
+        "user": 220,
+        "assistant": 369,
+        "system": 28,
+        "attachment": 12
+      },
+      "first_timestamp": "2026-08-20T14:51:41.565Z",
+      "last_timestamp": "2026-08-23T10:28:50.699Z",
+      "parse_errors": 0
+    },
+    {
+      "file": "-Users-yossefashraf-Documents-CodexMitchDesigns-Titan__b0c59e81-03e9-4a0c-b655-bdd5452aaeb5.json",
+      "project": "-Users-yossefashraf-Documents-CodexMitchDesigns-Titan",
+      "session_id": "b0c59e81-03e9-4a0c-b655-bdd5452aaeb5",
+      "title": "AbuAuf login password-free email verification",
+      "messages": 69,
+      "by_role": {
+        "user": 27,
+        "assistant": 40,
+        "system": 2
+      },
+      "first_timestamp": "2026-08-23T08:00:44.818Z",
+      "last_timestamp": "2026-08-23T09:20:29.536Z",
+      "parse_errors": 0
+    },
+    {
+      "file": "subagents__agent-aef4f1d86e5d804e8.json",
+      "project": "subagents",
+      "session_id": "agent-aef4f1d86e5d804e8",
+      "title": null,
+      "messages": 52,
+      "by_role": {
+        "user": 21,
+        "assistant": 31
+      },
+      "first_timestamp": "2026-08-23T08:22:03.855Z",
+      "last_timestamp": "2026-08-23T08:23:57.935Z",
+      "parse_errors": 0
+    },
+    {
+      "file": "subagents__agent-af406c582e5314cb6.json",
+      "project": "subagents",
+      "session_id": "agent-af406c582e5314cb6",
+      "title": null,
+      "messages": 124,
+      "by_role": {
+        "user": 51,
+        "assistant": 73
+      },
+      "first_timestamp": "2026-08-23T08:01:12.539Z",
+      "last_timestamp": "2026-08-23T08:04:37.988Z",
+      "parse_errors": 0
+    },
+    {
+      "file": "subagents__agent-a50259f2a51a9cd03.json",
+      "project": "subagents",
+      "session_id": "agent-a50259f2a51a9cd03",
+      "title": null,
+      "messages": 83,
+      "by_role": {
+        "user": 33,
+        "assistant": 50
+      },
+      "first_timestamp": "2026-08-20T14:56:33.332Z",
+      "last_timestamp": "2026-08-20T14:59:21.237Z",
+      "parse_errors": 0
+    },
+    {
+      "file": "-Users-yossefashraf-Documents-CodexMitchDesigns-AbuAuf__7fb092cf-c60b-4121-b9f8-beefdc170a38.json",
+      "project": "-Users-yossefashraf-Documents-CodexMitchDesigns-AbuAuf",
+      "session_id": "7fb092cf-c60b-4121-b9f8-beefdc170a38",
+      "title": "إنشاء API للوصفات",
+      "messages": 105,
+      "by_role": {
+        "user": 37,
+        "assistant": 64,
+        "system": 4
+      },
+      "first_timestamp": "2026-07-28T08:58:28.854Z",
+      "last_timestamp": "2026-08-20T11:50:27.830Z",
+      "parse_errors": 0
+    },
+    {
+      "file": "-Users-yossefashraf-Documents-CodexMitchDesigns-Ecral__c8ab94c7-2f32-4818-9b19-e15363116d5a.json",
+      "project": "-Users-yossefashraf-Documents-CodexMitchDesigns-Ecral",
+      "session_id": "c8ab94c7-2f32-4818-9b19-e15363116d5a",
+      "title": "ISS-1160 Booking vehicle assignment requirement",
+      "messages": 234,
+      "by_role": {
+        "user": 85,
+        "assistant": 137,
+        "system": 10,
+        "attachment": 2
+      },
+      "first_timestamp": "2026-08-18T15:56:18.973Z",
+      "last_timestamp": "2026-08-20T09:29:13.500Z",
+      "parse_errors": 0
+    },
+    {
+      "file": "-Users-yossefashraf-Documents-CodexMitchDesigns-Ecral__748f0f0f-b419-45b2-b460-3e6a07500d75.json",
+      "project": "-Users-yossefashraf-Documents-CodexMitchDesigns-Ecral",
+      "session_id": "748f0f0f-b419-45b2-b460-3e6a07500d75",
+      "title": "Rental Limo class visibility",
+      "messages": 468,
+      "by_role": {
+        "user": 156,
+        "assistant": 282,
+        "system": 27,
+        "attachment": 3
+      },
+      "first_timestamp": "2026-08-18T10:53:08.831Z",
+      "last_timestamp": "2026-08-18T15:47:31.200Z",
+      "parse_errors": 0
+    },
+    {
+      "file": "-Users-yossefashraf-Documents-CodexMitchDesigns-Ecral__4c001382-3662-4cec-af28-cc53e5b6c3ac.json",
+      "project": "-Users-yossefashraf-Documents-CodexMitchDesigns-Ecral",
+      "session_id": "4c001382-3662-4cec-af28-cc53e5b6c3ac",
+      "title": "Cron job للحجز المرفوض",
+      "messages": 75,
+      "by_role": {
+        "user": 24,
+        "assistant": 43,
+        "system": 5,
+        "attachment": 3
+      },
+      "first_timestamp": "2026-08-18T09:50:29.321Z",
+      "last_timestamp": "2026-08-18T13:10:49.512Z",
+      "parse_errors": 0
+    },
+    {
+      "file": "subagents__agent-aca3a3a338fe74cae.json",
+      "project": "subagents",
+      "session_id": "agent-aca3a3a338fe74cae",
+      "title": null,
+      "messages": 62,
+      "by_role": {
+        "user": 26,
+        "assistant": 36
+      },
+      "first_timestamp": "2026-08-18T10:53:33.744Z",
+      "last_timestamp": "2026-08-18T10:54:46.803Z",
+      "parse_errors": 0
+    },
+    {
+      "file": "subagents__agent-a29e2f59c3b1f4ab9.json",
+      "project": "subagents",
+      "session_id": "agent-a29e2f59c3b1f4ab9",
+      "title": null,
+      "messages": 2,
+      "by_role": {
+        "user": 1,
+        "assistant": 1
+      },
+      "first_timestamp": "2026-08-18T09:52:07.370Z",
+      "last_timestamp": "2026-08-18T09:52:09.620Z",
+      "parse_errors": 0
+    },
+    {
+      "file": "subagents__agent-a34d0a1b5ab4a2541.json",
+      "project": "subagents",
+      "session_id": "agent-a34d0a1b5ab4a2541",
+      "title": null,
+      "messages": 39,
+      "by_role": {
+        "user": 15,
+        "assistant": 24
+      },
+      "first_timestamp": "2026-08-18T09:50:42.522Z",
+      "last_timestamp": "2026-08-18T09:51:41.325Z",
+      "parse_errors": 0
+    },
+    {
+      "file": "subagents__agent-a064a23546ff5498a.json",
+      "project": "subagents",
+      "session_id": "agent-a064a23546ff5498a",
+      "title": null,
+      "messages": 2,
+      "by_role": {
+        "user": 1,
+        "assistant": 1
+      },
+      "first_timestamp": "2026-08-18T09:50:52.369Z",
+      "last_timestamp": "2026-08-18T09:50:55.518Z",
+      "parse_errors": 0
+    },
+    {
+      "file": "-Users-yossefashraf-Documents-CodexMitchDesigns-Ecral__fdc992f9-ce8a-4cb5-93a1-f106fe0d8d7c.json",
+      "project": "-Users-yossefashraf-Documents-CodexMitchDesigns-Ecral",
+      "session_id": "fdc992f9-ce8a-4cb5-93a1-f106fe0d8d7c",
+      "title": "Booking rejection document reupload",
+      "messages": 103,
+      "by_role": {
+        "user": 34,
+        "assistant": 61,
+        "attachment": 2,
+        "system": 6
+      },
+      "first_timestamp": "2026-08-18T08:17:31.390Z",
+      "last_timestamp": "2026-08-18T09:28:05.826Z",
+      "parse_errors": 0
+    },
+    {
+      "file": "subagents__agent-a381740defbdcf0d4.json",
+      "project": "subagents",
+      "session_id": "agent-a381740defbdcf0d4",
+      "title": null,
+      "messages": 18,
+      "by_role": {
+        "user": 7,
+        "assistant": 11
+      },
+      "first_timestamp": "2026-08-18T08:26:50.495Z",
+      "last_timestamp": "2026-08-18T08:27:35.828Z",
+      "parse_errors": 0
+    },
+    {
+      "file": "subagents__agent-ade42674077bacd68.json",
+      "project": "subagents",
+      "session_id": "agent-ade42674077bacd68",
+      "title": null,
+      "messages": 23,
+      "by_role": {
+        "user": 10,
+        "assistant": 13
+      },
+      "first_timestamp": "2026-08-18T08:21:17.945Z",
+      "last_timestamp": "2026-08-18T08:21:49.393Z",
+      "parse_errors": 0
+    },
+    {
+      "file": "subagents__agent-af9fb9292be9065bb.json",
+      "project": "subagents",
+      "session_id": "agent-af9fb9292be9065bb",
+      "title": null,
+      "messages": 45,
+      "by_role": {
+        "user": 20,
+        "assistant": 25
+      },
+      "first_timestamp": "2026-08-18T08:19:57.432Z",
+      "last_timestamp": "2026-08-18T08:20:45.180Z",
+      "parse_errors": 0
+    },
+    {
+      "file": "subagents__agent-a1a5ccf9a3c3fa877.json",
+      "project": "subagents",
+      "session_id": "agent-a1a5ccf9a3c3fa877",
+      "title": null,
+      "messages": 82,
+      "by_role": {
+        "user": 33,
+        "assistant": 49
+      },
+      "first_timestamp": "2026-08-18T08:17:47.267Z",
+      "last_timestamp": "2026-08-18T08:19:29.101Z",
+      "parse_errors": 0
+    },
+    {
+      "file": "subagents__agent-a654bc69ab5792d1e.json",
+      "project": "subagents",
+      "session_id": "agent-a654bc69ab5792d1e",
+      "title": null,
+      "messages": 2,
+      "by_role": {
+        "user": 1,
+        "assistant": 1
+      },
+      "first_timestamp": "2026-08-18T08:18:20.690Z",
+      "last_timestamp": "2026-08-18T08:18:25.569Z",
+      "parse_errors": 0
+    },
+    {
+      "file": "subagents__agent-a5807752bb773c7c3.json",
+      "project": "subagents",
+      "session_id": "agent-a5807752bb773c7c3",
+      "title": null,
+      "messages": 14,
+      "by_role": {
+        "user": 6,
+        "assistant": 8
+      },
+      "first_timestamp": "2026-08-18T08:18:04.403Z",
+      "last_timestamp": "2026-08-18T08:18:23.220Z",
+      "parse_errors": 0
+    },
+    {
+      "file": "-Users-yossefashraf-Documents-CodexMitchDesigns-Titan__1cbbbc33-bbe2-44dd-9414-59499087d447.json",
+      "project": "-Users-yossefashraf-Documents-CodexMitchDesigns-Titan",
+      "session_id": "1cbbbc33-bbe2-44dd-9414-59499087d447",
+      "title": "إضافة مفتاح لأقل سعر في الفئة الكاملة",
+      "messages": 277,
+      "by_role": {
+        "user": 95,
+        "assistant": 170,
+        "attachment": 6,
+        "system": 6
+      },
+      "first_timestamp": "2026-08-16T14:35:59.160Z",
+      "last_timestamp": "2026-08-16T15:15:33.011Z",
+      "parse_errors": 0
+    },
+    {
+      "file": "-Users-yossefashraf-Documents-CodexMitchDesigns-Titan-Modules__b2e24402-865e-4a26-88b5-ad7356c57a77.json",
+      "project": "-Users-yossefashraf-Documents-CodexMitchDesigns-Titan-Modules",
+      "session_id": "b2e24402-865e-4a26-88b5-ad7356c57a77",
+      "title": "إصلاح عدم إرجاع description في APIs",
+      "messages": 33,
+      "by_role": {
+        "user": 11,
+        "assistant": 19,
+        "system": 3
+      },
+      "first_timestamp": "2026-08-16T14:34:18.366Z",
+      "last_timestamp": "2026-08-16T14:40:12.184Z",
+      "parse_errors": 0
+    },
+    {
+      "file": "subagents__agent-afaa57128d1beb026.json",
+      "project": "subagents",
+      "session_id": "agent-afaa57128d1beb026",
+      "title": null,
+      "messages": 105,
+      "by_role": {
+        "user": 42,
+        "assistant": 63
+      },
+      "first_timestamp": "2026-08-16T14:37:48.855Z",
+      "last_timestamp": "2026-08-16T14:39:55.002Z",
+      "parse_errors": 0
+    },
+    {
+      "file": "subagents__agent-a8c0a0cbe5387a89c.json",
+      "project": "subagents",
+      "session_id": "agent-a8c0a0cbe5387a89c",
+      "title": null,
+      "messages": 55,
+      "by_role": {
+        "user": 22,
+        "assistant": 33
+      },
+      "first_timestamp": "2026-08-16T14:36:30.644Z",
+      "last_timestamp": "2026-08-16T14:37:34.990Z",
+      "parse_errors": 0
+    },
+    {
+      "file": "subagents__agent-adfeb89ee2a66e4f0.json",
+      "project": "subagents",
+      "session_id": "agent-adfeb89ee2a66e4f0",
+      "title": null,
+      "messages": 30,
+      "by_role": {
+        "user": 11,
+        "assistant": 19
+      },
+      "first_timestamp": "2026-08-16T14:36:48.616Z",
+      "last_timestamp": "2026-08-16T14:37:32.038Z",
+      "parse_errors": 0
+    },
+    {
+      "file": "subagents__agent-a4338aac2b4c4f0d6.json",
+      "project": "subagents",
+      "session_id": "agent-a4338aac2b4c4f0d6",
+      "title": null,
+      "messages": 75,
+      "by_role": {
+        "user": 26,
+        "assistant": 49
+      },
+      "first_timestamp": "2026-08-16T14:34:30.838Z",
+      "last_timestamp": "2026-08-16T14:36:32.422Z",
+      "parse_errors": 0
+    },
+    {
+      "file": "-Users-yossefashraf-Documents-CodexMitchDesigns-Titan__1b4a6996-ab3e-4cfc-94c2-bbee5fae3b79.json",
+      "project": "-Users-yossefashraf-Documents-CodexMitchDesigns-Titan",
+      "session_id": "1b4a6996-ab3e-4cfc-94c2-bbee5fae3b79",
+      "title": "فهم الكود القديم والحالي",
+      "messages": 1673,
+      "by_role": {
+        "user": 571,
+        "assistant": 989,
+        "system": 66,
+        "attachment": 47
+      },
+      "first_timestamp": "2026-08-13T08:40:54.739Z",
+      "last_timestamp": "2026-08-16T13:47:52.538Z",
+      "parse_errors": 0
+    },
+    {
+      "file": "-Users-yossefashraf-Documents-CodexMitchDesigns-Titan__c9253aca-a257-4973-b2e6-2d39c0738794.json",
+      "project": "-Users-yossefashraf-Documents-CodexMitchDesigns-Titan",
+      "session_id": "c9253aca-a257-4973-b2e6-2d39c0738794",
+      "title": "تحسين سرعة وأداء تقرير OrderPage",
+      "messages": 472,
+      "by_role": {
+        "user": 152,
+        "assistant": 289,
+        "system": 17,
+        "attachment": 14
+      },
+      "first_timestamp": "2026-08-16T07:44:26.526Z",
+      "last_timestamp": "2026-08-16T11:00:28.964Z",
+      "parse_errors": 0
+    },
+    {
+      "file": "subagents__agent-a2b31fbae33a32c0c.json",
+      "project": "subagents",
+      "session_id": "agent-a2b31fbae33a32c0c",
+      "title": null,
+      "messages": 43,
+      "by_role": {
+        "user": 18,
+        "assistant": 25
+      },
+      "first_timestamp": "2026-08-16T07:44:52.757Z",
+      "last_timestamp": "2026-08-16T07:46:33.958Z",
+      "parse_errors": 0
+    },
+    {
+      "file": "-Users-yossefashraf-Documents-CodexMitchDesigns-Ecral__37f7f77a-b07f-43e2-b39d-341dab5c5777.json",
+      "project": "-Users-yossefashraf-Documents-CodexMitchDesigns-Ecral",
+      "session_id": "37f7f77a-b07f-43e2-b39d-341dab5c5777",
+      "title": "إصلاح مشكلة الحجز بعد ٣٠-٨",
+      "messages": 60,
+      "by_role": {
+        "user": 21,
+        "assistant": 34,
+        "system": 4,
+        "attachment": 1
+      },
+      "first_timestamp": "2026-08-13T11:55:43.936Z",
+      "last_timestamp": "2026-08-13T14:42:58.856Z",
+      "parse_errors": 0
+    },
+    {
+      "file": "subagents__agent-a615cc265fa9482d3.json",
+      "project": "subagents",
+      "session_id": "agent-a615cc265fa9482d3",
+      "title": null,
+      "messages": 20,
+      "by_role": {
+        "user": 8,
+        "assistant": 12
+      },
+      "first_timestamp": "2026-08-13T14:41:29.759Z",
+      "last_timestamp": "2026-08-13T14:41:58.090Z",
+      "parse_errors": 0
+    },
+    {
+      "file": "subagents__agent-aff4af140613c86c9.json",
+      "project": "subagents",
+      "session_id": "agent-aff4af140613c86c9",
+      "title": null,
+      "messages": 17,
+      "by_role": {
+        "user": 7,
+        "assistant": 10
+      },
+      "first_timestamp": "2026-08-13T12:00:52.741Z",
+      "last_timestamp": "2026-08-13T12:01:15.407Z",
+      "parse_errors": 0
+    },
+    {
+      "file": "subagents__agent-a8b7882cb0d3f4ff8.json",
+      "project": "subagents",
+      "session_id": "agent-a8b7882cb0d3f4ff8",
+      "title": null,
+      "messages": 29,
+      "by_role": {
+        "user": 11,
+        "assistant": 18
+      },
+      "first_timestamp": "2026-08-13T12:00:08.178Z",
+      "last_timestamp": "2026-08-13T12:00:44.199Z",
+      "parse_errors": 0
+    },
+    {
+      "file": "subagents__agent-a170c8b8b5be69d0a.json",
+      "project": "subagents",
+      "session_id": "agent-a170c8b8b5be69d0a",
+      "title": null,
+      "messages": 58,
+      "by_role": {
+        "user": 22,
+        "assistant": 36
+      },
+      "first_timestamp": "2026-08-13T11:55:58.974Z",
+      "last_timestamp": "2026-08-13T11:57:35.984Z",
+      "parse_errors": 0
+    },
+    {
+      "file": "-Users-yossefashraf-Documents-CodexMitchDesigns-Ecral__6dfc38bb-399d-43be-bd7c-c8fdf3c6895b.json",
+      "project": "-Users-yossefashraf-Documents-CodexMitchDesigns-Ecral",
+      "session_id": "6dfc38bb-399d-43be-bd7c-c8fdf3c6895b",
+      "title": "Synchronize booking and trip statuses",
+      "messages": 115,
+      "by_role": {
+        "user": 39,
+        "assistant": 66,
+        "system": 2,
+        "attachment": 8
+      },
+      "first_timestamp": "2026-08-13T10:42:49.980Z",
+      "last_timestamp": "2026-08-13T11:39:52.783Z",
+      "parse_errors": 0
+    },
+    {
+      "file": "subagents__agent-a0860ca1dacb21aeb.json",
+      "project": "subagents",
+      "session_id": "agent-a0860ca1dacb21aeb",
+      "title": null,
+      "messages": 33,
+      "by_role": {
+        "user": 14,
+        "assistant": 19
+      },
+      "first_timestamp": "2026-08-13T11:37:27.400Z",
+      "last_timestamp": "2026-08-13T11:38:15.059Z",
+      "parse_errors": 0
+    },
+    {
+      "file": "subagents__agent-aac37e50387674879.json",
+      "project": "subagents",
+      "session_id": "agent-aac37e50387674879",
+      "title": null,
+      "messages": 60,
+      "by_role": {
+        "user": 24,
+        "assistant": 36
+      },
+      "first_timestamp": "2026-08-13T11:10:37.370Z",
+      "last_timestamp": "2026-08-13T11:12:48.315Z",
+      "parse_errors": 0
+    },
+    {
+      "file": "subagents__agent-af8e0c679b66e14ca.json",
+      "project": "subagents",
+      "session_id": "agent-af8e0c679b66e14ca",
+      "title": null,
+      "messages": 103,
+      "by_role": {
+        "user": 43,
+        "assistant": 60
+      },
+      "first_timestamp": "2026-08-13T10:51:31.673Z",
+      "last_timestamp": "2026-08-13T10:58:23.574Z",
+      "parse_errors": 0
+    },
+    {
+      "file": "subagents__agent-af6608bf173972bc3.json",
+      "project": "subagents",
+      "session_id": "agent-af6608bf173972bc3",
+      "title": null,
+      "messages": 83,
+      "by_role": {
+        "user": 35,
+        "assistant": 48
+      },
+      "first_timestamp": "2026-08-13T10:42:58.848Z",
+      "last_timestamp": "2026-08-13T10:44:50.034Z",
+      "parse_errors": 0
+    },
+    {
+      "file": "subagents__agent-a4465298de6b56f8b.json",
+      "project": "subagents",
+      "session_id": "agent-a4465298de6b56f8b",
+      "title": null,
+      "messages": 48,
+      "by_role": {
+        "user": 22,
+        "assistant": 26
+      },
+      "first_timestamp": "2026-08-13T08:57:37.306Z",
+      "last_timestamp": "2026-08-13T08:59:04.649Z",
+      "parse_errors": 0
+    },
+    {
+      "file": "subagents__agent-abbbd43c0bc249d74.json",
+      "project": "subagents",
+      "session_id": "agent-abbbd43c0bc249d74",
+      "title": null,
+      "messages": 37,
+      "by_role": {
+        "user": 15,
+        "assistant": 22
+      },
+      "first_timestamp": "2026-08-13T08:47:09.835Z",
+      "last_timestamp": "2026-08-13T08:48:07.240Z",
+      "parse_errors": 0
+    },
+    {
+      "file": "subagents__agent-a643e9df435a2b92e.json",
+      "project": "subagents",
+      "session_id": "agent-a643e9df435a2b92e",
+      "title": null,
+      "messages": 43,
+      "by_role": {
+        "user": 18,
+        "assistant": 25
+      },
+      "first_timestamp": "2026-08-13T08:41:13.946Z",
+      "last_timestamp": "2026-08-13T08:42:35.688Z",
+      "parse_errors": 0
+    },
+    {
+      "file": "-Users-yossefashraf-Documents-CodexMitchDesigns-Titan__59add32d-8f32-4201-b75e-7af4d12e0aba.json",
+      "project": "-Users-yossefashraf-Documents-CodexMitchDesigns-Titan",
+      "session_id": "59add32d-8f32-4201-b75e-7af4d12e0aba",
+      "title": "إضافة إشعارات توفر المنتجات والفروع",
+      "messages": 389,
+      "by_role": {
+        "user": 133,
+        "assistant": 222,
+        "system": 15,
+        "attachment": 19
+      },
+      "first_timestamp": "2026-08-10T13:55:57.563Z",
+      "last_timestamp": "2026-08-10T15:17:42.903Z",
+      "parse_errors": 0
+    },
+    {
+      "file": "subagents__agent-aec6b6b3704101eeb.json",
+      "project": "subagents",
+      "session_id": "agent-aec6b6b3704101eeb",
+      "title": null,
+      "messages": 50,
+      "by_role": {
+        "user": 21,
+        "assistant": 29
+      },
+      "first_timestamp": "2026-08-10T13:56:26.491Z",
+      "last_timestamp": "2026-08-10T13:59:55.535Z",
+      "parse_errors": 0
+    }
+  ]
+}

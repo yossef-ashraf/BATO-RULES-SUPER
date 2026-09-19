@@ -1,0 +1,82 @@
+{
+  "repo": "mitchdesigns-com/Ecral-be",
+  "pr_number": 821,
+  "title": "feat: add site-side rental and limousine booking requests and services.",
+  "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/821",
+  "state": "closed",
+  "author": "yossef-ashraf-MD",
+  "created_at": "2026-01-21T10:08:21Z",
+  "updated_at": "2026-01-22T09:38:54Z",
+  "exported_at": "2026-09-10T09:44:34.403Z",
+  "counts": {
+    "review_summaries": 2,
+    "inline_comments": 4,
+    "conversation_comments": 0
+  },
+  "reviewers": [
+    "nadermohamed1998",
+    "yossef-ashraf-MD"
+  ],
+  "comments": [
+    {
+      "kind": "review_summary",
+      "reviewer": "nadermohamed1998",
+      "state": "CHANGES_REQUESTED",
+      "body": "",
+      "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/821#pullrequestreview-3686571091",
+      "submitted_at": "2026-01-21T10:55:12Z"
+    },
+    {
+      "kind": "review_summary",
+      "reviewer": "nadermohamed1998",
+      "state": "COMMENTED",
+      "body": "You removed the validation from the service and just created a new function then called it without adding the needed login!\r\nPlease elaborate.",
+      "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/821#pullrequestreview-3687520812",
+      "submitted_at": "2026-01-21T14:22:57Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "nadermohamed1998",
+      "file": "Modules/Booking/app/Http/Services/Site/LimousineBookingService.php",
+      "line": 391,
+      "code_context": "@@ -386,18 +386,20 @@ public function create($request)\n             $paymentMethod = $this->paymentMethodRepository->findById($paymentAndNotes['payment_method_id']);\n             $customer = $booking->customer;\n             if ($paymentMethod->code == 'wallet') {\n-                if ($customer->wallet < $calculatedData['total_amount']) {\n+                $amountToDeduct = (float) ($paymentAndNotes['paid_amount'] ?? $calculatedData['total_amount']);\n+                $paymentStatus = $paymentAndNotes['payment_status'];\n+                if ($customer->wallet < $amountToDeduct) {",
+      "body": "Better to make the validation in the formRequest only",
+      "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/821#discussion_r2712032475",
+      "in_reply_to": null,
+      "created_at": "2026-01-21T10:54:26Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "nadermohamed1998",
+      "file": "Modules/Booking/app/Http/Services/Site/RentalBookingService.php",
+      "line": 243,
+      "code_context": "@@ -238,19 +238,21 @@ public function create($data)\n             $currencyCode = $defaultCurrency ? $defaultCurrency->code : 'EGP'; // TODO: get the currency from the front-end\n \n             if ($paymentMethod->code == 'wallet') {\n-                if ($customer->wallet < $booking->total_amount) {\n+                $amountToDeduct = (float) ($paymentAndNotes['amount_paid'] ?? $booking->total_amount);\n+                $paymentStatus = $paymentAndNotes['payment_status'];\n+                if ($customer->wallet < $amountToDeduct) {",
+      "body": "Better to make the validation in the formRequest only",
+      "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/821#discussion_r2712035341",
+      "in_reply_to": null,
+      "created_at": "2026-01-21T10:55:04Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "yossef-ashraf-MD",
+      "file": "Modules/Booking/app/Http/Services/Site/LimousineBookingService.php",
+      "line": 391,
+      "code_context": "@@ -386,18 +386,20 @@ public function create($request)\n             $paymentMethod = $this->paymentMethodRepository->findById($paymentAndNotes['payment_method_id']);\n             $customer = $booking->customer;\n             if ($paymentMethod->code == 'wallet') {\n-                if ($customer->wallet < $calculatedData['total_amount']) {\n+                $amountToDeduct = (float) ($paymentAndNotes['paid_amount'] ?? $calculatedData['total_amount']);\n+                $paymentStatus = $paymentAndNotes['payment_status'];\n+                if ($customer->wallet < $amountToDeduct) {",
+      "body": "On it\r\n\r\n",
+      "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/821#discussion_r2712042381",
+      "in_reply_to": 2712032475,
+      "created_at": "2026-01-21T10:56:31Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "yossef-ashraf-MD",
+      "file": "Modules/Booking/app/Http/Services/Site/RentalBookingService.php",
+      "line": 243,
+      "code_context": "@@ -238,19 +238,21 @@ public function create($data)\n             $currencyCode = $defaultCurrency ? $defaultCurrency->code : 'EGP'; // TODO: get the currency from the front-end\n \n             if ($paymentMethod->code == 'wallet') {\n-                if ($customer->wallet < $booking->total_amount) {\n+                $amountToDeduct = (float) ($paymentAndNotes['amount_paid'] ?? $booking->total_amount);\n+                $paymentStatus = $paymentAndNotes['payment_status'];\n+                if ($customer->wallet < $amountToDeduct) {",
+      "body": "On it\r\n",
+      "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/821#discussion_r2712042925",
+      "in_reply_to": 2712035341,
+      "created_at": "2026-01-21T10:56:39Z"
+    }
+  ]
+}

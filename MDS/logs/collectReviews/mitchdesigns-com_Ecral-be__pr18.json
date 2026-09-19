@@ -1,0 +1,28 @@
+{
+  "repo": "mitchdesigns-com/Ecral-be",
+  "pr_number": 18,
+  "title": "Feature/vehicles",
+  "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/18",
+  "state": "closed",
+  "author": "yossef-ashraf-MD",
+  "created_at": "2025-05-29T12:18:50Z",
+  "updated_at": "2025-06-10T11:54:55Z",
+  "exported_at": "2026-09-10T09:41:38.545Z",
+  "counts": {
+    "review_summaries": 0,
+    "inline_comments": 0,
+    "conversation_comments": 1
+  },
+  "reviewers": [
+    "yossef-ashraf-MD"
+  ],
+  "comments": [
+    {
+      "kind": "pr_conversation_comment",
+      "reviewer": "yossef-ashraf-MD",
+      "body": "[Vehicle Management APIs.postman_collection.json](https://github.com/user-attachments/files/20553460/Vehicle.Management.APIs.postman_collection.json)\r\n",
+      "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/18#issuecomment-2931030099",
+      "created_at": "2025-06-02T14:36:06Z"
+    }
+  ]
+}

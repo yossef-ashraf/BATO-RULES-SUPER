@@ -1,0 +1,62 @@
+{
+  "repo": "mitchdesigns-com/orderbase-core",
+  "pr_number": 968,
+  "title": "Task/send notfiy",
+  "url": "https://github.com/mitchdesigns-com/orderbase-core/pull/968",
+  "state": "closed",
+  "author": "yossef-ashraf-MD",
+  "created_at": "2025-05-27T12:11:40Z",
+  "updated_at": "2025-07-15T10:12:00Z",
+  "exported_at": "2026-09-10T09:41:40.652Z",
+  "counts": {
+    "review_summaries": 3,
+    "inline_comments": 0,
+    "conversation_comments": 2
+  },
+  "reviewers": [
+    "nadermohamed1998",
+    "Ahmed-Fathy-1",
+    "john0132",
+    "yossef-ashraf-MD"
+  ],
+  "comments": [
+    {
+      "kind": "review_summary",
+      "reviewer": "nadermohamed1998",
+      "state": "CHANGES_REQUESTED",
+      "body": "- Clear the cart abandonment job (remove unnecessary data)\r\n- In-activity job will be on the last login or the last order created\r\n- Send reorder reminder query is not fulfilling the incomplete orders [order created but never completed]",
+      "url": "https://github.com/mitchdesigns-com/orderbase-core/pull/968#pullrequestreview-2871595001",
+      "submitted_at": "2025-05-27T15:37:11Z"
+    },
+    {
+      "kind": "review_summary",
+      "reviewer": "Ahmed-Fathy-1",
+      "state": "APPROVED",
+      "body": "",
+      "url": "https://github.com/mitchdesigns-com/orderbase-core/pull/968#pullrequestreview-2895807218",
+      "submitted_at": "2025-06-04T08:33:40Z"
+    },
+    {
+      "kind": "review_summary",
+      "reviewer": "john0132",
+      "state": "APPROVED",
+      "body": "",
+      "url": "https://github.com/mitchdesigns-com/orderbase-core/pull/968#pullrequestreview-2895810100",
+      "submitted_at": "2025-06-04T08:34:39Z"
+    },
+    {
+      "kind": "pr_conversation_comment",
+      "reviewer": "yossef-ashraf-MD",
+      "body": "@nadermohamed1998 I'll use this to https://github.com/mitchdesigns-com/Titan-new/issues/969",
+      "url": "https://github.com/mitchdesigns-com/orderbase-core/pull/968#issuecomment-2934484763",
+      "created_at": "2025-06-03T10:06:39Z"
+    },
+    {
+      "kind": "pr_conversation_comment",
+      "reviewer": "yossef-ashraf-MD",
+      "body": "```\r\ncurl --location --request PUT 'http://127.0.0.1:8000/api/mobile/auth/language' \\\r\n--header 'Content-Type: application/json' \\\r\n--header 'Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vMTI3LjAuMC4xOjgwMDAvYXBpL2F1dGgvbG9naW4iLCJpYXQiOjE3NDg5NTMzMzYsIm5iZiI6MTc0ODk1MzMzNiwianRpIjoiTDdXbkMwYWVoQXRzcjBScSIsInN1YiI6IjIiLCJwcnYiOiIyM2JkNWM4OTQ5ZjYwMGFkYjM5ZTcwMWM0MDA4NzJkYjdhNTk3NmY3In0.GM74ZKUHnqc23nP0EHgWFvvL_YmTR85aJchE0CF42WM' \\\r\n--data '{\r\n        \"language\": \"ar\"\r\n}'\r\n```\r\n\r\n\r\n```\r\ncurl --location 'http://127.0.0.1:8000/api/mobile/auth/language' \\\r\n--header 'Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vMTI3LjAuMC4xOjgwMDAvYXBpL2F1dGgvbG9naW4iLCJpYXQiOjE3NDg5NTMzMzYsIm5iZiI6MTc0ODk1MzMzNiwianRpIjoiTDdXbkMwYWVoQXRzcjBScSIsInN1YiI6IjIiLCJwcnYiOiIyM2JkNWM4OTQ5ZjYwMGFkYjM5ZTcwMWM0MDA4NzJkYjdhNTk3NmY3In0.GM74ZKUHnqc23nP0EHgWFvvL_YmTR85aJchE0CF42WM'\r\n```",
+      "url": "https://github.com/mitchdesigns-com/orderbase-core/pull/968#issuecomment-2934997923",
+      "created_at": "2025-06-03T12:26:28Z"
+    }
+  ]
+}

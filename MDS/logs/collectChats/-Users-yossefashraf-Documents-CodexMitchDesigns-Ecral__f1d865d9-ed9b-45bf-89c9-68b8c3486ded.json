@@ -1,0 +1,433 @@
+{
+  "project": "-Users-yossefashraf-Documents-CodexMitchDesigns-Ecral",
+  "session_id": "f1d865d9-ed9b-45bf-89c9-68b8c3486ded",
+  "source": "claude_local",
+  "source_file": "/Users/yossefashraf/.claude/projects/-Users-yossefashraf-Documents-CodexMitchDesigns-Ecral/f1d865d9-ed9b-45bf-89c9-68b8c3486ded.jsonl",
+  "title": "ADMIN-API-STATUS والـ SESSION-LOG",
+  "summary": null,
+  "exported_at": "2026-09-10T09:18:07.127Z",
+  "session_mtime": "2026-09-03T08:28:39.181Z",
+  "first_timestamp": "2026-09-03T08:27:58.985Z",
+  "last_timestamp": "2026-09-03T08:28:25.580Z",
+  "git_branches": [
+    "feat/rental-half-day-durations"
+  ],
+  "cwds": [
+    "/Users/yossefashraf/Documents/CodexMitchDesigns/Ecral"
+  ],
+  "models": [
+    "claude-opus-5"
+  ],
+  "counts": {
+    "messages": 9,
+    "by_role": {
+      "user": 4,
+      "assistant": 5
+    },
+    "by_block_kind": {
+      "text": 3,
+      "tool_use": 3,
+      "tool_result": 3
+    }
+  },
+  "total_usage": {
+    "input_tokens": 10,
+    "output_tokens": 1972,
+    "cache_read_input_tokens": 143013,
+    "cache_creation_input_tokens": 26449
+  },
+  "parse_errors": 0,
+  "messages": [
+    {
+      "uuid": "a5aa8426-c2d5-4da2-96ab-d187be594cf3",
+      "parentUuid": null,
+      "role": "user",
+      "type": "user",
+      "timestamp": "2026-09-03T08:27:58.985Z",
+      "isSidechain": false,
+      "model": null,
+      "effort": null,
+      "requestId": null,
+      "stop_reason": null,
+      "usage": null,
+      "cwd": "/Users/yossefashraf/Documents/CodexMitchDesigns/Ecral",
+      "gitBranch": "feat/rental-half-day-durations",
+      "version": "2.1.259",
+      "blocks": [
+        {
+          "kind": "text",
+          "text": "ADMIN-API-STATUS.md , SESSION-LOG.md\nاقرا الملف دي لو سمحت"
+        }
+      ],
+      "text": "ADMIN-API-STATUS.md , SESSION-LOG.md\nاقرا الملف دي لو سمحت"
+    },
+    {
+      "uuid": "91e837d3-c258-4426-ac65-e2234339a721",
+      "parentUuid": "3e7d1029-a0d0-4578-a499-e7a645337027",
+      "role": "assistant",
+      "type": "assistant",
+      "timestamp": "2026-09-03T08:28:01.380Z",
+      "isSidechain": false,
+      "model": "claude-opus-5",
+      "effort": "high",
+      "requestId": "req_011CegByG2AG1U8mkk6mW13R",
+      "stop_reason": "tool_use",
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 10155,
+        "cache_read_input_tokens": 22474,
+        "output_tokens": 146,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 10155,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "not_available",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 146,
+            "cache_read_input_tokens": 22474,
+            "cache_creation_input_tokens": 10155,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 10155
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard"
+      },
+      "cwd": "/Users/yossefashraf/Documents/CodexMitchDesigns/Ecral",
+      "gitBranch": "feat/rental-half-day-durations",
+      "version": "2.1.259",
+      "blocks": [
+        {
+          "kind": "text",
+          "text": "I'll read both files."
+        }
+      ],
+      "text": "I'll read both files."
+    },
+    {
+      "uuid": "d3fe3a85-ef9b-4fcb-bbbf-4984f0d0d812",
+      "parentUuid": "91e837d3-c258-4426-ac65-e2234339a721",
+      "role": "assistant",
+      "type": "assistant",
+      "timestamp": "2026-09-03T08:28:02.268Z",
+      "isSidechain": false,
+      "model": "claude-opus-5",
+      "effort": "high",
+      "requestId": "req_011CegByG2AG1U8mkk6mW13R",
+      "stop_reason": "tool_use",
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 10155,
+        "cache_read_input_tokens": 22474,
+        "output_tokens": 146,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 10155,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "not_available",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 146,
+            "cache_read_input_tokens": 22474,
+            "cache_creation_input_tokens": 10155,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 10155
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard"
+      },
+      "cwd": "/Users/yossefashraf/Documents/CodexMitchDesigns/Ecral",
+      "gitBranch": "feat/rental-half-day-durations",
+      "version": "2.1.259",
+      "blocks": [
+        {
+          "kind": "tool_use",
+          "id": "toolu_01Ai7uo7XzR7q1R7DCDv8Sda",
+          "name": "Bash",
+          "input": {
+            "command": "wc -l ADMIN-API-STATUS.md SESSION-LOG.md 2>&1",
+            "description": "Check file sizes"
+          },
+          "caller": "direct"
+        }
+      ],
+      "text": "[tool_use: Bash]\n{\n  \"command\": \"wc -l ADMIN-API-STATUS.md SESSION-LOG.md 2>&1\",\n  \"description\": \"Check file sizes\"\n}"
+    },
+    {
+      "uuid": "3f0b064b-31f0-4f10-9730-bc1120f480e4",
+      "parentUuid": "d3fe3a85-ef9b-4fcb-bbbf-4984f0d0d812",
+      "role": "user",
+      "type": "user",
+      "timestamp": "2026-09-03T08:28:02.631Z",
+      "isSidechain": false,
+      "model": null,
+      "effort": null,
+      "requestId": null,
+      "stop_reason": null,
+      "usage": null,
+      "cwd": "/Users/yossefashraf/Documents/CodexMitchDesigns/Ecral",
+      "gitBranch": "feat/rental-half-day-durations",
+      "version": "2.1.259",
+      "blocks": [
+        {
+          "kind": "tool_result",
+          "tool_use_id": "toolu_01Ai7uo7XzR7q1R7DCDv8Sda",
+          "is_error": false,
+          "text": "     117 ADMIN-API-STATUS.md\n     177 SESSION-LOG.md\n     294 total"
+        }
+      ],
+      "text": "[tool_result]\n     117 ADMIN-API-STATUS.md\n     177 SESSION-LOG.md\n     294 total"
+    },
+    {
+      "uuid": "d8a705b2-6140-41b3-8fa7-528dc5bcf28e",
+      "parentUuid": "db9cebbb-8c66-41d4-9dd1-b858b0f3cbce",
+      "role": "assistant",
+      "type": "assistant",
+      "timestamp": "2026-09-03T08:28:04.851Z",
+      "isSidechain": false,
+      "model": "claude-opus-5",
+      "effort": "high",
+      "requestId": "req_011CegByWFAurRfu1mZ55eiC",
+      "stop_reason": "tool_use",
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 178,
+        "cache_read_input_tokens": 32629,
+        "output_tokens": 185,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 178,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "not_available",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 185,
+            "cache_read_input_tokens": 32629,
+            "cache_creation_input_tokens": 178,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 178
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard"
+      },
+      "cwd": "/Users/yossefashraf/Documents/CodexMitchDesigns/Ecral",
+      "gitBranch": "feat/rental-half-day-durations",
+      "version": "2.1.259",
+      "blocks": [
+        {
+          "kind": "tool_use",
+          "id": "toolu_01JsW5rN2J7fEc4mrHm813vk",
+          "name": "Bash",
+          "input": {
+            "command": "cat ADMIN-API-STATUS.md",
+            "description": "Read ADMIN-API-STATUS.md"
+          },
+          "caller": "direct"
+        }
+      ],
+      "text": "[tool_use: Bash]\n{\n  \"command\": \"cat ADMIN-API-STATUS.md\",\n  \"description\": \"Read ADMIN-API-STATUS.md\"\n}"
+    },
+    {
+      "uuid": "6085a2d4-76de-4243-a03c-db5c5585cdb6",
+      "parentUuid": "d8a705b2-6140-41b3-8fa7-528dc5bcf28e",
+      "role": "assistant",
+      "type": "assistant",
+      "timestamp": "2026-09-03T08:28:04.872Z",
+      "isSidechain": false,
+      "model": "claude-opus-5",
+      "effort": "high",
+      "requestId": "req_011CegByWFAurRfu1mZ55eiC",
+      "stop_reason": "tool_use",
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 178,
+        "cache_read_input_tokens": 32629,
+        "output_tokens": 185,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 178,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "not_available",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 185,
+            "cache_read_input_tokens": 32629,
+            "cache_creation_input_tokens": 178,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 178
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard"
+      },
+      "cwd": "/Users/yossefashraf/Documents/CodexMitchDesigns/Ecral",
+      "gitBranch": "feat/rental-half-day-durations",
+      "version": "2.1.259",
+      "blocks": [
+        {
+          "kind": "tool_use",
+          "id": "toolu_01CeWfAQkRwxNwm4vmMh4YZM",
+          "name": "Bash",
+          "input": {
+            "command": "cat SESSION-LOG.md",
+            "description": "Read SESSION-LOG.md"
+          },
+          "caller": "direct"
+        }
+      ],
+      "text": "[tool_use: Bash]\n{\n  \"command\": \"cat SESSION-LOG.md\",\n  \"description\": \"Read SESSION-LOG.md\"\n}"
+    },
+    {
+      "uuid": "60dbc2c7-ae49-47b2-9001-504d7f340aca",
+      "parentUuid": "d8a705b2-6140-41b3-8fa7-528dc5bcf28e",
+      "role": "user",
+      "type": "user",
+      "timestamp": "2026-09-03T08:28:04.910Z",
+      "isSidechain": false,
+      "model": null,
+      "effort": null,
+      "requestId": null,
+      "stop_reason": null,
+      "usage": null,
+      "cwd": "/Users/yossefashraf/Documents/CodexMitchDesigns/Ecral",
+      "gitBranch": "feat/rental-half-day-durations",
+      "version": "2.1.259",
+      "blocks": [
+        {
+          "kind": "tool_result",
+          "tool_use_id": "toolu_01JsW5rN2J7fEc4mrHm813vk",
+          "is_error": false,
+          "text": "# Admin API — Status Table (locked)\n\nSurface: `GET /api/admin/...` (+ `GET /api/{country_code}/admin/...`), all behind `JwtMiddleware`.\nScope: **STORE** + **DISPATCH** panels of the Sale Sucre Admin. Only `index` + `show` unless noted.\n\nLegend: ✅ done · ❌ to build · 🚫 no model yet (tracked only) · 📊 reports (aggregations)\n\n---\n\n## ✅ Done\n\n| Entity | Model | Location | Notes |\n|---|---|---|---|\n| Orders | `Order` | base | `index`, `show`, `forFilters` |\n| Products | `Product` | base | `index`, `show`, `forFilters` |\n| Categories | `ShopCategory` | base | `index`, `show`, `forFilters` |\n| Payment Methods | `PaymentMethod` | base | `index`, `show`, `forFilters` |\n| Branches | `Branch` | base | `index`, `show`, `forFilters` (role‑scoped) |\n| Transactions | `PaymentTransaction` | base | `index`, `show` |\n| Catalog › Attributes | `Attribute` | base | `index`, `show` |\n| Catalog › Attribute Values | `AttributeValue` | base | `index`, `show` |\n| Catalog › Tags | `Tag` | base | `index`, `show` |\n| Catalog › Tag Values | `TagValue` | base | `index`, `show` |\n| **Catalog › Ingredients** | `Ingredient` | **`Modules/SaleSucre`** | `index`, `show` |\n| Roles / Permissions | Spatie | base | `index`, `show` (permissions: `index` only) |\n| Areas / Cities / Countries / Districts | — | base | full CRUD, pre‑existing |\n| Settings | `Setting` | base | `show`, `update`, pre‑existing |\n\n---\n\n## ❌ To build — `index` + `show`\n\nSuggested order:\n\n### Group 1 — reviews + customers\n\n| Entity | Model | Location |\n|---|---|---|\n| Customers | `User` | base + `Modules/SaleSucre` (one route, resource per side if shapes diverge) |\n| Reviews › Product | `ProductReview` / `Review` | base |\n| Reviews › UGC | `UgcReview` | base |\n| Reviews › Order | `OrderReview` | base |\n\n### Group 2 — catalog completion\n\n| Entity | Model | Location |\n|---|---|---|\n| Catalog › Callouts | `Callout` | base |\n| Product Extras | `ProductExtra` | base |\n| Product Extras › Categories | `ExtraCategory` | base |\n\n### Group 3 — marketing / offers\n\n| Entity | Model | Location |\n|---|---|---|\n| Offers | `Offer` | base |\n| Offers › Coupons | `Coupon` | base |\n| Offers › Flash Sale | `FlashSale` | base |\n| Offers › Vouchers | `Voucher` | base |\n\n### Group 4 — loyalty\n\n| Entity | Model | Location |\n|---|---|---|\n| Loyalty › Memberships | `Membership` | base |\n| Loyalty › Rewards | `Reward` | base |\n| Loyalty › Overview / Points | `PointSystem`, `UserReward` | base |\n| Customer Segments | `Segment` | base |\n\n### Group 5 — operations (DISPATCH)\n\n| Entity | Model | Location |\n|---|---|---|\n| Shipping Companies | `ShippingCompany` | base |\n| Expansion Requests | `ExpansionRequest` | base |\n| Delivery staff | `User` (delivery role) | base |\n\n### Group 6 — configuration infra (needs tables / `dispatch()` — largest)\n\n| Entity | Model | Location |\n|---|---|---|\n| Config › Notifications | `NotificationTemplate`, `SettingKV` | base — needs a `dispatch(eventKey, ctx)` + send site |\n| Config › Search Terms | `SearchKeyword`? | base — needs a `search_terms` table + `GET /search-terms` |\n| Config › Payments (gateways / fees) | `SettingKV` | base — storefront does not read them yet |\n| Config › User Roles matrix | Spatie | base — extends existing roles/permissions endpoints |\n\n---\n\n## 🚫 No model — tracked only, not built now\n\n| Entity | Note |\n|---|---|\n| Label & Nutrition › Allergens | no `Allergen` model anywhere; also needs a match‑terms endpoint |\n| Label & Nutrition › Nutrients | no `Nutrient` model anywhere |\n| Label & Nutrition › Dietary Flags | no `DietaryFlag` model anywhere |\n\n---\n\n## 📊 Reports — required (separate work; aggregations, not `index`/`show`)\n\nReports · Product Report · Branches Report · Categories Report · Customers Report · Orders Report · Revenue Report\n\n---\n\n## Out of scope\n\n- Top‑nav panels: **CUSTOMER SERVICE**, **POINT OF SALE**, **CREATIVE** — no data yet.\n- **Inbox** (OTHERS) — undefined.\n- **Integration Logs** — \"nothing records those calls yet\".\n\n---\n\n## Missing screenshots (for later)\n\nDietary Flags · Offers landing · Coupons list · Flash Sale list · Vouchers list ·\nLoyalty (Overview / Memberships / Rewards) · Customer Segments · Reports (all 7) ·\nShipping Companies · Inbox · Configuration → General & Integrations (full)"
+        }
+      ],
+      "text": "[tool_result]\n# Admin API — Status Table (locked)\n\nSurface: `GET /api/admin/...` (+ `GET /api/{country_code}/admin/...`), all behind `JwtMiddleware`.\nScope: **STORE** + **DISPATCH** panels of the Sale Sucre Admin. Only `index` + `show` unless noted.\n\nLegend: ✅ done · ❌ to build · 🚫 no model yet (tracked only) · 📊 reports (aggregations)\n\n---\n\n## ✅ Done\n\n| Entity | Model | Location | Notes |\n|---|---|---|---|\n| Orders | `Order` | base | `index`, `show`, `forFilters` |\n| Products | `Product` | base | `index`, `show`, `forFilters` |\n| Categories | `ShopCategory` | base | `index`, `show`, `forFilters` |\n| Payment Methods | `PaymentMethod` | base | `index`, `show`, `forFilters` |\n| Branches | `Branch` | base | `index`, `show`, `forFilters` (role‑scoped) |\n| Transactions | `PaymentTransaction` | base | `index`, `show` |\n| Catalog › Attributes | `Attribute` | base | `index`, `show` |\n| Catalog › Attribute Values | `AttributeValue` | base | `index`, `show` |\n| Catalog › Tags | `Tag` | base | `index`, `show` |\n| Catalog › Tag Values | `TagValue` | base | `index`, `show` |\n| **Catalog › Ingredients** | `Ingredient` | **`Modules/SaleSucre`** | `index`, `show` |\n| Roles / Permissions | Spatie | base | `index`, `show` (permissions: `index` only) |\n| Areas / Cities / Countries / Districts | — | base | full CRUD, pre‑existing |\n| Settings | `Setting` | base | `show`, `update`, pre‑existing |\n\n---\n\n## ❌ To build — `index` + `show`\n\nSuggested order:\n\n### Group 1 — reviews + customers\n\n| Entity | Model | Location |\n|---|---|---|\n| Customers | `User` | base + `Modules/SaleSucre` (one route, resource per side if shapes diverge) |\n| Reviews › Product | `ProductReview` / `Review` | base |\n| Reviews › UGC | `UgcReview` | base |\n| Reviews › Order | `OrderReview` | base |\n\n### Group 2 — catalog completion\n\n| Entity | Model | Location |\n|---|---|---|\n| Catalog › Callouts | `Callout` | base |\n| Product Extras | `ProductExtra` | base |\n| Product Extras › Categories | `ExtraCategory` | base |\n\n### Group 3 — marketing / offers\n\n| Entity | Model | Location |\n|---|---|---|\n| Offers | `Offer` | base |\n| Offers › Coupons | `Coupon` | base |\n| Offers › Flash Sale | `FlashSale` | base |\n| Offers › Vouchers | `Voucher` | base |\n\n### Group 4 — loyalty\n\n| Entity | Model | Location |\n|---|---|---|\n| Loyalty › Memberships | `Membership` | base |\n| Loyalty › Rewards | `Reward` | base |\n| Loyalty › Overview / Points | `PointSystem`, `UserReward` | base |\n| Customer Segments | `Segment` | base |\n\n### Group 5 — operations (DISPATCH)\n\n| Entity | Model | Location |\n|---|---|---|\n| Shipping Companies | `ShippingCompany` | base |\n| Expansion Requests | `ExpansionRequest` | base |\n| Delivery staff | `User` (delivery role) | base |\n\n### Group 6 — configuration infra (needs tables / `dispatch()` — largest)\n\n| Entity | Model | Location |\n|---|---|---|\n| Config › Notifications | `NotificationTemplate`, `SettingKV` | base — needs a `dispatch(eventKey, ctx)` + send site |\n| Config › Search Terms | `SearchKeyword`? | base — needs a `search_terms` table + `GET /search-terms` |\n| Config › Payments (gateways / fees) | `SettingKV` | base — storefront does not read them yet |\n| Config › User Roles matrix | Spatie | base — extends existing roles/permissions endpoints |\n\n---\n\n## 🚫 No model — tracked only, not built now\n\n| Entity | Note |\n|---|---|\n| Label & Nutrition › Allergens | no `Allergen` model anywhere; also needs a match‑terms endpoint |\n| Label & Nutrition › Nutrients | no `Nutrient` model anywhere |\n| Label & Nutrition › Dietary Flags | no `DietaryFlag` model anywhere |\n\n---\n\n## 📊 Reports — required (separate work; aggregations, not `index`/`show`)\n\nReports · Product Report · Branches Report · Categories Report · Customers Report · Orders Report · Revenue Report\n\n---\n\n## Out of scope\n\n- Top‑nav panels: **CUSTOMER SERVICE**, **POINT OF SALE**, **CREATIVE** — no data yet.\n- **Inbox** (OTHERS) — undefined.\n- **Integration Logs** — \"nothing records those calls yet\".\n\n---\n\n## Missing screenshots (for later)\n\nDietary Flags · Offers landing · Coupons list · Flash Sale list · Vouchers list ·\nLoyalty (Overview / Memberships / Rewards) · Customer Segments · Reports (all 7) ·\nShipping Companies · Inbox · Configuration → General & Integrations (full)"
+    },
+    {
+      "uuid": "9bdd2f50-4697-40f9-8c44-4834dc5b7088",
+      "parentUuid": "6085a2d4-76de-4243-a03c-db5c5585cdb6",
+      "role": "user",
+      "type": "user",
+      "timestamp": "2026-09-03T08:28:04.911Z",
+      "isSidechain": false,
+      "model": null,
+      "effort": null,
+      "requestId": null,
+      "stop_reason": null,
+      "usage": null,
+      "cwd": "/Users/yossefashraf/Documents/CodexMitchDesigns/Ecral",
+      "gitBranch": "feat/rental-half-day-durations",
+      "version": "2.1.259",
+      "blocks": [
+        {
+          "kind": "tool_result",
+          "tool_use_id": "toolu_01CeWfAQkRwxNwm4vmMh4YZM",
+          "is_error": false,
+          "text": "# Admin API — Session Log\n\nBranch: `feature/adminCatalogApi` (base + `Modules/SaleSucre`)\nScope: Sale Sucre Admin panel → read APIs (`index` + `show`) on the shared `api/admin/...` surface.\n\n---\n\n## 1. Filters endpoints — design decision\n\nStarting point: PR #2772 added `filters()` to `OrderController` / `ProductController` returning a mixed bag of\nstatic values (statuses, sources, …) + dynamic lists (branches, payment methods, categories).\n\n**Decision:** keep a per‑resource `filters` endpoint, but:\n\n- Static enum‑like values stay in `filters` (single source of truth; `statuses` and `branches` carry\n  role logic the frontend must not duplicate).\n- Dynamic `{id, name}` lists (`categories`, `payment_methods`, `branches`) get their **own reusable\n  endpoints** so they can feed dropdowns outside the filter screen too.\n\n**Naming churn (resolved):** service/controller methods are `filters()`; the route path is `/forFilters`\n(final form after a couple of back‑and‑forth renames — `/filters` → `/for-filter` → `/forFilters`).\n\n### What was built\n\n| Resource | Method | Route |\n|---|---|---|\n| Order | `OrderController@filters` | `GET /api/admin/orders/forFilters` |\n| Product | `ProductController@filters` | `GET /api/admin/products/forFilters` |\n| Category | `CategoryController@filters` | `GET /api/admin/categories/forFilters` |\n| Payment Method | `PaymentMethodController@filters` | `GET /api/admin/payment-methods/forFilters` |\n| Branch | `BranchController@filters` | `GET /api/admin/branches/forFilters` |\n\n- `CategoryServiceImplementation`, `PaymentMethodServiceImplementation`, `BranchServiceImplementation`\n  created; each delegates to a `forFilter(array $conditions)` method on the matching Queries class\n  (`ShopCategoryQueries`, `PaymentMethodQueries`, `BranchQueries`).\n- `forFilter()` returns a flat `select('id','name')->get()` — supports `?search=` (LIKE on `name`) and\n  an `ids` bag for role scoping. **No pagination** (dropdown data).\n- `BranchServiceImplementation` applies role scoping in `buildFilterConditions()`:\n  Branch Manager → own branch only; City Branch Manager → branches serving their cities.\n\n---\n\n## 2. `branchIdsForCityManager` centralised\n\nThe \"branches serving a city manager's cities\" query was duplicated in `OrderServiceImplementation`\nand `BranchServiceImplementation`.\n\n- Moved to `BranchQueries::branchIdsForCityManager($user)` (uses `$this->Model`, not the `Branch` facade).\n- `OrderServiceImplementation` now takes `BranchQueries` via the constructor; `AdminApiServiceProvider`\n  updated to pass `$app->make(BranchQueries::class)` into the `OrderServiceImplementation` binding.\n- `BranchServiceImplementation` and `OrderServiceImplementation::applyBranchScoping()` both call the\n  shared method.\n\n---\n\n## 3. Enums for the static filter values\n\n`filters()` returned hard‑coded string arrays. Extracted to `App\\Enums\\Admin\\`:\n\n| Enum | Values |\n|---|---|\n| `OrderStatus` | pending, processing, shipped, on_its_way, postponed, rescheduled, failed_to_deliver, to_be_settled, completed, cancelled, refunded, declined |\n| `OrderPaymentStatus` | paid, pending, refunded, cancelled, `failed OTP`, `time out`, `insufficient funds` |\n| `OrderSource` | web-desktop, web-mobile, mobile-application |\n| `SettlementStatus` | pending, settled |\n| `ProductType` | simple, variable |\n| `ProductStatus` | draft, published |\n| `StockStatus` | in_stock, out_of_stock |\n\n- Separate namespace from the pre‑existing `App\\Enums\\OrderStatus` (different value set, 22 consumers) — no collision.\n- Each enum has an inlined `public static function all(): array` (`array_column(self::cases(), 'value')`) —\n  a shared `EnumValues` trait was tried and then removed per request (\"مش ناقصة فلسفة\").\n- Wired into `OrderServiceImplementation::filters()` (with the `array_diff` that strips `pending` for\n  non‑Developers) and `ProductServiceImplementation::filters()` + `index()`.\n- Response bytes are identical to the previous hard‑coded output (verified via tinker).\n\n---\n\n## 4. Screenshot analysis → gap table\n\nReviewed the Sale Sucre Admin screenshots in `storage/logs/tasks/APIS/` (two rounds — 31 Aug and 2 Sep).\nMapped the full nav bar and cross‑referenced every entity against the existing admin API.\nResult: the finalised status table (see `ADMIN-API-STATUS.md`).\n\n**Unrelated screenshots** in the folder (ignored): a personal finance dashboard, a \"My Tasks\" Backbone\nCRM view, a finance ERD, an Awesome Screenshot share page, a \"To‑Be Checklist\" points app.\n\n---\n\n## 5. `index` + `show` — first build (9 entities)\n\nBuilt the full read stack (Controller → Service → Queries → `Http\\Resources\\Admin\\*Resource` → routes),\nfollowing the `OrderServiceImplementation::index` pattern (direct `getAllWithCond(...)` with the full\npositional signature, `public const` relations/searchable on each Queries class, `SHOW_RELATIONS` for\nthe detail endpoint).\n\nEntities: ShopCategory, PaymentMethod, Branch (completed with `index`/`show`), + PaymentTransaction,\nIngredient, Attribute, AttributeValue, Tag, TagValue.\n\nSmoke‑tested against the local DB — all worked except Ingredient (`ingredients` table absent on the\n`mitch_titan_abuauf` tenant DB; it is a SaleSucre‑module migration).\n\nResource notes:\n- Translatable fields (`name`, `data`, `text`, `address`) render as `{ \"en\": …, \"ar\": … }`.\n- `AttributeResource` / `TagResource` use the closure form `whenLoaded('rel', fn () => …::collection($this->rel))`\n  to avoid a `MissingValue` crash when the relation is not eager‑loaded.\n\n---\n\n## 6. Move to `Modules/SaleSucre` → only Ingredients\n\nRequest: put the work in the module. After a clarification, the final split is:\n\n- **Ingredients only → SaleSucre module.**\n- **PaymentTransaction, Attribute, AttributeValue, Tag, TagValue → stay in base.**\n- Category / PaymentMethod / Branch → stay in base entirely (`index` + `show` + `forFilters`).\n\nModule files (`Modules/SaleSucre/`):\n\n| File | Namespace |\n|---|---|\n| `app/Http/Controllers/Apis/Admin/IngredientController.php` | `Modules\\SaleSucre\\Http\\Controllers\\Apis\\Admin` |\n| `Services/Implementation/Admin/IngredientServiceImplementation.php` | `Modules\\SaleSucre\\Services\\Implementation\\Admin` |\n| `Services/Queries/IngredientQueries.php` | reused — consts flipped to `public`, `SHOW_RELATIONS` added |\n| `app/Transformers/Admin/IngredientResource.php` | `Modules\\SaleSucre\\Transformers\\Admin` |\n| `routes/api.php` | added `admin/ingredients` group inside the existing `$countryRoutes` closure |\n\n- URL stays on the shared surface: `GET /api/admin/ingredients` and `GET /api/{country_code}/admin/ingredients`.\n- No `bootstrap/app.php` change needed — `modules/*/routes/api.php` is already auto‑globbed with the\n  `/api` prefix.\n- `IngredientController` resolves through the container; only `index` fails locally because the table\n  is missing on this tenant DB.\n- `IngredientQueries::SearchableFieldsAsLike` reverted to `[]` per request; the dead `?search=` mapping\n  was removed from the module service (`index` now reads `conditions` straight off the request).\n\n---\n\n## 7. Decisions locked for the next phase\n\n- **Allergens / Nutrients / Dietary Flags** — no models anywhere. Tracked in the table for stats only;\n  not built now.\n- **Reports** — flagged \"required\" in the table, no detail; separate work (aggregations, not `index`/`show`).\n- **Customers** — may exist in both base and the SaleSucre module (one route, a resource on each side)\n  if the shapes diverge.\n- **CUSTOMER SERVICE / POINT OF SALE / CREATIVE** panels, **Inbox**, **Integration Logs** — out of scope\n  (no data yet).\n\n---\n\n## Commits (this session)\n\nBase (`feature/adminCatalogApi`):\n\n```\n4847511b feat(admin): add Attribute and Tag management APIs with corresponding controllers, services, and resources\ncc87e369 feat(admin): implement index and show methods for Branch, Category, PaymentMethod, and PaymentTransaction controllers; add corresponding resources and service methods\nd1ce4051 feat(admin): rename filter routes for consistency in Product, Order, Category, PaymentMethod, and Branch controllers\na6dc271f feat(admin): add enums for OrderPaymentStatus, OrderSource, OrderStatus, ProductStatus, ProductType, SettlementStatus, StockStatus with all()\na158b217 Merge pull request #2772 (feature/adminApiFilters)\n```\n\n`Modules/SaleSucre`:\n\n```\n415946a feat: implement admin ingredient management with index and show endpoints\n```\n\n---\n\n## Verification\n\n- `php -l` clean on every touched file.\n- `php artisan route:list` — all new routes registered under `api/admin/...` and `api/{country_code}/admin/...`.\n- Container resolution + `index`/`show` smoke tests pass for every entity that has a table on the local DB.\n- Suggested next branch name: `feature/adminApiCatalogResources` (not created).\n\n**Before deploy:** `composer dump-autoload` for the new `Modules\\SaleSucre\\...\\Admin\\` namespaces."
+        }
+      ],
+      "text": "[tool_result]\n# Admin API — Session Log\n\nBranch: `feature/adminCatalogApi` (base + `Modules/SaleSucre`)\nScope: Sale Sucre Admin panel → read APIs (`index` + `show`) on the shared `api/admin/...` surface.\n\n---\n\n## 1. Filters endpoints — design decision\n\nStarting point: PR #2772 added `filters()` to `OrderController` / `ProductController` returning a mixed bag of\nstatic values (statuses, sources, …) + dynamic lists (branches, payment methods, categories).\n\n**Decision:** keep a per‑resource `filters` endpoint, but:\n\n- Static enum‑like values stay in `filters` (single source of truth; `statuses` and `branches` carry\n  role logic the frontend must not duplicate).\n- Dynamic `{id, name}` lists (`categories`, `payment_methods`, `branches`) get their **own reusable\n  endpoints** so they can feed dropdowns outside the filter screen too.\n\n**Naming churn (resolved):** service/controller methods are `filters()`; the route path is `/forFilters`\n(final form after a couple of back‑and‑forth renames — `/filters` → `/for-filter` → `/forFilters`).\n\n### What was built\n\n| Resource | Method | Route |\n|---|---|---|\n| Order | `OrderController@filters` | `GET /api/admin/orders/forFilters` |\n| Product | `ProductController@filters` | `GET /api/admin/products/forFilters` |\n| Category | `CategoryController@filters` | `GET /api/admin/categories/forFilters` |\n| Payment Method | `PaymentMethodController@filters` | `GET /api/admin/payment-methods/forFilters` |\n| Branch | `BranchController@filters` | `GET /api/admin/branches/forFilters` |\n\n- `CategoryServiceImplementation`, `PaymentMethodServiceImplementation`, `BranchServiceImplementation`\n  created; each delegates to a `forFilter(array $conditions)` method on the matching Queries class\n  (`ShopCategoryQueries`, `PaymentMethodQueries`, `BranchQueries`).\n- `forFilter()` returns a flat `select('id','name')->get()` — supports `?search=` (LIKE on `name`) and\n  an `ids` bag for role scoping. **No pagination** (dropdown data).\n- `BranchServiceImplementation` applies role scoping in `buildFilterConditions()`:\n  Branch Manager → own branch only; City Branch Manager → branches serving their cities.\n\n---\n\n## 2. `branchIdsForCityManager` centralised\n\nThe \"branches serving a city manager's cities\" query was duplicated in `OrderServiceImplementation`\nand `BranchServiceImplementation`.\n\n- Moved to `BranchQueries::branchIdsForCityManager($user)` (uses `$this->Model`, not the `Branch` facade).\n- `OrderServiceImplementation` now takes `BranchQueries` via the constructor; `AdminApiServiceProvider`\n  updated to pass `$app->make(BranchQueries::class)` into the `OrderServiceImplementation` binding.\n- `BranchServiceImplementation` and `OrderServiceImplementation::applyBranchScoping()` both call the\n  shared method.\n\n---\n\n## 3. Enums for the static filter values\n\n`filters()` returned hard‑coded string arrays. Extracted to `App\\Enums\\Admin\\`:\n\n| Enum | Values |\n|---|---|\n| `OrderStatus` | pending, processing, shipped, on_its_way, postponed, rescheduled, failed_to_deliver, to_be_settled, completed, cancelled, refunded, declined |\n| `OrderPaymentStatus` | paid, pending, refunded, cancelled, `failed OTP`, `time out`, `insufficient funds` |\n| `OrderSource` | web-desktop, web-mobile, mobile-application |\n| `SettlementStatus` | pending, settled |\n| `ProductType` | simple, variable |\n| `ProductStatus` | draft, published |\n| `StockStatus` | in_stock, out_of_stock |\n\n- Separate namespace from the pre‑existing `App\\Enums\\OrderStatus` (different value set, 22 consumers) — no collision.\n- Each enum has an inlined `public static function all(): array` (`array_column(self::cases(), 'value')`) —\n  a shared `EnumValues` trait was tried and then removed per request (\"مش ناقصة فلسفة\").\n- Wired into `OrderServiceImplementation::filters()` (with the `array_diff` that strips `pending` for\n  non‑Developers) and `ProductServiceImplementation::filters()` + `index()`.\n- Response bytes are identical to the previous hard‑coded output (verified via tinker).\n\n---\n\n## 4. Screenshot analysis → gap table\n\nReviewed the Sale Sucre Admin screenshots in `storage/logs/tasks/APIS/` (two rounds — 31 Aug and 2 Sep).\nMapped the full nav bar and cross‑referenced every entity against the existing admin API.\nResult: the finalised status table (see `ADMIN-API-STATUS.md`).\n\n**Unrelated screenshots** in the folder (ignored): a personal finance dashboard, a \"My Tasks\" Backbone\nCRM view, a finance ERD, an Awesome Screenshot share page, a \"To‑Be Checklist\" points app.\n\n---\n\n## 5. `index` + `show` — first build (9 entities)\n\nBuilt the full read stack (Controller → Service → Queries → `Http\\Resources\\Admin\\*Resource` → routes),\nfollowing the `OrderServiceImplementation::index` pattern (direct `getAllWithCond(...)` with the full\npositional signature, `public const` relations/searchable on each Queries class, `SHOW_RELATIONS` for\nthe detail endpoint).\n\nEntities: ShopCategory, PaymentMethod, Branch (completed with `index`/`show`), + PaymentTransaction,\nIngredient, Attribute, AttributeValue, Tag, TagValue.\n\nSmoke‑tested against the local DB — all worked except Ingredient (`ingredients` table absent on the\n`mitch_titan_abuauf` tenant DB; it is a SaleSucre‑module migration).\n\nResource notes:\n- Translatable fields (`name`, `data`, `text`, `address`) render as `{ \"en\": …, \"ar\": … }`.\n- `AttributeResource` / `TagResource` use the closure form `whenLoaded('rel', fn () => …::collection($this->rel))`\n  to avoid a `MissingValue` crash when the relation is not eager‑loaded.\n\n---\n\n## 6. Move to `Modules/SaleSucre` → only Ingredients\n\nRequest: put the work in the module. After a clarification, the final split is:\n\n- **Ingredients only → SaleSucre module.**\n- **PaymentTransaction, Attribute, AttributeValue, Tag, TagValue → stay in base.**\n- Category / PaymentMethod / Branch → stay in base entirely (`index` + `show` + `forFilters`).\n\nModule files (`Modules/SaleSucre/`):\n\n| File | Namespace |\n|---|---|\n| `app/Http/Controllers/Apis/Admin/IngredientController.php` | `Modules\\SaleSucre\\Http\\Controllers\\Apis\\Admin` |\n| `Services/Implementation/Admin/IngredientServiceImplementation.php` | `Modules\\SaleSucre\\Services\\Implementation\\Admin` |\n| `Services/Queries/IngredientQueries.php` | reused — consts flipped to `public`, `SHOW_RELATIONS` added |\n| `app/Transformers/Admin/IngredientResource.php` | `Modules\\SaleSucre\\Transformers\\Admin` |\n| `routes/api.php` | added `admin/ingredients` group inside the existing `$countryRoutes` closure |\n\n- URL stays on the shared surface: `GET /api/admin/ingredients` and `GET /api/{country_code}/admin/ingredients`.\n- No `bootstrap/app.php` change needed — `modules/*/routes/api.php` is already auto‑globbed with the\n  `/api` prefix.\n- `IngredientController` resolves through the container; only `index` fails locally because the table\n  is missing on this tenant DB.\n- `IngredientQueries::SearchableFieldsAsLike` reverted to `[]` per request; the dead `?search=` mapping\n  was removed from the module service (`index` now reads `conditions` straight off the request).\n\n---\n\n## 7. Decisions locked for the next phase\n\n- **Allergens / Nutrients / Dietary Flags** — no models anywhere. Tracked in the table for stats only;\n  not built now.\n- **Reports** — flagged \"required\" in the table, no detail; separate work (aggregations, not `index`/`show`).\n- **Customers** — may exist in both base and the SaleSucre module (one route, a resource on each side)\n  if the shapes diverge.\n- **CUSTOMER SERVICE / POINT OF SALE / CREATIVE** panels, **Inbox**, **Integration Logs** — out of scope\n  (no data yet).\n\n---\n\n## Commits (this session)\n\nBase (`feature/adminCatalogApi`):\n\n```\n4847511b feat(admin): add Attribute and Tag management APIs with corresponding controllers, services, and resources\ncc87e369 feat(admin): implement index and show methods for Branch, Category, PaymentMethod, and PaymentTransaction controllers; add corresponding resources and service methods\nd1ce4051 feat(admin): rename filter routes for consistency in Product, Order, Category, PaymentMethod, and Branch controllers\na6dc271f feat(admin): add enums for OrderPaymentStatus, OrderSource, OrderStatus, ProductStatus, ProductType, SettlementStatus, StockStatus with all()\na158b217 Merge pull request #2772 (feature/adminApiFilters)\n```\n\n`Modules/SaleSucre`:\n\n```\n415946a feat: implement admin ingredient management with index and show endpoints\n```\n\n---\n\n## Verification\n\n- `php -l` clean on every touched file.\n- `php artisan route:list` — all new routes registered under `api/admin/...` and `api/{country_code}/admin/...`.\n- Container resolution + `index`/`show` smoke tests pass for every entity that has a table on the local DB.\n- Suggested next branch name: `feature/adminApiCatalogResources` (not created).\n\n**Before deploy:** `composer dump-autoload` for the new `Modules\\SaleSucre\\...\\Admin\\` namespaces."
+    },
+    {
+      "uuid": "2e2f4c12-b6fd-487b-a65f-7595c500a0a1",
+      "parentUuid": "e020cc1f-3d9f-4280-8fc4-fa8a3ca3dba5",
+      "role": "assistant",
+      "type": "assistant",
+      "timestamp": "2026-09-03T08:28:25.580Z",
+      "isSidechain": false,
+      "model": "claude-opus-5",
+      "effort": "high",
+      "requestId": "req_011CegByg6kVnTp5PTUyhMAY",
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 5783,
+        "cache_read_input_tokens": 32807,
+        "output_tokens": 1310,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 5783,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "not_available",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 1310,
+            "cache_read_input_tokens": 32807,
+            "cache_creation_input_tokens": 5783,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 5783
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard"
+      },
+      "cwd": "/Users/yossefashraf/Documents/CodexMitchDesigns/Ecral",
+      "gitBranch": "feat/rental-half-day-durations",
+      "version": "2.1.259",
+      "blocks": [
+        {
+          "kind": "text",
+          "text": "قرأت الملفين. دي الخلاصة:\n\n## `ADMIN-API-STATUS.md` — جدول الحالة (مقفول)\n\nالسطح: `GET /api/admin/...` و `GET /api/{country_code}/admin/...`، كله خلف `JwtMiddleware`. النطاق: بانلات **STORE** + **DISPATCH**، و`index` + `show` بس.\n\n- **✅ خلص (14 كيان):** Orders / Products / Categories / Payment Methods / Branches (دول كمان عندهم `forFilters`)، Transactions، Attributes، Attribute Values، Tags، Tag Values، Ingredients (في `Modules/SaleSucre`)، Roles & Permissions، Areas/Cities/Countries/Districts، Settings.\n- **❌ باقي (6 مجموعات):**\n  1. Customers + Reviews (Product/UGC/Order)\n  2. تكملة الكتالوج: Callouts، Product Extras + Categories\n  3. ماركتنج: Offers، Coupons، Flash Sale، Vouchers\n  4. Loyalty: Memberships، Rewards، Points، Segments\n  5. عمليات (DISPATCH): Shipping Companies، Expansion Requests، Delivery staff\n  6. Configuration infra (الأكبر): Notifications (محتاج `dispatch(eventKey, ctx)`)، Search Terms (محتاج جدول جديد)، Payments config، User Roles matrix\n- **🚫 مفيش موديل خالص:** Allergens، Nutrients، Dietary Flags — متسجّلين للإحصاء بس.\n- **📊 Reports:** 7 تقارير، شغل منفصل (aggregations مش index/show).\n- **خارج النطاق:** CUSTOMER SERVICE / POINT OF SALE / CREATIVE، Inbox، Integration Logs.\n\n## `SESSION-LOG.md` — لوج الشغل\n\nبرانش `feature/adminCatalogApi`. أهم النقاط:\n\n1. **الفلاتر:** القيم الثابتة (enums) فضلت في `filters()`، والليستات الديناميكية (`{id,name}`) اتعملها endpoints مستقلة. المسار النهائي `/forFilters` بعد تغييرين اسم.\n2. **`branchIdsForCityManager`** كان مكرر → اتنقل لـ `BranchQueries`، و`OrderServiceImplementation` بقى بياخد `BranchQueries` من الـ constructor.\n3. **Enums** في `App\\Enums\\Admin\\` (7 enums) بـ `all()` inline — الـ trait المشترك اتشال بطلبك. الـ response bytes مطابقة للقديم.\n4. **تحليل الاسكرين شوتس** → طلع منه جدول الـ status.\n5. **أول بناء:** 9 كيانات بالستاك الكامل (Controller → Service → Queries → Resource → routes). كلها اتجربت محليًا ماعدا Ingredient (الجدول مش موجود على tenant DB بتاع `mitch_titan_abuauf`).\n6. **Ingredients بس** اللي اتنقل لـ `Modules/SaleSucre`، الباقي فضل في base. الـ URL فضل زي ما هو.\n7. **قرارات مقفولة** للمرحلة الجاية (نفس اللي في جدول الحالة).\n\n**Commits:** 4 على base + 1 على الموديول. **قبل الـ deploy:** لازم `composer dump-autoload` للـ namespaces الجديدة. اسم البرانش المقترح الجاي: `feature/adminApiCatalogResources` (لسه متعملش).\n\nعايزني أبدأ في حاجة من الـ ❌ list؟"
+        }
+      ],
+      "text": "قرأت الملفين. دي الخلاصة:\n\n## `ADMIN-API-STATUS.md` — جدول الحالة (مقفول)\n\nالسطح: `GET /api/admin/...` و `GET /api/{country_code}/admin/...`، كله خلف `JwtMiddleware`. النطاق: بانلات **STORE** + **DISPATCH**، و`index` + `show` بس.\n\n- **✅ خلص (14 كيان):** Orders / Products / Categories / Payment Methods / Branches (دول كمان عندهم `forFilters`)، Transactions، Attributes، Attribute Values، Tags، Tag Values، Ingredients (في `Modules/SaleSucre`)، Roles & Permissions، Areas/Cities/Countries/Districts، Settings.\n- **❌ باقي (6 مجموعات):**\n  1. Customers + Reviews (Product/UGC/Order)\n  2. تكملة الكتالوج: Callouts، Product Extras + Categories\n  3. ماركتنج: Offers، Coupons، Flash Sale، Vouchers\n  4. Loyalty: Memberships، Rewards، Points، Segments\n  5. عمليات (DISPATCH): Shipping Companies، Expansion Requests، Delivery staff\n  6. Configuration infra (الأكبر): Notifications (محتاج `dispatch(eventKey, ctx)`)، Search Terms (محتاج جدول جديد)، Payments config، User Roles matrix\n- **🚫 مفيش موديل خالص:** Allergens، Nutrients، Dietary Flags — متسجّلين للإحصاء بس.\n- **📊 Reports:** 7 تقارير، شغل منفصل (aggregations مش index/show).\n- **خارج النطاق:** CUSTOMER SERVICE / POINT OF SALE / CREATIVE، Inbox، Integration Logs.\n\n## `SESSION-LOG.md` — لوج الشغل\n\nبرانش `feature/adminCatalogApi`. أهم النقاط:\n\n1. **الفلاتر:** القيم الثابتة (enums) فضلت في `filters()`، والليستات الديناميكية (`{id,name}`) اتعملها endpoints مستقلة. المسار النهائي `/forFilters` بعد تغييرين اسم.\n2. **`branchIdsForCityManager`** كان مكرر → اتنقل لـ `BranchQueries`، و`OrderServiceImplementation` بقى بياخد `BranchQueries` من الـ constructor.\n3. **Enums** في `App\\Enums\\Admin\\` (7 enums) بـ `all()` inline — الـ trait المشترك اتشال بطلبك. الـ response bytes مطابقة للقديم.\n4. **تحليل الاسكرين شوتس** → طلع منه جدول الـ status.\n5. **أول بناء:** 9 كيانات بالستاك الكامل (Controller → Service → Queries → Resource → routes). كلها اتجربت محليًا ماعدا Ingredient (الجدول مش موجود على tenant DB بتاع `mitch_titan_abuauf`).\n6. **Ingredients بس** اللي اتنقل لـ `Modules/SaleSucre`، الباقي فضل في base. الـ URL فضل زي ما هو.\n7. **قرارات مقفولة** للمرحلة الجاية (نفس اللي في جدول الحالة).\n\n**Commits:** 4 على base + 1 على الموديول. **قبل الـ deploy:** لازم `composer dump-autoload` للـ namespaces الجديدة. اسم البرانش المقترح الجاي: `feature/adminApiCatalogResources` (لسه متعملش).\n\nعايزني أبدأ في حاجة من الـ ❌ list؟"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "repo": "mitchdesigns-com/Ecral-be",
+  "pr_number": 63,
+  "title": "Hotfix/limousine classes translation fix",
+  "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/63",
+  "state": "closed",
+  "author": "yossef-ashraf-MD",
+  "created_at": "2025-07-28T13:54:59Z",
+  "updated_at": "2025-08-07T14:34:20Z",
+  "exported_at": "2026-09-10T09:42:10.774Z",
+  "counts": {
+    "review_summaries": 1,
+    "inline_comments": 2,
+    "conversation_comments": 0
+  },
+  "reviewers": [
+    "ezzatmakar",
+    "nadermohamed1998",
+    "yossef-ashraf-MD"
+  ],
+  "comments": [
+    {
+      "kind": "review_summary",
+      "reviewer": "ezzatmakar",
+      "state": "APPROVED",
+      "body": "",
+      "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/63#pullrequestreview-3062911949",
+      "submitted_at": "2025-07-28T13:59:06Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "nadermohamed1998",
+      "file": "Modules/Vehicles/app/Http/Requests/LimousinePricingPeriod/Admin/LimousinePricingPeriodCreateRequest.php",
+      "line": 1,
+      "code_context": "",
+      "body": "After this last changes I think that these separated APIs are not used anymore, aren't they ?",
+      "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/63#discussion_r2236823179",
+      "in_reply_to": null,
+      "created_at": "2025-07-28T14:53:38Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "yossef-ashraf-MD",
+      "file": "Modules/Vehicles/app/Http/Requests/LimousinePricingPeriod/Admin/LimousinePricingPeriodCreateRequest.php",
+      "line": 1,
+      "code_context": "",
+      "body": "Actually, yes — I will go ahead and delete the APIs.",
+      "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/63#discussion_r2239015184",
+      "in_reply_to": 2236823179,
+      "created_at": "2025-07-29T08:44:18Z"
+    }
+  ]
+}

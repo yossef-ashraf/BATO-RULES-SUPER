@@ -1,0 +1,63 @@
+{
+  "repo": "mitchdesigns-com/orderbase-core",
+  "pr_number": 1534,
+  "title": "Feature/mobile working hours endpoint",
+  "url": "https://github.com/mitchdesigns-com/orderbase-core/pull/1534",
+  "state": "closed",
+  "author": "yossef-ashraf-MD",
+  "created_at": "2025-10-26T10:07:19Z",
+  "updated_at": "2025-10-26T11:22:41Z",
+  "exported_at": "2026-09-10T09:43:18.592Z",
+  "counts": {
+    "review_summaries": 1,
+    "inline_comments": 3,
+    "conversation_comments": 0
+  },
+  "reviewers": [
+    "nadermohamed1998",
+    "yossef-ashraf-MD"
+  ],
+  "comments": [
+    {
+      "kind": "review_summary",
+      "reviewer": "nadermohamed1998",
+      "state": "CHANGES_REQUESTED",
+      "body": "",
+      "url": "https://github.com/mitchdesigns-com/orderbase-core/pull/1534#pullrequestreview-3380937549",
+      "submitted_at": "2025-10-26T10:27:20Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "nadermohamed1998",
+      "file": "routes/api.php",
+      "line": 1,
+      "code_context": "",
+      "body": "mobile routes must be in the mobile's routes file ",
+      "url": "https://github.com/mitchdesigns-com/orderbase-core/pull/1534#discussion_r2463670038",
+      "in_reply_to": null,
+      "created_at": "2025-10-26T10:24:46Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "nadermohamed1998",
+      "file": "routes/api.php",
+      "line": 133,
+      "code_context": "@@ -129,6 +129,10 @@\n     Route::get('/workingHours', [SettingController::class, 'getWorkingHours']);\n });\n \n+Route::group(['prefix' => 'mobile/setting'], function () {\n+    Route::get('/workingHours', [\\App\\Http\\Controllers\\Apis\\Mobile\\SettingController::class, 'getWorkingHours']);",
+      "body": "init the file at the top of the class \"use \\App\\Http\\Controllers\\Apis\\Mobile\\SettingController\" don't use it directly here ",
+      "url": "https://github.com/mitchdesigns-com/orderbase-core/pull/1534#discussion_r2463675620",
+      "in_reply_to": null,
+      "created_at": "2025-10-26T10:27:16Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "yossef-ashraf-MD",
+      "file": "routes/api.php",
+      "line": 1,
+      "code_context": "",
+      "body": "done ",
+      "url": "https://github.com/mitchdesigns-com/orderbase-core/pull/1534#discussion_r2463735280",
+      "in_reply_to": 2463670038,
+      "created_at": "2025-10-26T11:08:48Z"
+    }
+  ]
+}

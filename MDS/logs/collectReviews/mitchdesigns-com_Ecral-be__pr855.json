@@ -1,0 +1,85 @@
+{
+  "repo": "mitchdesigns-com/Ecral-be",
+  "pr_number": 855,
+  "title": "feat: Add `isFullyVerified` method to `CustomerService` and use it to conditionally set booking status to 'confirmed' in `RentalBookingService`.",
+  "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/855",
+  "state": "closed",
+  "author": "yossef-ashraf-MD",
+  "created_at": "2026-01-28T14:59:39Z",
+  "updated_at": "2026-02-02T14:10:25Z",
+  "exported_at": "2026-09-10T09:44:23.875Z",
+  "counts": {
+    "review_summaries": 1,
+    "inline_comments": 5,
+    "conversation_comments": 0
+  },
+  "reviewers": [
+    "nadermohamed1998",
+    "yossef-ashraf-MD"
+  ],
+  "comments": [
+    {
+      "kind": "review_summary",
+      "reviewer": "nadermohamed1998",
+      "state": "CHANGES_REQUESTED",
+      "body": "",
+      "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/855#pullrequestreview-3735306232",
+      "submitted_at": "2026-02-01T09:16:14Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "nadermohamed1998",
+      "file": "Modules/Booking/app/Http/Services/Admin/RentalBookingService.php",
+      "line": 1,
+      "code_context": "",
+      "body": "Your implementation is not wrong, but there is already a relation with scope does the job **$customer->documents()->invalid()**.\nBetter to use it and not implement more than a function that does the exact same work\n\n<img width=\"957\" height=\"74\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/dbf6212b-4c46-4dd5-890e-2983d0b5d70c\" />",
+      "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/855#discussion_r2750824873",
+      "in_reply_to": null,
+      "created_at": "2026-02-01T09:15:48Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "nadermohamed1998",
+      "file": "Modules/Users/app/Http/Services/Admin/CustomerService.php",
+      "line": 264,
+      "code_context": "@@ -272,6 +261,15 @@ public function updateDocumentStatus($request, $customer_id, $document_id): arra\n         ];\n     }\n \n+    public function isFullyVerified(int $customerId): bool",
+      "body": "Don't forget to remove this function, no need for it",
+      "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/855#discussion_r2750825136",
+      "in_reply_to": null,
+      "created_at": "2026-02-01T09:16:10Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "yossef-ashraf-MD",
+      "file": "Modules/Users/app/Http/Services/Admin/CustomerService.php",
+      "line": 264,
+      "code_context": "@@ -272,6 +261,15 @@ public function updateDocumentStatus($request, $customer_id, $document_id): arra\n         ];\n     }\n \n+    public function isFullyVerified(int $customerId): bool",
+      "body": "On it",
+      "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/855#discussion_r2750834173",
+      "in_reply_to": 2750825136,
+      "created_at": "2026-02-01T09:27:30Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "yossef-ashraf-MD",
+      "file": "Modules/Booking/app/Http/Services/Admin/RentalBookingService.php",
+      "line": 1,
+      "code_context": "",
+      "body": "done ",
+      "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/855#discussion_r2751060020",
+      "in_reply_to": 2750824873,
+      "created_at": "2026-02-01T10:56:44Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "yossef-ashraf-MD",
+      "file": "Modules/Users/app/Http/Services/Admin/CustomerService.php",
+      "line": 264,
+      "code_context": "@@ -272,6 +261,15 @@ public function updateDocumentStatus($request, $customer_id, $document_id): arra\n         ];\n     }\n \n+    public function isFullyVerified(int $customerId): bool",
+      "body": "done",
+      "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/855#discussion_r2751060190",
+      "in_reply_to": 2750825136,
+      "created_at": "2026-02-01T10:56:50Z"
+    }
+  ]
+}

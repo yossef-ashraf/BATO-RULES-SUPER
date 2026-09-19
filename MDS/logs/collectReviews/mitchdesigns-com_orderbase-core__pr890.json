@@ -1,0 +1,28 @@
+{
+  "repo": "mitchdesigns-com/orderbase-core",
+  "pr_number": 890,
+  "title": "Task/categories report",
+  "url": "https://github.com/mitchdesigns-com/orderbase-core/pull/890",
+  "state": "closed",
+  "author": "yossef-ashraf-MD",
+  "created_at": "2025-05-19T14:37:01Z",
+  "updated_at": "2025-05-22T11:09:34Z",
+  "exported_at": "2026-09-10T09:41:43.314Z",
+  "counts": {
+    "review_summaries": 0,
+    "inline_comments": 0,
+    "conversation_comments": 1
+  },
+  "reviewers": [
+    "nadermohamed1998"
+  ],
+  "comments": [
+    {
+      "kind": "pr_conversation_comment",
+      "reviewer": "nadermohamed1998",
+      "body": "@yossef-ashraf-MD\r\n\r\nCan we apply the compare on the table as will!?\r\nLike if the order numbers is increasing show the \"green arrow up\" and if the order numbers is decreasing show the \"red arrow down\"\r\n\r\nSame for the revenue\r\nLike if the total revenue is increasing show the \"green arrow up\" and if the total revenue is decreasing show the \"red arrow down\"\r\n\r\nAlso please remove the \"Average Price\" Column\r\n",
+      "url": "https://github.com/mitchdesigns-com/orderbase-core/pull/890#issuecomment-2897300076",
+      "created_at": "2025-05-21T09:42:19Z"
+    }
+  ]
+}

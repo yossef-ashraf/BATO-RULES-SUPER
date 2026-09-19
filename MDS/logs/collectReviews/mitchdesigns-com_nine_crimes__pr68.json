@@ -1,0 +1,29 @@
+{
+  "repo": "mitchdesigns-com/nine_crimes",
+  "pr_number": 68,
+  "title": "Refactor mitch_login_users function to improve error handling and response structure",
+  "url": "https://github.com/mitchdesigns-com/nine_crimes/pull/68",
+  "state": "closed",
+  "author": "yossef-ashraf-MD",
+  "created_at": "2025-09-30T15:08:52Z",
+  "updated_at": "2025-09-30T15:11:22Z",
+  "exported_at": "2026-09-10T09:43:38.045Z",
+  "counts": {
+    "review_summaries": 1,
+    "inline_comments": 0,
+    "conversation_comments": 0
+  },
+  "reviewers": [
+    "ezzatmakar"
+  ],
+  "comments": [
+    {
+      "kind": "review_summary",
+      "reviewer": "ezzatmakar",
+      "state": "APPROVED",
+      "body": "Bravo ",
+      "url": "https://github.com/mitchdesigns-com/nine_crimes/pull/68#pullrequestreview-3285507780",
+      "submitted_at": "2025-09-30T15:10:53Z"
+    }
+  ]
+}

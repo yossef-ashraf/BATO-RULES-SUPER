@@ -1,0 +1,37 @@
+{
+  "repo": "mitchdesigns-com/orderbase-core",
+  "pr_number": 2707,
+  "title": "Trim recipient name and enhance print font styles",
+  "url": "https://github.com/mitchdesigns-com/orderbase-core/pull/2707",
+  "state": "closed",
+  "author": "yossef-ashraf-MD",
+  "created_at": "2026-08-03T12:05:37Z",
+  "updated_at": "2026-08-03T12:06:53Z",
+  "exported_at": "2026-09-10T09:48:16.147Z",
+  "counts": {
+    "review_summaries": 1,
+    "inline_comments": 0,
+    "conversation_comments": 1
+  },
+  "reviewers": [
+    "ezzatmakar",
+    "qodo-code-review[bot]"
+  ],
+  "comments": [
+    {
+      "kind": "review_summary",
+      "reviewer": "ezzatmakar",
+      "state": "APPROVED",
+      "body": "",
+      "url": "https://github.com/mitchdesigns-com/orderbase-core/pull/2707#pullrequestreview-4843819042",
+      "submitted_at": "2026-08-03T12:06:32Z"
+    },
+    {
+      "kind": "pr_conversation_comment",
+      "reviewer": "qodo-code-review[bot]",
+      "body": "### Qodo reviews are paused for this user.\n\nTroubleshooting steps vary by plan [Learn more →](https://docs.qodo.ai/subscription-plans#what-you%E2%80%99ll-see-when-reviews-are-paused)\n\n\n**On a Teams plan?**\nReviews resume once this user has a paid seat *and* their Git account is linked in Qodo.\n[Link Git account →](https://docs.qodo.ai/subscription-plans#linking-a-git-account)\n\n**Using GitHub Enterprise Server, GitLab Self-Managed, or Bitbucket Data Center?**\nThese require an Enterprise plan - Contact us\n[Contact us →](https://docs.qodo.ai/qodo-support#support)\n",
+      "url": "https://github.com/mitchdesigns-com/orderbase-core/pull/2707#issuecomment-5166082998",
+      "created_at": "2026-08-03T12:05:44Z"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "repo": "mitchdesigns-com/Ecral-be",
+  "pr_number": 261,
+  "title": "Feature/booking missing management apis",
+  "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/261",
+  "state": "closed",
+  "author": "yossef-ashraf-MD",
+  "created_at": "2025-09-18T13:58:08Z",
+  "updated_at": "2025-09-22T12:54:54Z",
+  "exported_at": "2026-09-10T09:42:58.990Z",
+  "counts": {
+    "review_summaries": 0,
+    "inline_comments": 0,
+    "conversation_comments": 3
+  },
+  "reviewers": [
+    "nadermohamed1998",
+    "yossef-ashraf-MD"
+  ],
+  "comments": [
+    {
+      "kind": "pr_conversation_comment",
+      "reviewer": "nadermohamed1998",
+      "body": "@yossef-ashraf-MD \r\n- There will be Logs in all over the system so no need to save the changes in the admin notes\r\n- Vehicle id and Driver id will not be stored inside the booking table, instead will be saved in the Trips data\r\n- Missing trips implementation inside the limo booking but it's already implemented inside the Rental booking",
+      "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/261#issuecomment-3315761101",
+      "created_at": "2025-09-21T08:38:30Z"
+    },
+    {
+      "kind": "pr_conversation_comment",
+      "reviewer": "yossef-ashraf-MD",
+      "body": "@nadermohamed1998  my bad nader , i'll fix all tomorrow",
+      "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/261#issuecomment-3315869594",
+      "created_at": "2025-09-21T09:19:19Z"
+    },
+    {
+      "kind": "pr_conversation_comment",
+      "reviewer": "nadermohamed1998",
+      "body": "@yossef-ashraf-MD Thnx, there is created ticket with the trips details",
+      "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/261#issuecomment-3315871990",
+      "created_at": "2025-09-21T09:24:20Z"
+    }
+  ]
+}

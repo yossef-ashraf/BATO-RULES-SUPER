@@ -1,0 +1,35 @@
+{
+  "repo": "mitchdesigns-com/Ecral-be",
+  "pr_number": 186,
+  "title": "feat(vehicle): add out_of_service status and update validation rules",
+  "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/186",
+  "state": "closed",
+  "author": "yossef-ashraf-MD",
+  "created_at": "2025-09-09T09:24:10Z",
+  "updated_at": "2025-09-11T13:28:01Z",
+  "exported_at": "2026-09-10T09:43:08.021Z",
+  "counts": {
+    "review_summaries": 0,
+    "inline_comments": 0,
+    "conversation_comments": 2
+  },
+  "reviewers": [
+    "qodo-code-review[bot]"
+  ],
+  "comments": [
+    {
+      "kind": "pr_conversation_comment",
+      "reviewer": "qodo-code-review[bot]",
+      "body": "## PR Reviewer Guide 🔍\n\nHere are some key observations to aid the review process:\n\n<table>\n<tr><td>⏱️&nbsp;<strong>Estimated effort to review</strong>: 2 🔵🔵⚪⚪⚪</td></tr>\n<tr><td>🧪&nbsp;<strong>No relevant tests</strong></td></tr>\n<tr><td>🔒&nbsp;<strong>No security concerns identified</strong></td></tr>\n<tr><td>⚡&nbsp;<strong>Recommended focus areas for review</strong><br><br>\n\n<details><summary><a href='https://github.com/mitchdesigns-com/Ecral-be/pull/186/files#diff-00d237882aff488b9f3277a7a822fea9ea550a419e9451081e6105f79f412620R22-R31'><strong>Validation Logic</strong></a>\n\nThe 'required_if' rules for 'from' and 'to' include both 'status' and 'out_of_service_type' in a single rule string, which may not behave as intended in Laravel. Consider using 'required_if:status,maintenance,out_of_service' in combination with 'required_if:out_of_service_type,specific_date_range' or a 'required_if' with array syntax/closure to ensure both conditions are enforced.\n</summary>\n\n```php\n'from' => [\n    'required_if:status,maintenance,out_of_service,out_of_service_type,specific_date_range',\n    'date',\n    'before:to'\n],\n'to' => [\n    'required_if:status,maintenance,out_of_service,out_of_service_type,specific_date_range',\n    'date',\n    'after:from'\n],\n```\n\n</details>\n\n<details><summary><a href='https://github.com/mitchdesigns-com/Ecral-be/pull/186/files#diff-00d237882aff488b9f3277a7a822fea9ea550a419e9451081e6105f79f412620R21-R21'><strong>Field Requirements</strong></a>\n\n'out_of_service_type' is required when status is 'maintenance' or 'out_of_service'. Is it intended to also require this for 'maintenance'? If 'out_of_service_type' is only meaningful for 'out_of_service', narrow the 'required_if' to avoid forcing the field unnecessarily.\n</summary>\n\n```php\n'out_of_service_type' => ['required_if:status,maintenance,out_of_service', Rule::in(['specific_date_range', 'no_end_date'])],\n'from' => [\n```\n\n</details>\n\n</td></tr>\n</table>\n",
+      "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/186#issuecomment-3269721267",
+      "created_at": "2025-09-09T09:24:33Z"
+    },
+    {
+      "kind": "pr_conversation_comment",
+      "reviewer": "qodo-code-review[bot]",
+      "body": "## PR Code Suggestions ✨\n\n<!-- 553530d -->\n\nExplore these optional code suggestions:\n\n<table><thead><tr><td><strong>Category</strong></td><td align=left><strong>Suggestion&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </strong></td><td align=center><strong>Impact</strong></td></tr><tbody><tr><td rowspan=1>Possible issue</td>\n<td>\n\n\n\n<details><summary>Fix invalid conditional requirement</summary>\n\n___\n\n**The 'required_if' rule is misused by chaining two different fields, which <br>Laravel does not support. This causes 'from'/'to' to be required under incorrect <br>conditions. Require these dates only when 'out_of_service_type' equals <br>'specific_date_range'.**\n\n[Modules/Vehicles/app/Http/Requests/Vehicle/Admin/ChangeStatusRequest.php [22-31]](https://github.com/mitchdesigns-com/Ecral-be/pull/186/files#diff-00d237882aff488b9f3277a7a822fea9ea550a419e9451081e6105f79f412620R22-R31)\n\n```diff\n 'from' => [\n-    'required_if:status,maintenance,out_of_service,out_of_service_type,specific_date_range',\n+    'required_if:out_of_service_type,specific_date_range',\n     'date',\n     'before:to'\n ],\n 'to' => [\n-    'required_if:status,maintenance,out_of_service,out_of_service_type,specific_date_range',\n+    'required_if:out_of_service_type,specific_date_range',\n     'date',\n     'after:from'\n ],\n```\n\n\n- [ ] **Apply / Chat** <!-- /improve --apply_suggestion=0 -->\n\n\n<details><summary>Suggestion importance[1-10]: 8</summary>\n\n__\n\nWhy: The suggestion correctly identifies a bug in the `required_if` validation rule, where multiple fields are incorrectly chained. This would lead to incorrect validation behavior, and the proposed fix correctly implements the intended logic.\n\n\n</details></details></td><td align=center>Medium\n\n</td></tr>\n<tr><td align=\"center\" colspan=\"2\">\n\n- [ ] More <!-- /improve --more_suggestions=true -->\n\n</td><td></td></tr></tbody></table>\n\n",
+      "url": "https://github.com/mitchdesigns-com/Ecral-be/pull/186#issuecomment-3269729939",
+      "created_at": "2025-09-09T09:26:13Z"
+    }
+  ]
+}

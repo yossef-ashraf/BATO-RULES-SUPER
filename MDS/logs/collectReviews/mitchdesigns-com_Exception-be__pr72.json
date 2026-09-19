@@ -1,0 +1,51 @@
+{
+  "repo": "mitchdesigns-com/Exception-be",
+  "pr_number": 72,
+  "title": "feat(wp-mobile): add product reviews and wishlist APIs",
+  "url": "https://github.com/mitchdesigns-com/Exception-be/pull/72",
+  "state": "closed",
+  "author": "yossef-ashraf-MD",
+  "created_at": "2026-05-10T08:08:50Z",
+  "updated_at": "2026-05-10T19:02:37Z",
+  "exported_at": "2026-09-10T09:46:40.413Z",
+  "counts": {
+    "review_summaries": 1,
+    "inline_comments": 2,
+    "conversation_comments": 0
+  },
+  "reviewers": [
+    "nadermohamed1998"
+  ],
+  "comments": [
+    {
+      "kind": "review_summary",
+      "reviewer": "nadermohamed1998",
+      "state": "CHANGES_REQUESTED",
+      "body": "",
+      "url": "https://github.com/mitchdesigns-com/Exception-be/pull/72#pullrequestreview-4259146757",
+      "submitted_at": "2026-05-10T09:38:10Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "nadermohamed1998",
+      "file": "app/Models/Wishlist.php",
+      "line": 1,
+      "code_context": "",
+      "body": "No need to this model, use the relation ",
+      "url": "https://github.com/mitchdesigns-com/Exception-be/pull/72#discussion_r3214588262",
+      "in_reply_to": null,
+      "created_at": "2026-05-10T08:47:22Z"
+    },
+    {
+      "kind": "inline_review_comment",
+      "reviewer": "nadermohamed1998",
+      "file": "app/Http/Resources/WpMobile/Wishlist/WishlistProductResource.php",
+      "line": 32,
+      "code_context": "@@ -0,0 +1,41 @@\n+<?php\n+\n+namespace Modules\\Exception\\Http\\Resources\\WpMobile\\Wishlist;\n+\n+use Illuminate\\Http\\Resources\\Json\\JsonResource;\n+\n+class WishlistProductResource extends JsonResource\n+{\n+    public function toArray($request = null): array\n+    {\n+        $nameAr = '';\n+        if (method_exists($this->resource, 'getTranslation')) {\n+            $nameAr = $this->resource->getTranslation('name', 'ar') ?? '';\n+        }\n+        $averageRating = 0;\n+        $reviews = $this->resource->reviews()->where('is_approved', true)->get();\n+        if ($reviews->isNotEmpty()) {\n+            $averageRating = round($reviews->avg('rating'), 1);\n+        }\n+\n+        return [\n+            'id' => (string) $this->resource->id,\n+            'liked' => true,\n+            'rating' => (string) $averageRating,\n+            'slug' => $this->resource->slug,\n+            'name_en' => $this->resource->name,\n+            'name_ar' => $nameAr,\n+            'subtitle_en' => '',\n+            'subtitle_ar' => '',\n+            'widget_note_text_en' => '',\n+            'widget_note_text_ar' => '',\n+            'image' => $this->resource->image ?? null,",
+      "body": "Make sure this returns the exact same value as the old API",
+      "url": "https://github.com/mitchdesigns-com/Exception-be/pull/72#discussion_r3214646608",
+      "in_reply_to": null,
+      "created_at": "2026-05-10T09:37:38Z"
+    }
+  ]
+}
