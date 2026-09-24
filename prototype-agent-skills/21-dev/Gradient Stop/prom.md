@@ -1,4 +1,3 @@
-
 You are given a task to integrate an existing React component in the codebase
 
 The codebase should support:
@@ -530,7 +529,6 @@ export default function Demo(props: Partial<typeof settings>) {
     </div>
   );
 }
-
 ```
 
 Implementation Guidelines
