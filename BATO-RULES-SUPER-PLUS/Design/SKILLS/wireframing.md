@@ -35,4 +35,4 @@ Numbered wireframe set (text/ASCII/figma) + annotations.
 
 ## References
 
-- Read `../PROVIDERS/WIREFRAME-ANNOTATION.md` and fill it. Do not skip the checklist.
+- Read `../providers/WIREFRAME-ANNOTATION.md` and fill it. Do not skip the checklist.

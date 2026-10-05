@@ -54,12 +54,12 @@ features/<feature>/
 ### 📚 القراءة الإلزامية (لكل feature جديد — بالترتيب):
 
 ```
-1. .claude/skills/feature-prompt/SKILL.md       ← الـ workflow الكامل (STEP 0-8)
-2. .claude/skills/coding-standards/SKILL.md     ← Senior mindset + entity safety + 30+ rule
-3. .claude/skills/rtl-arabic/SKILL.md           ← RTL layout mirroring + Figma reading direction
-4. .claude/skills/flutter-patterns/SKILL.md     ← Senior widget building + file structure
-5. .claude/skills/widget-efficiency/SKILL.md    ← اختيار الـ widget الصح + بناء أقل widget tree (no wrappers)
-6. .claude/skills/bloc-patterns/SKILL.md        ← BlocConsumer/Listener strict rules + AsyncCubit
+1. .claude/skills/feature-prompt/skill.md       ← الـ workflow الكامل (STEP 0-8)
+2. .claude/skills/coding-standards/skill.md     ← Senior mindset + entity safety + 30+ rule
+3. .claude/skills/rtl-arabic/skill.md           ← RTL layout mirroring + Figma reading direction
+4. .claude/skills/flutter-patterns/skill.md     ← Senior widget building + file structure
+5. .claude/skills/widget-efficiency/skill.md    ← اختيار الـ widget الصح + بناء أقل widget tree (no wrappers)
+6. .claude/skills/bloc-patterns/skill.md        ← BlocConsumer/Listener strict rules + AsyncCubit
 ```
 
 > **`widget-efficiency` مش optional** — هي الـ rulebook لاختيار الـ widget الصح وتجنّب الـ wrappers الزيادة.
@@ -68,25 +68,25 @@ features/<feature>/
 ### 🎯 القراءة الـ Conditional (حسب نوع الفيتشر):
 
 ```
-لو الفيتشر فيه API           → .claude/skills/api-pipeline/SKILL.md
-لو الفيتشر فيه form          → .claude/skills/form-api-pipeline/SKILL.md
-لو فيه Figma design           → .claude/skills/figma-to-flutter/SKILL.md
-                                .claude/skills/figma-widget-mapping/SKILL.md
-                                .claude/skills/figma-mcp-mapping/SKILL.md
-لو navigation معقد            → .claude/skills/navigation-patterns/SKILL.md
-                                .claude/skills/multi-screen-flow/SKILL.md
-لو search field               → .claude/skills/search-field-debounce/SKILL.md
-لو scaffold/status bar        → .claude/skills/scaffold-patterns/SKILL.md
-لو bloc scoping سؤال          → .claude/skills/bloc-provider-scoping/SKILL.md
-لو DI أو architecture         → .claude/skills/di-and-architecture/SKILL.md
-لو design tokens              → .claude/skills/design-tokens/SKILL.md
-لو محتاج تولّد Postman         → .claude/skills/api-design/SKILL.md
+لو الفيتشر فيه API           → .claude/skills/api-pipeline/skill.md
+لو الفيتشر فيه form          → .claude/skills/form-api-pipeline/skill.md
+لو فيه Figma design           → .claude/skills/figma-to-flutter/skill.md
+                                .claude/skills/figma-widget-mapping/skill.md
+                                .claude/skills/figma-mcp-mapping/skill.md
+لو navigation معقد            → .claude/skills/navigation-patterns/skill.md
+                                .claude/skills/multi-screen-flow/skill.md
+لو search field               → .claude/skills/search-field-debounce/skill.md
+لو scaffold/status bar        → .claude/skills/scaffold-patterns/skill.md
+لو bloc scoping سؤال          → .claude/skills/bloc-provider-scoping/skill.md
+لو DI أو architecture         → .claude/skills/di-and-architecture/skill.md
+لو design tokens              → .claude/skills/design-tokens/skill.md
+لو محتاج تولّد Postman         → .claude/skills/api-design/skill.md
 ```
 
 ### ✅ بعد ما تخلص الـ Feature (إلزامي):
 
 ```
-.claude/skills/post-feature-review/SKILL.md   ← code review checklist + critical/high issues
+.claude/skills/post-feature-review/skill.md   ← code review checklist + critical/high issues
 ```
 
 ### 🔍 Trigger Rules — متى تقرأ إيه:

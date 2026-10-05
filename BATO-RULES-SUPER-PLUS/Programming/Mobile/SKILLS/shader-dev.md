@@ -23,7 +23,7 @@ A unified skill covering 36 GLSL shader techniques (ShaderToy-compatible) for re
 
 ```
 shader-dev/
-├── SKILL.md                      # Core skill (this file)
+├── skill.md                      # Core skill (this file)
 ├── techniques/                   # Implementation guides (read per routing table)
 │   ├── ray-marching.md           # Sphere tracing with SDF
 │   ├── sdf-3d.md                 # 3D signed distance functions

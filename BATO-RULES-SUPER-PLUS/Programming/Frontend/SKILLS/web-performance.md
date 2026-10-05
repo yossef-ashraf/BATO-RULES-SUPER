@@ -5,7 +5,7 @@ license: MIT
 metadata:
   author: Youssef Ashraf
   version: "1.0.0"
-  category: Programming/Frontend
+  category: programming/frontend
 ---
 
 # Web Performance Engineering
@@ -36,4 +36,4 @@ Practical standards and audit workflows for achieving sub-second loads and flawl
 
 ## Reference Checklist
 
-- Follow `../PROVIDERS/FRONTEND-PERFORMANCE-CHECKLIST.md`.
+- Follow `../providers/FRONTEND-PERFORMANCE-CHECKLIST.md`.

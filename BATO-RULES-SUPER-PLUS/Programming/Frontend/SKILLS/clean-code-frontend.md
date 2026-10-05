@@ -5,7 +5,7 @@ license: MIT
 metadata:
   author: Youssef Ashraf
   version: "1.0.0"
-  category: Programming/Frontend
+  category: programming/frontend
 ---
 
 # Clean Code for Frontend
@@ -44,4 +44,4 @@ Use when refactoring components, reviewing frontend pull requests, eliminating c
 
 ## Verification & Checklists
 
-- Read and apply `../PROVIDERS/COMPONENT-DESIGN-GUIDELINES.md`.
+- Read and apply `../providers/COMPONENT-DESIGN-GUIDELINES.md`.

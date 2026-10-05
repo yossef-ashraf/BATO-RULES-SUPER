@@ -5,7 +5,7 @@ license: MIT
 metadata:
   author: Youssef Ashraf
   version: "1.0.0"
-  category: Programming/Web
+  category: programming/web
 ---
 
 # Web Development
@@ -29,6 +29,6 @@ Modern fullstack web application standards, protocols, and deployment resilience
 
 ## References
 
-- Follow `../PROVIDERS/WEB-ARCHITECTURE-CHECKLIST.md`.
+- Follow `../providers/WEB-ARCHITECTURE-CHECKLIST.md`.
 - Next.js PR Review: `nextjs-pr-review.md`.
 - Technical SEO & GEO: `technical-seo-geo-audit.md`.

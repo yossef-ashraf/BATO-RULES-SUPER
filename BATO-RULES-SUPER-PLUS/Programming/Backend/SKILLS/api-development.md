@@ -38,7 +38,7 @@ Contract table + implementation + error cases. Link the existing collection/doc 
 
 ## References
 
-- Read `../PROVIDERS/API-DEVELOPMENT-CONTRACT.md` and fill it. Do not skip the checklist.
+- Read `../providers/API-DEVELOPMENT-CONTRACT.md` and fill it. Do not skip the checklist.
 
 - Flutter collection-from-Figma: `api-design.md`
 - Flutter layering: `api-pipeline.md`

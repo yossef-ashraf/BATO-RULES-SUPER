@@ -15,7 +15,7 @@ metadata:
 > `pr-diff.sh`, `validate-report.py`) are **not** bundled here. Get the diff with `gh pr diff`
 > / `gh pr view` or `git diff` against the merge base; detect the stack by reading
 > `package.json` and `next.config.*`; skip the report validator. Reference material and the
-> report template are in `../PROVIDERS/REVIEW-NEXTJS-*.md`.
+> report template are in `../providers/REVIEW-NEXTJS-*.md`.
 
 Perform a focused, evidence-based review of a Next.js or React pull request and write all results to exactly one Markdown report.
 
@@ -40,7 +40,7 @@ Determine these before doing anything else, then echo them back in the report's 
 - Do not modify application code, dependencies, configuration, or tests unless the user explicitly requests fixes after the review.
 - Never expose secrets found during review. Redact values and report only the variable, file, and risk.
 
-Use `../PROVIDERS/REVIEW-NEXTJS-TEMPLATE.md` as the required report structure.
+Use `../providers/REVIEW-NEXTJS-TEMPLATE.md` as the required report structure.
 
 ## Review principles
 
@@ -100,7 +100,7 @@ Use the detected package manager and existing scripts. Record every command, out
 
 ## Phase 4: Review security
 
-Read `../PROVIDERS/REVIEW-NEXTJS-SECURITY.md` when the PR changes server code, authentication, data access, user input, HTML rendering, external requests, files, cookies, headers, dependencies, environment variables, or deployment configuration.
+Read `../providers/REVIEW-NEXTJS-SECURITY.md` when the PR changes server code, authentication, data access, user input, HTML rendering, external requests, files, cookies, headers, dependencies, environment variables, or deployment configuration.
 
 At minimum, evaluate relevant changes for:
 
@@ -121,7 +121,7 @@ Security findings must describe an attack or failure path. Do not report hypothe
 
 ## Phase 5: Review performance
 
-Read `../PROVIDERS/REVIEW-NEXTJS-PERFORMANCE.md` when the PR changes rendering, data fetching, caching, assets, client boundaries, state, lists, third-party scripts, APIs, or build configuration.
+Read `../providers/REVIEW-NEXTJS-PERFORMANCE.md` when the PR changes rendering, data fetching, caching, assets, client boundaries, state, lists, third-party scripts, APIs, or build configuration.
 
 At minimum, evaluate relevant changes for:
 
@@ -142,7 +142,7 @@ A performance finding must identify the affected path and expected consequence. 
 
 ## Phase 6: Review clean code
 
-Read `../PROVIDERS/REVIEW-NEXTJS-CLEAN-CODE.md` for maintainability criteria and the literature behind them.
+Read `../providers/REVIEW-NEXTJS-CLEAN-CODE.md` for maintainability criteria and the literature behind them.
 
 At minimum, evaluate relevant changes for:
 
@@ -205,7 +205,7 @@ The verdict must follow the evidence, not the number of comments.
 
 ## Phase 9: Write and validate the report
 
-1. Fill `../PROVIDERS/REVIEW-NEXTJS-TEMPLATE.md`.
+1. Fill `../providers/REVIEW-NEXTJS-TEMPLATE.md`.
 2. Include all three category sections even when no findings exist.
 3. For an empty category, state: “No substantiated findings in the reviewed scope.”
 4. Include validation commands and limitations.

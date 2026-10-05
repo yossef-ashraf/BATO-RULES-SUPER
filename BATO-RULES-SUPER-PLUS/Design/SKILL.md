@@ -14,22 +14,28 @@ metadata:
 
 | Skill | Path |
 |-------|------|
-| UI/UX Design | `SKILLS/ui-ux-design.md` |
-| Web Design | `SKILLS/web-design.md` |
-| Responsive Design | `SKILLS/responsive-design.md` |
-| Design Systems | `SKILLS/design-systems.md` |
-| Wireframing | `SKILLS/wireframing.md` |
-| Prototyping | `SKILLS/prototyping.md` |
-| Typography | `SKILLS/typography.md` |
-| Color Theory | `SKILLS/color-theory.md` |
-| Color Palette Tuning | `SKILLS/color-palette-tuning.md` |
-| Brand & Theme Guidelines | `SKILLS/brand-theme-guidelines.md` |
-| Logo Creation (SVG/Bilingual) | `SKILLS/logo-creation.md` |
-| Poster & Canvas Design | `SKILLS/poster-canvas-design.md` |
-| Theme Factory & Presets | `SKILLS/theme-factory.md` |
-| Canvas Design | `SKILLS/canvas-design.md` |
-| Slack Animated GIFs | `SKILLS/slack-gif-creator.md` |
-| Figma | `SKILLS/figma.md` |
+| UI/UX Design | `skills/ui-ux-design.md` |
+| Web Design | `skills/web-design.md` |
+| Responsive Design | `skills/responsive-design.md` |
+| Design Systems | `skills/design-systems.md` |
+| Wireframing | `skills/wireframing.md` |
+| Prototyping | `skills/prototyping.md` |
+| Typography | `skills/typography.md` |
+| Color Theory | `skills/color-theory.md` |
+| Color Palette Tuning | `skills/color-palette-tuning.md` |
+| Brand & Theme Guidelines | `skills/brand-theme-guidelines.md` |
+| Logo Creation (SVG/Bilingual) | `skills/logo-creation.md` |
+| Poster & Canvas Design | `skills/poster-canvas-design.md` |
+| Theme Factory & Presets | `skills/theme-factory.md` |
+| Canvas Design | `skills/canvas-design.md` |
+| Slack Animated GIFs | `skills/slack-gif-creator.md` |
+| Figma | `skills/figma.md` |
+| Color & Typography Tokens | `skills/color-and-typography.md` |
+| Design Systems & Design Tokens | `skills/design-systems-tokens.md` |
+| Design-to-Dev Handoff | `skills/design-to-dev-handoff.md` |
+| UX Heuristics Review | `skills/ux-heuristics-review.md` |
+| Wireframing & User Flows | `skills/wireframing-user-flows.md` |
+| Image Enhancer & Prompting | `skills/image-enhancer.md` |
 
 ## Specialized Tooling & Scripts
 
@@ -40,5 +46,5 @@ metadata:
 
 `figma-to-flutter`, `figma-widget-mapping`, `figma-mcp-mapping`, `figma-task-extractor`, `design-tokens`, `rtl-arabic`, `accessibility`.
 
-Templates: `PROVIDERS/`.
+Templates: `providers/`.
 

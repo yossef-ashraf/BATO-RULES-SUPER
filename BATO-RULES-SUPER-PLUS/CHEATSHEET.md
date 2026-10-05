@@ -59,19 +59,23 @@
 
 | Domain | Governance Document | Path |
 | :--- | :--- | :--- |
-| **Root Gateway** | Global Index & Process Gates | [`SKILL.md`](file:///D:/Repository/Codex/sandbox/BATO-RULES-SUPER/BATO-RULES-SUPER-PLUS/SKILL.md) |
+| **Root Gateway** | Global Index & Process Gates | [`skill.md`](file:///D:/Repository/Codex/sandbox/BATO-RULES-SUPER/BATO-RULES-SUPER-PLUS/skill.md) |
 | **CLI Linter** | Automated Rule Validator | [`bato-lint.mjs`](file:///D:/Repository/Codex/sandbox/BATO-RULES-SUPER/BATO-RULES-SUPER-PLUS/bato-lint.mjs) |
 | **IDE Synchronizer**| Multi-IDE Sync (Cursor, Copilot, Claude) | [`sync-to-ide.mjs`](file:///D:/Repository/Codex/sandbox/BATO-RULES-SUPER/BATO-RULES-SUPER-PLUS/sync-to-ide.mjs) |
-| **Webhooks** | Idempotent Webhook Processing | [`IDEMPOTENT-WEBHOOKS-PIPELINE.md`](file:///D:/Repository/Codex/sandbox/BATO-RULES-SUPER/BATO-RULES-SUPER-PLUS/Programming/Backend/PROVIDERS/IDEMPOTENT-WEBHOOKS-PIPELINE.md) |
-| **Multi-Tenancy** | Multi-Tenancy & Data Isolation | [`MULTI-TENANCY-ISOLATION.md`](file:///D:/Repository/Codex/sandbox/BATO-RULES-SUPER/BATO-RULES-SUPER-PLUS/Programming/Backend/PROVIDERS/MULTI-TENANCY-ISOLATION.md) |
-| **Ledger / FinTech**| Double-Entry Accounting Ledger | [`FINANCIAL-TRANSACTIONS-LEDGER.md`](file:///D:/Repository/Codex/sandbox/BATO-RULES-SUPER/BATO-RULES-SUPER-PLUS/Programming/Backend/PROVIDERS/FINANCIAL-TRANSACTIONS-LEDGER.md) |
-| **Mobile Offline** | Offline-First Sync & Outbox | [`OFFLINE-SYNC-ARCHITECTURE.md`](file:///D:/Repository/Codex/sandbox/BATO-RULES-SUPER/BATO-RULES-SUPER-PLUS/Programming/Mobile/PROVIDERS/OFFLINE-SYNC-ARCHITECTURE.md) |
-| **Code Review** | Review Templates & Security Rubric | `Programming/Backend/PROVIDERS/REVIEW-*.md` |
-| **Senior Frontend** | Production UI Craft, Arabic & Motion | `Programming/Frontend/SKILLS/senior-frontend-design.md` |
-| **Office & Docs** | Word, Excel, PPTX, PDF, Invoices | `Documents & Office/` |
-| **Comms & Spec** | Spec, Tickets, Grill-me, Changelog | `Communication & Emails/` |
-| **Design & UI** | Canvas, Theme, Brand, Logo, Contrast | `Design/` (`SKILLS/` & `scripts/contrast.*`) |
-| **AI Tools & MCP** | MCP Builder, LangSmith, Automation | `AI & Modern Tools/` |
+| **Webhooks** | Idempotent Webhook Processing | [`idempotent-webhooks-pipeline.md`](file:///D:/Repository/Codex/sandbox/BATO-RULES-SUPER/BATO-RULES-SUPER-PLUS/programming/backend/providers/idempotent-webhooks-pipeline.md) |
+| **Multi-Tenancy** | Multi-Tenancy & Data Isolation | [`multi-tenancy-isolation.md`](file:///D:/Repository/Codex/sandbox/BATO-RULES-SUPER/BATO-RULES-SUPER-PLUS/programming/backend/providers/multi-tenancy-isolation.md) |
+| **Ledger / FinTech**| Double-Entry Accounting Ledger | [`financial-transactions-ledger.md`](file:///D:/Repository/Codex/sandbox/BATO-RULES-SUPER/BATO-RULES-SUPER-PLUS/programming/backend/providers/financial-transactions-ledger.md) |
+| **Mobile Offline** | Offline-First Sync & Outbox | [`offline-sync-architecture.md`](file:///D:/Repository/Codex/sandbox/BATO-RULES-SUPER/BATO-RULES-SUPER-PLUS/programming/mobile/providers/offline-sync-architecture.md) |
+| **Component Gallery**| 15 Production UI Components | `programming/frontend/components/` |
+| **Bug Blueprints** | SQLi, Leaks, Null, Bounds, Concurrency | `programming/core-and-devops/providers/bug-*.md` |
+| **System Guide** | Master Architecture & Operations Guide | [`system-guide.md`](file:///D:/Repository/Codex/sandbox/BATO-RULES-SUPER/BATO-RULES-SUPER-PLUS/programming/core-and-devops/providers/system-guide.md) |
+| **PR Review Report**| Enterprise PR Review Report Template | [`pr-review-report-template.md`](file:///D:/Repository/Codex/sandbox/BATO-RULES-SUPER/BATO-RULES-SUPER-PLUS/programming/backend/providers/pr-review-report-template.md) |
+| **Code Review** | Review Templates & Security Rubric | `programming/backend/providers/REVIEW-*.md` |
+| **Senior Frontend** | Production UI Craft, Arabic & Motion | `programming/frontend/skills/senior-frontend-design.md` |
+| **Office & Docs** | Word, Excel, PPTX, PDF, Invoices | `documents-and-office/` |
+| **Comms & Spec** | Spec, Tickets, Grill-me, Changelog | `communication-and-emails/` |
+| **Design & UI** | Canvas, Theme, Brand, Logo, Contrast | `design/` (`skills/` & `scripts/contrast.*`) |
+| **AI Tools & MCP** | MCP Builder, LangSmith, Automation | `ai-and-modern-tools/` |
 
 
 ---

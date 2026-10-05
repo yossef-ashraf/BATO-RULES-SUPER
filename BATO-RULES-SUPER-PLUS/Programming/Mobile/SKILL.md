@@ -5,7 +5,7 @@ license: MIT
 metadata:
   author: Youssef Ashraf
   version: "3.3.0"
-  category: Programming/Mobile
+  category: programming/mobile
 ---
 
 # Programming — Mobile (منظومة تطوير الموبايل الشاملة)
@@ -66,6 +66,6 @@ Comprehensive mobile engineering library for production-grade Flutter, native iO
 
 ## Providers & Checklists
 
-- `PROVIDERS/FLUTTER-FEATURE-CHECKLIST.md` — Verification checklist before shipping.
-- `PROVIDERS/BLOC-STATE-MANAGEMENT-TEMPLATE.md` — Clean Cubit/State implementation template.
-- `PROVIDERS/MOBILE-PERFORMANCE-RUBRIC.md` — 60fps, isolate, and memory checklists.
+- `providers/FLUTTER-FEATURE-CHECKLIST.md` — Verification checklist before shipping.
+- `providers/BLOC-STATE-MANAGEMENT-TEMPLATE.md` — Clean Cubit/State implementation template.
+- `providers/MOBILE-PERFORMANCE-RUBRIC.md` — 60fps, isolate, and memory checklists.

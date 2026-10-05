@@ -5,7 +5,7 @@ license: MIT
 metadata:
   author: Youssef Ashraf
   version: "1.0.0"
-  category: Programming/Frontend
+  category: programming/frontend
 ---
 
 # Frontend Development
@@ -54,4 +54,4 @@ Before shipping any frontend task:
 - [ ] No memory leaks; all subscriptions, event listeners, and abort controllers are cleaned up on unmount.
 - [ ] Responsive across mobile, tablet, and desktop viewports.
 - [ ] Screen reader tested with proper aria labels, roles, and focus traps on modals.
-- [ ] Completed checklist: `../PROVIDERS/FRONTEND-ARCHITECTURE-CHECKLIST.md`.
+- [ ] Completed checklist: `../providers/FRONTEND-ARCHITECTURE-CHECKLIST.md`.

@@ -60,13 +60,15 @@ console.log(`  Target: ${targetDir}`);
 if (isDryRun) console.log(`  ${C.yellow}[DRY RUN MODE ACTIVE - No changes will be written]${C.reset}`);
 console.log(`${C.bold}${C.blue}================================================================${C.reset}\n`);
 
-// Core rule digest extracted from SKILL.md
-const ROOT_SKILL_PATH = path.join(sourceDir, 'SKILL.md');
+// Core rule digest extracted from skill.md
+const ROOT_SKILL_PATH = fs.existsSync(path.join(sourceDir, 'skill.md'))
+  ? path.join(sourceDir, 'skill.md')
+  : path.join(sourceDir, 'SKILL.md');
 let skillContent = '';
 if (fs.existsSync(ROOT_SKILL_PATH)) {
   skillContent = fs.readFileSync(ROOT_SKILL_PATH, 'utf8');
 } else {
-  console.error(`${C.red}Error: Root SKILL.md not found in ${sourceDir}${C.reset}`);
+  console.error(`${C.red}Error: Root skill.md not found in ${sourceDir}${C.reset}`);
   process.exit(1);
 }
 
@@ -92,16 +94,16 @@ const compactRuleText = `
 
 ## 3. SKILL ROUTING PATH
 Full detailed skills located at: ${sourceDir.replace(/\\/g, '/')}
-- Programming/Backend/SKILL.md
-- Programming/Frontend/SKILL.md
-- Programming/Mobile/SKILL.md
-- Programming/Web/SKILL.md
-- Programming/Core & DevOps/SKILL.md
-- Communication & Emails/SKILL.md
-- Documents & Office/SKILL.md
-- Design/SKILL.md
-- AI & Modern Tools/SKILL.md
-- Professional Skills/SKILL.md
+- programming/backend/skill.md
+- programming/frontend/skill.md
+- programming/mobile/skill.md
+- programming/web/skill.md
+- programming/core-and-devops/skill.md
+- communication-and-emails/skill.md
+- documents-and-office/skill.md
+- design/skill.md
+- ai-and-modern-tools/skill.md
+- professional-skills/skill.md
 `.trim();
 
 function ensureDirSync(dir) {

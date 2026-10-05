@@ -13,8 +13,8 @@ metadata:
 
 > **Note (vendored copy):** the original skill's Node check engine and scripts
 > (`scripts/crawl.mjs`, `run.mjs`, `detect-stack.sh`, `validate-report.py`) are **not**
-> bundled here. Run the checks by hand against `../PROVIDERS/SEO-CHECKS.md` and
-> `../PROVIDERS/GEO-CHECKS.md`, or restore the scripts from the source skill. The phase
+> bundled here. Run the checks by hand against `../providers/SEO-CHECKS.md` and
+> `../providers/GEO-CHECKS.md`, or restore the scripts from the source skill. The phase
 > steps below that call a script describe what that step must produce.
 
 Audit a website's **technical** SEO and **GEO** (Generative Engine Optimization) and write
@@ -48,8 +48,8 @@ non-JS search and AI crawlers.
   pass/fail the checks did not actually confirm.**
 - No content/keyword/editorial advice. Never reproduce secrets found in headers or markup.
 
-Use `../PROVIDERS/SEO-GEO-AUDIT-TEMPLATE.md` as the
-required structure and `../PROVIDERS/SEO-SEVERITY-RUBRIC.md` for
+Use `../providers/SEO-GEO-AUDIT-TEMPLATE.md` as the
+required structure and `../providers/SEO-SEVERITY-RUBRIC.md` for
 severities and scoring.
 
 ## Phase 0: Resolve inputs and mode
@@ -110,8 +110,8 @@ node <skill-directory>/scripts/run.mjs \
 ```
 Codebase mode: `node <skill-directory>/scripts/run.mjs --path <repo> --out SEO-GEO-AUDIT.md`.
 
-The engine runs all checks (catalogs: `../PROVIDERS/SEO-CHECKS.md`,
-`../PROVIDERS/GEO-CHECKS.md`), writes `<work-dir>/findings.json`, and
+The engine runs all checks (catalogs: `../providers/SEO-CHECKS.md`,
+`../providers/GEO-CHECKS.md`), writes `<work-dir>/findings.json`, and
 renders a baseline `SEO-GEO-AUDIT.md`. Check categories:
 
 - **A. Crawlability & indexability** — robots, sitemap, canonical, noindex, redirects, status.
@@ -124,7 +124,7 @@ renders a baseline `SEO-GEO-AUDIT.md`. Check categories:
 ## Phase 4: Core Web Vitals
 
 Map each metric to severity against Google's thresholds (in
-`../PROVIDERS/SEO-SEVERITY-RUBRIC.md`). Prefer chrome-devtools
+`../providers/SEO-SEVERITY-RUBRIC.md`). Prefer chrome-devtools
 `lighthouse_audit`; PSI is the fallback. When no CWV source is available, the metric is
 reported as `Info` ("not measured") — do not guess values.
 
@@ -149,7 +149,7 @@ any critical/high counts.
 ## Phase 7: Write and validate the report
 
 1. Finalize `SEO-GEO-AUDIT.md` from
-   `../PROVIDERS/SEO-GEO-AUDIT-TEMPLATE.md`:
+   `../providers/SEO-GEO-AUDIT-TEMPLATE.md`:
    run-metadata → executive summary (both scores) → site-wide findings → **per-page sections
    labeled by route** → quick-win checklist → appendix/methodology.
 2. Validate the structure:

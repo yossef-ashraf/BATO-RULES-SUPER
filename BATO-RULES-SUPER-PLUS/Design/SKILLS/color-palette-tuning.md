@@ -40,7 +40,7 @@ A good palette is usually one dominant hue, one supporting hue, a tinted neutral
 
 ## Step 3 — Measure
 
-Use the script (available in Python and Node.js in `Design/scripts/`):
+Use the script (available in Python and Node.js in `design/scripts/`):
 
 ```bash
 # Python:

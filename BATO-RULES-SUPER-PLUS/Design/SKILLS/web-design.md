@@ -36,4 +36,4 @@ Page purpose, IA, layout notes, CTA, open design questions.
 
 ## References
 
-- Read `../PROVIDERS/WEB-DESIGN-BRIEF.md` and fill it. Do not skip the checklist.
+- Read `../providers/WEB-DESIGN-BRIEF.md` and fill it. Do not skip the checklist.

@@ -35,6 +35,6 @@ Mapping table + gaps that need a system change.
 
 ## References
 
-- Read `../PROVIDERS/DESIGN-SYSTEM-MAPPING.md` and fill it. Do not skip the checklist.
+- Read `../providers/DESIGN-SYSTEM-MAPPING.md` and fill it. Do not skip the checklist.
 
 - Flutter: `design-tokens.md`, `figma-mcp-mapping.md`

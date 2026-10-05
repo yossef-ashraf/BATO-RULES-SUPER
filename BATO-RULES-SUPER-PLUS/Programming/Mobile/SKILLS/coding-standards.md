@@ -210,7 +210,7 @@ class _MyState extends State<_MyWidget> {
 // ❌ M2 widgets (BottomNavigationBar/DropdownButton/PopupMenuButton) → ✅ M3 (NavigationBar/DropdownMenu/MenuAnchor)
 ```
 
-**التفاصيل + 12 part كامل** (layout, decoration, gestures, text, images, lists/slivers, inputs, navigation, visibility, animation, Stack, M3) **+ جدول M2→M3 migration → `.claude/skills/widget-efficiency/SKILL.md`**.
+**التفاصيل + 12 part كامل** (layout, decoration, gestures, text, images, lists/slivers, inputs, navigation, visibility, animation, Stack, M3) **+ جدول M2→M3 migration → `.claude/skills/widget-efficiency/skill.md`**.
 
 ---
 
@@ -1553,7 +1553,7 @@ LocaleInterceptor → AuthInterceptor → RetryInterceptor → AppCacheIntercept
 
 > **Module:** `lib/src/core/notifications/` — singleton-based FCM via `awesome_notifications` + `awesome_notifications_fcm`.
 > **FORBIDDEN packages:** `firebase_messaging`, `flutter_local_notifications` (يتعارضوا مع awesome_notifications).
-> **Full deep-dive:** `.claude/skills/notifications/SKILL.md` + `lib/src/core/notifications/EXPLANATION.md`.
+> **Full deep-dive:** `.claude/skills/notifications/skill.md` + `lib/src/core/notifications/EXPLANATION.md`.
 
 **Quick reference:**
 ```dart

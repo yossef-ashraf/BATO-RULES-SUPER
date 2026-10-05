@@ -41,7 +41,7 @@ it will be sent back in review otherwise. Every row is covered in detail in §0�
 | 10 | Resource with calculations / extra fields / changing a shared response | Breaks other callers; the client gets data it doesn't need | Resource = representation only · check callers · ask before changing shared | §0, §4 |
 | 11 | N+1 / external API in a loop / heavy Observer / instant email | Slowness, rate-limit issues | `with()` · queue · keep Observers light | §5 |
 | 12 | Missing error handling and logging | API crashes; a sync/job leaves no trace | Log every step; handle every failure | §8 |
-| 13 | Work based on assumptions / rules with no source | Wrong feature built confidently | Ask, don't invent | see `SKILL.md` golden rule |
+| 13 | Work based on assumptions / rules with no source | Wrong feature built confidently | Ask, don't invent | see `skill.md` golden rule |
 | 14 | Wrong path / module (mobile vs web, module vs app, admin vs feature) | File in the wrong place | Ask where it belongs | §7 |
 | 15 | Over-scoping — changes bigger than the task | Unrelated churn in the diff | Scope == the ticket exactly; stop and ask if it grows | §10, `SKILLS-analysis` |
 | 16 | Editing code unrelated to the task (even if buggy) | Unrequested changes land in the PR | Leave it; just flag it | §0 |
