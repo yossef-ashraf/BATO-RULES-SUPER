@@ -32,6 +32,7 @@ const C = {
 
 const args = process.argv.slice(2);
 const isDryRun = args.includes('--dry-run');
+const isForce = args.includes('--force');
 
 if (args.includes('--help') || args.includes('-h')) {
   console.log(`
@@ -43,7 +44,8 @@ ${C.yellow}Usage:${C.reset}
 
 ${C.yellow}Options:${C.reset}
   --dry-run      Preview actions without writing files
-  --global       Also sync to global user configurations (~/.claude, etc.)
+  --global       Also sync to the global Claude configuration
+  --force        Overwrite existing target files after creating a .bato-backup copy
   --help, -h     Show this help manual
 `);
   process.exit(0);
@@ -93,7 +95,7 @@ const compactRuleText = `
   Modify the existing migration directly during active feature development. Do NOT create chained migrations for the same table.
 
 ## 3. SKILL ROUTING PATH
-Full detailed skills located at: ${sourceDir.replace(/\\/g, '/')}
+Full detailed skills are bundled under .claude/skills/bato-rules in the target project
 - programming/backend/skill.md
 - programming/frontend/skill.md
 - programming/mobile/skill.md
@@ -115,11 +117,16 @@ function ensureDirSync(dir) {
 
 function writeTargetFile(filePath, content, label) {
   const rel = path.relative(targetDir, filePath);
+  if (fs.existsSync(filePath) && !isForce) {
+    throw new Error(`Refusing to overwrite existing file ${rel}; rerun with --force after reviewing the dry run.`);
+  }
   if (isDryRun) {
-    console.log(`  ${C.cyan}[Dry Run] Would write:${C.reset} ${label} -> ${rel}`);
+    const action = fs.existsSync(filePath) ? 'overwrite with backup' : 'write';
+    console.log(`  ${C.cyan}[Dry Run] Would ${action}:${C.reset} ${label} -> ${rel}`);
     return;
   }
   ensureDirSync(path.dirname(filePath));
+  if (fs.existsSync(filePath) && isForce) fs.copyFileSync(filePath, `${filePath}.bato-backup`);
   fs.writeFileSync(filePath, content, 'utf8');
   console.log(`  ${C.green}[Success] Wrote:${C.reset} ${label} -> ${rel}`);
 }
@@ -168,5 +175,5 @@ if (isGlobal) {
 
 console.log(`\n${C.bold}${C.green}================================================================${C.reset}`);
 console.log(`${C.bold}${C.green}  SYNC COMPLETED SUCCESSFULLY!${C.reset}`);
-console.log(`${C.dim}  All AI assistants in the target project are now bound to BATO Rules.${C.reset}`);
+console.log(`${C.dim}  Cursor, Copilot, Windsurf, and Claude project files were processed; verify each tool's local configuration before use.${C.reset}`);
 console.log(`${C.bold}${C.green}================================================================${C.reset}\n`);

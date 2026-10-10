@@ -6,7 +6,7 @@ disable-model-invocation: true
 
 # Resources: what to read, exactly which part, and why
 
-Canon seed: [../../library/canon.md](../../library/canon.md) · schema: [../../library/formats.md](../../library/formats.md#resources-file) · levels: [../../library/levels.md](../../library/levels.md)
+Canon seed: [../providers/canon.md](../providers/canon.md) · schema: [../providers/formats.md](../providers/formats.md#resources-file) · levels: [../providers/levels.md](../providers/levels.md)
 
 Goal: a short, verified reading list where every entry points at a **specific chapter or section**, maps to concepts in the learner's graph, and says why it's worth their time at their level.
 

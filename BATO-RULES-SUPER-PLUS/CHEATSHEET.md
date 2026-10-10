@@ -59,17 +59,17 @@
 
 | Domain | Governance Document | Path |
 | :--- | :--- | :--- |
-| **Root Gateway** | Global Index & Process Gates | [`skill.md`](file:///D:/Repository/Codex/sandbox/BATO-RULES-SUPER/BATO-RULES-SUPER-PLUS/skill.md) |
-| **CLI Linter** | Automated Rule Validator | [`bato-lint.mjs`](file:///D:/Repository/Codex/sandbox/BATO-RULES-SUPER/BATO-RULES-SUPER-PLUS/bato-lint.mjs) |
-| **IDE Synchronizer**| Multi-IDE Sync (Cursor, Copilot, Claude) | [`sync-to-ide.mjs`](file:///D:/Repository/Codex/sandbox/BATO-RULES-SUPER/BATO-RULES-SUPER-PLUS/sync-to-ide.mjs) |
-| **Webhooks** | Idempotent Webhook Processing | [`idempotent-webhooks-pipeline.md`](file:///D:/Repository/Codex/sandbox/BATO-RULES-SUPER/BATO-RULES-SUPER-PLUS/programming/backend/providers/idempotent-webhooks-pipeline.md) |
-| **Multi-Tenancy** | Multi-Tenancy & Data Isolation | [`multi-tenancy-isolation.md`](file:///D:/Repository/Codex/sandbox/BATO-RULES-SUPER/BATO-RULES-SUPER-PLUS/programming/backend/providers/multi-tenancy-isolation.md) |
-| **Ledger / FinTech**| Double-Entry Accounting Ledger | [`financial-transactions-ledger.md`](file:///D:/Repository/Codex/sandbox/BATO-RULES-SUPER/BATO-RULES-SUPER-PLUS/programming/backend/providers/financial-transactions-ledger.md) |
-| **Mobile Offline** | Offline-First Sync & Outbox | [`offline-sync-architecture.md`](file:///D:/Repository/Codex/sandbox/BATO-RULES-SUPER/BATO-RULES-SUPER-PLUS/programming/mobile/providers/offline-sync-architecture.md) |
+| **Root Gateway** | Global Index & Process Gates | [`skill.md`](skill.md) |
+| **CLI Linter** | Automated Rule Validator | [`bato-lint.mjs`](bato-lint.mjs) |
+| **IDE Synchronizer**| Multi-IDE Sync (Cursor, Copilot, Claude) | [`sync-to-ide.mjs`](sync-to-ide.mjs) |
+| **Webhooks** | Idempotent Webhook Processing | [`idempotent-webhooks-pipeline.md`](programming/backend/providers/idempotent-webhooks-pipeline.md) |
+| **Multi-Tenancy** | Multi-Tenancy & Data Isolation | [`multi-tenancy-isolation.md`](programming/backend/providers/multi-tenancy-isolation.md) |
+| **Ledger / FinTech**| Double-Entry Accounting Ledger | [`financial-transactions-ledger.md`](programming/backend/providers/financial-transactions-ledger.md) |
+| **Mobile Offline** | Offline-First Sync & Outbox | [`offline-sync-architecture.md`](programming/mobile/providers/offline-sync-architecture.md) |
 | **Component Gallery**| 15 Production UI Components | `programming/frontend/components/` |
 | **Bug Blueprints** | SQLi, Leaks, Null, Bounds, Concurrency | `programming/core-and-devops/providers/bug-*.md` |
-| **System Guide** | Master Architecture & Operations Guide | [`system-guide.md`](file:///D:/Repository/Codex/sandbox/BATO-RULES-SUPER/BATO-RULES-SUPER-PLUS/programming/core-and-devops/providers/system-guide.md) |
-| **PR Review Report**| Enterprise PR Review Report Template | [`pr-review-report-template.md`](file:///D:/Repository/Codex/sandbox/BATO-RULES-SUPER/BATO-RULES-SUPER-PLUS/programming/backend/providers/pr-review-report-template.md) |
+| **System Guide** | Master Architecture & Operations Guide | [`system-guide.md`](programming/core-and-devops/providers/system-guide.md) |
+| **PR Review Report**| Enterprise PR Review Report Template | [`pr-review-report-template.md`](programming/backend/providers/pr-review-report-template.md) |
 | **Code Review** | Review Templates & Security Rubric | `programming/backend/providers/REVIEW-*.md` |
 | **Senior Frontend** | Production UI Craft, Arabic & Motion | `programming/frontend/skills/senior-frontend-design.md` |
 | **Office & Docs** | Word, Excel, PPTX, PDF, Invoices | `documents-and-office/` |
@@ -85,19 +85,19 @@
 ### Run Governance Linter
 ```bash
 # Lint the entire current project
-node D:/Repository/Codex/sandbox/BATO-RULES-SUPER/BATO-RULES-SUPER-PLUS/bato-lint.mjs
+node /path/to/BATO-RULES-SUPER-PLUS/bato-lint.mjs
 
 # Lint a specific project path with strict mode (fails on warnings)
-node D:/Repository/Codex/sandbox/BATO-RULES-SUPER/BATO-RULES-SUPER-PLUS/bato-lint.mjs D:/MyProject --strict
+node /path/to/BATO-RULES-SUPER-PLUS/bato-lint.mjs /path/to/MyProject --strict
 ```
 
 ### Sync Rules to IDEs
 ```bash
 # Sync to target project (.cursorrules, .cursor/rules/, .github/copilot-instructions.md, .claude/skills/)
-node D:/Repository/Codex/sandbox/BATO-RULES-SUPER/BATO-RULES-SUPER-PLUS/sync-to-ide.mjs D:/MyProject
+node /path/to/BATO-RULES-SUPER-PLUS/sync-to-ide.mjs /path/to/MyProject
 
 # Preview sync actions (Dry Run)
-node D:/Repository/Codex/sandbox/BATO-RULES-SUPER/BATO-RULES-SUPER-PLUS/sync-to-ide.mjs D:/MyProject --dry-run
+node /path/to/BATO-RULES-SUPER-PLUS/sync-to-ide.mjs /path/to/MyProject --dry-run
 ```
 
 ### Git Double-Yes Push Protocol

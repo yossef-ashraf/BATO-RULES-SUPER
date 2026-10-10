@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0c1324" />
+  <title>ChatHub — Data Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark"><span></span><span></span><span></span></div>
+        <div><strong>ChatHub</strong><small data-i18n="brandTag">مصادر شغلك في مكان واحد</small></div>
+      </div>
+      <div class="workspace-label" data-i18n="workspace">WORKSPACE</div>
+      <nav class="main-nav" aria-label="Main navigation">
+        <button class="nav-item active" data-view="overview"><span class="nav-icon">◈</span><span data-i18n="overview">نظرة عامة</span></button>
+        <button class="nav-item" data-view="import"><span class="nav-icon">↧</span><span data-i18n="newImport">سحب جديد</span><span class="nav-badge">01</span></button>
+        <button class="nav-item" data-view="conversations"><span class="nav-icon">◌</span><span data-i18n="conversations">المحادثات</span></button>
+        <button class="nav-item" data-view="pulls"><span class="nav-icon">⑂</span><span data-i18n="pullRequests">Pull Requests</span></button>
+      </nav>
+      <div class="sidebar-spacer"></div>
+      <div class="sidebar-note">
+        <div class="secure-line"><span class="status-dot"></span><span data-i18n="localMode">وضع محلي وآمن</span></div>
+        <p data-i18n="localModeHint">المسارات تُقرأ من جهازك. لا يتم حفظ مفاتيح GitHub.</p>
+      </div>
+      <button class="nav-item settings-item" data-view="settings"><span class="nav-icon">⚙</span><span data-i18n="settings">الإعدادات</span></button>
+      <div class="sidebar-footer"><span>v1.0</span><span>•</span><span data-i18n="builtFor">للمطورين</span></div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <div class="breadcrumb"><span class="breadcrumb-muted">ChatHub</span><span>/</span><strong id="pageTitle" data-i18n="overview">نظرة عامة</strong></div>
+        <div class="top-actions">
+          <div class="server-status"><span class="status-dot"></span><span data-i18n="serverOnline">الخادم متصل</span></div>
+          <button class="language-toggle" id="languageToggle" aria-label="Toggle language"><span>ع</span><span class="toggle-separator">/</span><span>EN</span></button>
+          <button class="icon-button" id="helpButton" title="Help">?</button>
+          <div class="avatar">Y</div>
+        </div>
+      </header>
+
+      <section class="view active" id="overviewView">
+        <div class="hero-row">
+          <div>
+            <div class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="commandCenter">COMMAND CENTER</span></div>
+            <h1 data-i18n="heroTitle">مركز بياناتك البرمجية.</h1>
+            <p class="hero-copy" data-i18n="heroCopy">اسحب محادثات Claude وCodex ومراجعات GitHub من المسارات التي تختارها، واحفظها في أرشيف منظم.</p>
+          </div>
+          <button class="primary-button hero-cta" data-view-target="import"><span>+</span><span data-i18n="startImport">ابدأ سحب جديد</span></button>
+        </div>
+        <div class="stats-grid">
+          <div class="stat-card"><div class="stat-top"><span data-i18n="totalItems">إجمالي العناصر</span><span class="stat-icon mint">◈</span></div><strong id="statItems">0</strong><small data-i18n="afterFirstImport">سيظهر بعد أول سحب</small></div>
+          <div class="stat-card"><div class="stat-top"><span data-i18n="messages">الرسائل</span><span class="stat-icon purple">◌</span></div><strong id="statMessages">0</strong><small data-i18n="fromAllSources">من كل المصادر</small></div>
+          <div class="stat-card"><div class="stat-top"><span data-i18n="sourceCount">المصادر النشطة</span><span class="stat-icon blue">⌁</span></div><strong id="statSources">0<span class="muted-total"> / 3</span></strong><small data-i18n="connectAtLeastOne">ابدأ بمصدر واحد</small></div>
+          <div class="stat-card"><div class="stat-top"><span data-i18n="lastSync">آخر سحب</span><span class="stat-icon orange">◷</span></div><strong id="statLast">—</strong><small id="statLastHint" data-i18n="waitingForImport">في انتظار أول عملية</small></div>
+        </div>
+        <div class="section-heading"><div><h2 data-i18n="yourSources">مصادرك</h2><p data-i18n="sourcesHint">اختَر مصدرًا لتحديد مساره وبدء السحب.</p></div><button class="text-button" data-view-target="import"><span data-i18n="manageSources">إدارة المصادر</span><span>←</span></button></div>
+        <div class="source-grid">
+          <button class="source-card claude" data-provider="claude" data-view-target="import"><div class="source-card-top"><span class="source-logo">C</span><span class="source-status pending" data-i18n="notConfigured">غير محدد</span></div><strong>Claude</strong><span class="source-description" data-i18n="claudeDescription">جلسات Claude المحلية</span><div class="source-card-bottom"><span class="source-path" id="claudeSummary">—</span><span>→</span></div></button>
+          <button class="source-card codex" data-provider="codex" data-view-target="import"><div class="source-card-top"><span class="source-logo">X</span><span class="source-status pending" data-i18n="notConfigured">غير محدد</span></div><strong>Codex</strong><span class="source-description" data-i18n="codexDescription">جلسات وملفات Codex المحلية</span><div class="source-card-bottom"><span class="source-path" id="codexSummary">—</span><span>→</span></div></button>
+          <button class="source-card github" data-provider="github" data-view-target="import"><div class="source-card-top"><span class="source-logo">GH</span><span class="source-status pending" data-i18n="notConfigured">غير محدد</span></div><strong>GitHub</strong><span class="source-description" data-i18n="githubDescription">PRs والمراجعات والكومنتات</span><div class="source-card-bottom"><span class="source-path" id="githubSummary">—</span><span>→</span></div></button>
+        </div>
+        <div class="section-heading activity-heading"><div><h2 data-i18n="recentActivity">آخر النشاط</h2><p data-i18n="activityHint">هنا ستظهر عمليات السحب ونتائجها.</p></div><span class="live-indicator"><span class="status-dot"></span><span data-i18n="live">مباشر</span></span></div>
+        <div class="empty-panel" id="overviewEmpty"><div class="empty-mark">↧</div><strong data-i18n="noActivity">لا يوجد نشاط بعد</strong><span data-i18n="noActivityHint">حدّد مسارًا ثم ابدأ أول عملية سحب لتظهر النتائج هنا.</span><button class="secondary-button" data-view-target="import" data-i18n="configureSource">تحديد مصدر</button></div>
+        <div class="activity-list hidden" id="activityList"></div>
+      </section>
+
+      <section class="view" id="importView">
+        <div class="page-intro"><div><div class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="dataIngestion">DATA INGESTION</span></div><h1 data-i18n="importTitle">سحب البيانات</h1><p data-i18n="importCopy">أدخل المسار الذي ستقرأ منه والمسار الذي ستحفظ فيه. كل شيء يتم على جهازك.</p></div><div class="intro-chip"><span class="status-dot"></span><span data-i18n="localOnly">محلي فقط</span></div></div>
+        <div class="import-layout">
+          <div class="panel import-panel">
+            <div class="panel-heading"><div><h2 data-i18n="chooseSource">1. اختر المصدر</h2><p data-i18n="chooseSourceHint">كل مصدر له صيغة بيانات ومسار مختلف.</p></div><span class="step-number">01</span></div>
+            <div class="provider-tabs">
+              <button class="provider-tab selected" data-provider="claude"><span class="provider-mini claude-mini">C</span><span>Claude</span><span class="check">✓</span></button>
+              <button class="provider-tab" data-provider="codex"><span class="provider-mini codex-mini">X</span><span>Codex</span><span class="check">✓</span></button>
+              <button class="provider-tab" data-provider="github"><span class="provider-mini github-mini">GH</span><span>GitHub</span><span class="check">✓</span></button>
+            </div>
+            <div class="panel-heading path-heading"><div><h2 data-i18n="setPaths">2. حدّد المسارات</h2><p data-i18n="setPathsHint">يمكنك استخدام ~ للمجلد الرئيسي.</p></div><span class="step-number">02</span></div>
+            <form id="collectForm">
+              <label class="field-label" for="sourcePath"><span data-i18n="sourcePath">مسار المصدر</span><span class="required">*</span></label>
+              <div class="input-with-icon"><span class="field-icon">⌁</span><input id="sourcePath" name="sourcePath" autocomplete="off" placeholder="مثال: ~/.claude/projects" /><button type="button" class="clear-input" data-clear="sourcePath">×</button></div>
+              <div class="field-hint" id="sourceHint"><span class="hint-dot"></span><span data-i18n="sourceHint">مجلد يحتوي على ملفات JSONL الخاصة بالمصدر.</span></div>
+              <label class="field-label" for="destinationPath"><span data-i18n="destinationPath">مسار الحفظ</span><span class="required">*</span></label>
+              <div class="input-with-icon"><span class="field-icon">↳</span><input id="destinationPath" name="destinationPath" autocomplete="off" placeholder="مثال: ~/chathub-export" /><button type="button" class="clear-input" data-clear="destinationPath">×</button></div>
+              <div class="field-hint"><span class="hint-dot mint-dot"></span><span data-i18n="destinationHint">سيتم إنشاء مجلد فرعي باسم المصدر تلقائيًا.</span></div>
+              <div class="github-fields hidden" id="githubFields">
+                <div class="field-divider"><span data-i18n="githubOptions">إعدادات GitHub</span><span></span></div>
+                <label class="field-label" for="githubLogin"><span data-i18n="githubLogin">اسم المستخدم</span><span class="optional" data-i18n="optional">اختياري</span></label>
+                <input id="githubLogin" placeholder="octocat" />
+                <label class="field-label" for="githubRepo"><span data-i18n="githubRepo">المستودع</span><span class="optional" data-i18n="optional">اختياري</span></label>
+                <input id="githubRepo" placeholder="owner/repository" />
+                <label class="field-label" for="githubSince"><span data-i18n="githubSince">من تاريخ</span><span class="optional" data-i18n="optional">اختياري</span></label>
+                <input id="githubSince" type="date" />
+                <label class="field-label" for="githubToken"><span data-i18n="githubToken">GitHub token</span><span class="optional" data-i18n="optional">اختياري للـAPI العام</span></label>
+                <input id="githubToken" type="password" autocomplete="off" placeholder="ghp_••••••••" />
+                <div class="security-note"><span>!</span><span data-i18n="tokenNote">يُستخدم أثناء العملية فقط ولا يتم حفظه في الملفات أو الواجهة.</span></div>
+              </div>
+              <div class="form-actions"><button type="button" class="secondary-button" id="inspectButton"><span>⌕</span><span data-i18n="inspectPath">فحص المسار</span></button><button type="submit" class="primary-button" id="collectButton"><span>↧</span><span data-i18n="runImport">ابدأ السحب</span></button></div>
+            </form>
+          </div>
+          <div class="right-column">
+            <div class="panel path-preview"><div class="panel-heading compact"><div><h2 data-i18n="pathPreview">معاينة المسار</h2><p data-i18n="pathPreviewHint">افحص المصدر قبل الكتابة.</p></div><span class="preview-icon">⌁</span></div><div id="pathResult" class="path-result idle"><div class="result-symbol">⌁</div><strong data-i18n="pathNotChecked">لم يتم فحص أي مسار</strong><span data-i18n="pathNotCheckedHint">اكتب المسار ثم اضغط «فحص المسار».</span></div></div>
+            <div class="panel output-preview"><div class="panel-heading compact"><div><h2 data-i18n="outputPreview">ما سيتم إنشاؤه</h2><p data-i18n="outputPreviewHint">شكل المخرجات داخل مسار الحفظ.</p></div><span class="preview-icon mint">↗</span></div><div class="tree-preview" id="treePreview"><div class="tree-line root"><span>⌂</span><strong>destination</strong></div><div class="tree-line indent"><span>└─</span><span id="treeProvider">claude</span><span>/</span><span class="tree-file">_index.json</span></div><div class="tree-line indent"><span>└─</span><span id="treeProvider2">session-*.json</span></div><div class="tree-caption" data-i18n="treeCaption">ملفات منظمة وقابلة للبحث</div></div></div>
+            <div class="tip-card"><div class="tip-icon">i</div><div><strong data-i18n="tipTitle">نصيحة سريعة</strong><p data-i18n="tipCopy">ابدأ بمجلد صغير للتأكد من صيغة الملفات، ثم وسّع المسار بعد نجاح أول عملية.</p></div></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="view" id="conversationsView">
+        <div class="page-intro"><div><div class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="conversationArchive">CONVERSATION ARCHIVE</span></div><h1 data-i18n="conversations">المحادثات</h1><p data-i18n="conversationCopy">جلسات Claude وCodex التي تم سحبها إلى مسار الحفظ.</p></div></div>
+        <div class="toolbar"><div class="search-box"><span>⌕</span><input id="conversationSearch" placeholder="ابحث في الجلسات..." data-i18n-placeholder="searchConversations" /></div><select id="conversationFilter"><option value="all" data-i18n="allSources">كل المصادر</option><option value="claude">Claude</option><option value="codex">Codex</option></select><button class="secondary-button" data-view-target="import"><span>+</span><span data-i18n="newImport">سحب جديد</span></button></div>
+        <div class="content-table panel"><div class="table-head"><span data-i18n="itemName">الاسم</span><span data-i18n="source">المصدر</span><span data-i18n="messageCount">الرسائل</span><span data-i18n="savedAt">المسار</span></div><div id="conversationRows" class="table-body"><div class="table-empty"><div class="empty-mark">◌</div><strong data-i18n="noConversations">لا توجد محادثات</strong><span data-i18n="noConversationsHint">ابدأ عملية سحب من Claude أو Codex.</span></div></div></div>
+      </section>
+
+      <section class="view" id="pullsView">
+        <div class="page-intro"><div><div class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="githubArchive">GITHUB ARCHIVE</span></div><h1 data-i18n="pullRequests">Pull Requests</h1><p data-i18n="pullsCopy">مراجعات الكود والكومنتات التي تم حفظها من GitHub.</p></div></div>
+        <div class="toolbar"><div class="search-box"><span>⌕</span><input id="pullSearch" placeholder="ابحث في الـPRs..." data-i18n-placeholder="searchPulls" /></div><button class="secondary-button" data-provider="github" data-view-target="import"><span>+</span><span data-i18n="pullFromGithub">سحب من GitHub</span></button></div>
+        <div class="content-table panel"><div class="table-head"><span data-i18n="pullRequest">Pull Request</span><span data-i18n="reviewers">المراجعون</span><span data-i18n="comments">التعليقات</span><span data-i18n="state">الحالة</span></div><div id="pullRows" class="table-body"><div class="table-empty"><div class="empty-mark">⑂</div><strong data-i18n="noPulls">لا توجد Pull Requests</strong><span data-i18n="noPullsHint">أدخل بيانات GitHub وابدأ السحب.</span></div></div></div>
+      </section>
+
+      <section class="view" id="settingsView">
+        <div class="page-intro"><div><div class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="configuration">CONFIGURATION</span></div><h1 data-i18n="settings">الإعدادات</h1><p data-i18n="settingsCopy">خيارات الواجهة والخصوصية المحلية.</p></div></div>
+        <div class="settings-grid"><div class="panel setting-card"><div class="setting-icon">ع/EN</div><div><h2 data-i18n="languageSetting">لغة الواجهة</h2><p data-i18n="languageSettingHint">بدّل بين العربية والإنجليزية من أعلى الشاشة.</p></div><button class="secondary-button" id="settingsLanguage"><span data-i18n="switchLanguage">تبديل اللغة</span></button></div><div class="panel setting-card"><div class="setting-icon mint">⌂</div><div><h2 data-i18n="localStorageSetting">التخزين المحلي</h2><p data-i18n="localStorageHint">الملفات تُحفظ في المسار الذي تدخله فقط. لا توجد قاعدة بيانات.</p></div><span class="status-pill success" data-i18n="enabled">مفعل</span></div><div class="panel setting-card"><div class="setting-icon purple">!</div><div><h2 data-i18n="securitySetting">أمان GitHub token</h2><p data-i18n="securityHint">يُرسل مؤقتًا إلى الخادم المحلي أثناء طلب GitHub ولا يُحفظ.</p></div><span class="status-pill success" data-i18n="sessionOnly">جلسة فقط</span></div></div>
+      </section>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status"><span class="toast-mark">✓</span><span id="toastText"></span></div>
+  <div class="modal hidden" id="helpModal"><div class="modal-card"><button class="modal-close" id="closeHelp">×</button><div class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="quickGuide">QUICK GUIDE</span></div><h2 data-i18n="helpTitle">كيف تستخدم ChatHub؟</h2><p data-i18n="helpCopy">اختَر المصدر، اكتب مسار القراءة ومسار الحفظ، افحص المسار، ثم ابدأ السحب. يعمل Claude وCodex من ملفات جهازك، بينما GitHub يستخدم API.</p><button class="primary-button" id="helpDone" data-i18n="gotIt">فهمت</button></div></div>
+  <script src="/app.js"></script>
+</body>
+</html>

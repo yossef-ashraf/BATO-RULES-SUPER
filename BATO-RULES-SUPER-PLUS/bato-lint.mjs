@@ -79,7 +79,7 @@ const IGNORED_DIRS = new Set([
   '.idea',
   '.vscode',
   'storage',
-  'bootstrap/cache',
+  'cache',
   'public',
   'dist',
   'build',
@@ -227,9 +227,9 @@ function lintPhp(fullPath, relPath, lines, flags) {
 
     // [PHP-003] Services must not query Models directly
     if (flags.isService) {
-      const modelCallRegex = /\b[A-Z][a-zA-Z0-9]+::(where|create|find|findOrFail|all|query|update|delete)\(/;
+      const modelCallRegex = /\b[A-Z][a-zA-Z0-9]+::(where|create|find|findOrFail|first|firstOrFail|all|query|update|updateOrCreate|delete|destroy|forceDelete|pluck|with)\s*\(/;
       const match = line.match(modelCallRegex);
-      if (match && !line.includes('DB::') && !line.includes('Log::') && !line.includes('Cache::') && !line.includes('Event::')) {
+      if (match) {
         violations.push({
           file: relPath,
           line: lineNum,
@@ -257,7 +257,7 @@ function lintPhp(fullPath, relPath, lines, flags) {
 
     // [PHP-005] Controllers should not call Repositories or Models directly
     if (flags.isController) {
-      if (line.includes('Repository->') || line.includes('::where(') || line.includes('::create(')) {
+      if (/\b[A-Za-z_][A-Za-z0-9_]*Repository\s*->|\b[A-Z][A-Za-z0-9]+::(where|create|find|findOrFail|first|firstOrFail|all|query|update|updateOrCreate|delete|destroy|forceDelete|pluck|with)\s*\(/.test(line)) {
         warnings.push({
           file: relPath,
           line: lineNum,
@@ -352,7 +352,7 @@ function checkMigrationHygiene() {
   for (const file of files) {
     const match = file.match(/_create_([a-z0-9_]+)_table/i) || file.match(/_(add|modify|update)_[a-z0-9_]+_to_([a-z0-9_]+)_table/i);
     if (match) {
-      const tableName = match[1] || match[2];
+      const tableName = match[2] || match[1];
       if (!tableOps.has(tableName)) {
         tableOps.set(tableName, []);
       }
@@ -387,6 +387,10 @@ checkMigrationHygiene();
 // Report Results
 console.log(`${C.bold}Scanning Complete.${C.reset} Scanned ${C.cyan}${filesScanned}${C.reset} files.\n`);
 
+if (filesScanned === 0) {
+  console.error('ERROR: No PHP or Dart files were scanned; refusing to report PASS.');
+  process.exit(2);
+}
 const allIssues = [...violations, ...(isStrict ? warnings : [])];
 
 if (violations.length === 0 && warnings.length === 0) {

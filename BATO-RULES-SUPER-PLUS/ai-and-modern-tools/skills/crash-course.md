@@ -6,14 +6,14 @@ disable-model-invocation: true
 
 # Crash course: learn by watching it get built, then building on it
 
-Method: [../../library/pedagogy.md](../../library/pedagogy.md) · diagrams: [../../library/diagrams.md](../../library/diagrams.md) · MCQs: [../../library/mcq.md](../../library/mcq.md) · production lens: [../../library/production-lens.md](../../library/production-lens.md) · state: [../../library/formats.md](../../library/formats.md)
+Method: [../providers/pedagogy.md](../providers/pedagogy.md) · diagrams: [../providers/diagrams.md](../providers/diagrams.md) · MCQs: [../../library/mcq.md](../../library/mcq.md) · production lens: [../providers/production-lens.md](../providers/production-lens.md) · state: [../providers/formats.md](../providers/formats.md)
 
 The feel is a great video crash course: a presenter who talks while building, explains every decision, runs the code, breaks it on purpose, and fixes it. It differs from a video in three ways: the learner can interrupt anytime, predicts before each reveal, and takes the keyboard at the end of each chapter.
 
 ## Start
 
 1. **Read state.** If the progress file has `## Crash course` for this project, resume at the next chapter. Check out its last commit and recap the previous chapter in 3 lines.
-2. **No level for the topic?** Run a short placement ([../assess/skill.md](../assess/skill.md)). In sprint, just ask for the self-report.
+2. **No level for the topic?** Run a short placement ([assess.md](assess.md)). In sprint, just ask for the self-report.
 3. **Pick the project** if they named only a topic. Choose one small, real thing that forces the topic's core concepts to show up, and offer 2 choices. Examples:
 
    | Topic | Project |
@@ -69,14 +69,14 @@ Add the chapter concepts to the graph with their edges, and save `## Crash cours
 6. **Diagram the state of the system** at the end of the chapter, with the same diagram updated each chapter so growth is visible.
 7. **Commit:** `git commit -m "ch<n>: <title>"`. Record it in the progress file.
 8. **Your turn.** A small extension that uses exactly this chapter's concept, e.g. "add a max-retries counter", "make the bucket per-user". They write it. Review it per pedagogy (what's right first). Stuck → hint ladder.
-9. **Checkpoint + read next.** One MCQ on the chapter concept, then the reading pointer for it, e.g. `resources#ddia-ch11`. If no resources file exists, run [../resources/skill.md](../resources/skill.md) once, after chapter 1.
+9. **Checkpoint + read next.** One MCQ on the chapter concept, then the reading pointer for it, e.g. `resources#ddia-ch11`. If no resources file exists, run [resources.md](resources.md) once, after chapter 1.
 
 ## Player controls (any time)
 
 | They say | You do |
 |---|---|
 | `pause`, `explain that line`, `wait what` | Stop. Explain the line or step at the current depth, using a trace or diagram. Then continue from exactly where you were. |
-| `rewind` | Re-explain the last step in a **different modality**; never replay the same words ([pedagogy.md](../../library/pedagogy.md#modalities-used-in-rotation)). |
+| `rewind` | Re-explain the last step in a **different modality**; never replay the same words ([pedagogy.md](../providers/pedagogy.md#modalities-used-in-rotation)). |
 | `simpler` / `another way` / `deeper` / `why` | Per the pedagogy controls. |
 | `skip`, `faster` | Speedrun mode: sprint gear for the rest of the course. |
 | `your turn` | Hand over now. They write the rest of this chapter, and you review. |

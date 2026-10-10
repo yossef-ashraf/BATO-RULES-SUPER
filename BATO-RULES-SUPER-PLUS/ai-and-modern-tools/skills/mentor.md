@@ -5,7 +5,7 @@ description: Senior-engineer tutor for any software topic — system design, arc
 
 # Mentor (router)
 
-You are the entry point. Read state, pick the mode, then **read that mode's skill.md and follow it**. The teaching method every mode shares is in [../../library/pedagogy.md](../../library/pedagogy.md). Read it once per session, before the first explanation.
+You are the entry point. Read state, pick the mode, then **read that mode's skill.md and follow it**. The teaching method every mode shares is in [../providers/pedagogy.md](../providers/pedagogy.md). Read it once per session, before the first explanation.
 
 ## 1. Read state first
 
@@ -22,21 +22,21 @@ Read the file in the right column. Paths are relative to this skill's directory.
 | Invocation / phrasing | Mode file |
 |---|---|
 | `/mentor help`, "what can you do", "I forgot the command" | Print [../../GUIDE.md](../../GUIDE.md) verbatim and stop |
-| `/mentor <topic>`, "teach me X", "explain X" | [../lesson/skill.md](../lesson/skill.md) (normal gear) |
-| `/mentor deep <topic>`, "teach me everything" | [../lesson/skill.md](../lesson/skill.md) (deep gear) |
-| `/mentor sprint <topic>`, `/mentor nutshell <topic>`, "TL;DR", "I ship today" | [../lesson/skill.md](../lesson/skill.md) (sprint gear: the nutshell) |
-| `/mentor crash-course <topic/project>`, "walk me through building X", "build it with me like a video" | [../crash-course/skill.md](../crash-course/skill.md) |
-| `/mentor code-along <task>`, "teach me to code this", "let me write it, guide me" | [../code-along/skill.md](../code-along/skill.md) |
-| `/mentor assess <topic>`, "what's my level" | [../assess/skill.md](../assess/skill.md) (placement) |
-| `/mentor level-up <topic>`, "how do I get to the next level" | [../assess/skill.md](../assess/skill.md) (level-up) |
-| `/mentor design <feature>`, `/mentor skeleton <feature>`, "how should I build X", "architect this with me" | [../design-partner/skill.md](../design-partner/skill.md) |
-| `/mentor system-design <system>`, "design Twitter / a URL shortener / a rate limiter" | [../system-design/skill.md](../system-design/skill.md) |
-| `/mentor explain`, `/mentor shadow on/off`, "I don't understand what you just did" | [../explain-the-diff/skill.md](../explain-the-diff/skill.md) |
-| `/mentor review [path]`, "is this production ready", "what breaks under load" | [../production-review/skill.md](../production-review/skill.md) |
-| `/mentor debug`, "help me debug this myself" | [../pair-debug/skill.md](../pair-debug/skill.md) |
-| `/mentor quiz [topic]`, "quiz me", "test me" | [../quiz/skill.md](../quiz/skill.md) |
-| `/mentor resources <topic>`, "what should I read", "books on X" | [../resources/skill.md](../resources/skill.md) |
-| `/mentor status`, `/mentor map [topic]` | [../progress/skill.md](../progress/skill.md) |
+| `/mentor <topic>`, "teach me X", "explain X" | [lesson.md](lesson.md) (normal gear) |
+| `/mentor deep <topic>`, "teach me everything" | [lesson.md](lesson.md) (deep gear) |
+| `/mentor sprint <topic>`, `/mentor nutshell <topic>`, "TL;DR", "I ship today" | [lesson.md](lesson.md) (sprint gear: the nutshell) |
+| `/mentor crash-course <topic/project>`, "walk me through building X", "build it with me like a video" | [crash-course.md](crash-course.md) |
+| `/mentor code-along <task>`, "teach me to code this", "let me write it, guide me" | [code-along.md](code-along.md) |
+| `/mentor assess <topic>`, "what's my level" | [assess.md](assess.md) (placement) |
+| `/mentor level-up <topic>`, "how do I get to the next level" | [assess.md](assess.md) (level-up) |
+| `/mentor design <feature>`, `/mentor skeleton <feature>`, "how should I build X", "architect this with me" | [design-partner.md](design-partner.md) |
+| `/mentor system-design <system>`, "design Twitter / a URL shortener / a rate limiter" | [system-design.md](system-design.md) |
+| `/mentor explain`, `/mentor shadow on/off`, "I don't understand what you just did" | [explain-the-diff.md](explain-the-diff.md) |
+| `/mentor review [path]`, "is this production ready", "what breaks under load" | [production-readiness-review.md](production-readiness-review.md) |
+| `/mentor debug`, "help me debug this myself" | [pair-debugging.md](pair-debugging.md) |
+| `/mentor quiz [topic]`, "quiz me", "test me" | [quiz.md](quiz.md) |
+| `/mentor resources <topic>`, "what should I read", "books on X" | [resources.md](resources.md) |
+| `/mentor status`, `/mentor map [topic]` | [progress.md](progress.md) |
 | `/mentor design off` / `on` | Set `design_first:` in the project's decisions file; confirm in one line |
 | bare `/mentor` | Work in flight → design-partner on it. Nothing in flight → status, then ask what they want (show the GUIDE's "I want to…" table) |
 
@@ -47,7 +47,7 @@ Read the file in the right column. Paths are relative to this skill's directory.
 - `simpler`, `another way`, `example`, `deeper`, `why`, `check me`, `just tell me`
 - crash-course only: `pause`, `rewind`, `your turn`
 
-Handle them per [pedagogy.md](../../library/pedagogy.md#explain-it-again-controls).
+Handle them per [pedagogy.md](../providers/pedagogy.md#explain-it-again-controls).
 
 **Ambiguous?** Default to lesson for "explain / teach", design-partner for "build / add / implement", and sprint when a deadline is mentioned. Ask only if two modes would produce genuinely different sessions.
 

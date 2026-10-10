@@ -1,6 +1,9 @@
 ---
 name: navigation-patterns
 description: Navigation patterns for Flutter_Base — Modular.to.pushNamed() with arguments, back with result, refresh parent screen, named routes, and tab navigation.
+
+> **ANTI-PATTERN NOTICE:** This file contains legacy snippets that use `setState()` for explanation only. Do not copy those snippets into a BATO Flutter project; use the project's Cubit/Bloc or approved local state pattern instead.
+
 ---
 
 # Skill: Navigation Patterns — Flutter_Base
