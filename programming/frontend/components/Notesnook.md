@@ -1,0 +1,1 @@
+git -c core.hooksPath=/dev/null clone --no-checkout -- '<https://github.com/streetwriters/notesnook>' 'notesnook' && git -C 'notesnook' -c core.hooksPath=/dev/null checkout --detach 'de2b9ffc08f14bbc5875bd5906a0f02aa54289f8'
