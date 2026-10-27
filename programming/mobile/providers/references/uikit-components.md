@@ -1,3 +1,10 @@
+---
+name: uikit-components
+description: Reference/checklist/template: UIKit Components. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/mobile/providers/references
+---
+
 # UIKit Components
 
 Common UIKit components guide covering UIStackView, buttons, alerts, search, and context menus.

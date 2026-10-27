@@ -1,3 +1,10 @@
+---
+name: analytic-ray-tracing
+description: Reference/checklist/template: Analytic Ray Tracing - Detailed Reference. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/mobile/providers/techniques
+---
+
 # Analytic Ray Tracing - Detailed Reference
 
 This document is a detailed supplement to [SKILL.md](../../skills/shader-dev.md), covering prerequisite knowledge, step-by-step tutorial, mathematical derivations, and advanced usage.

@@ -1,3 +1,10 @@
+---
+name: privacy-security
+description: Reference/checklist/template: Privacy & Security Guidelines. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/mobile/providers/references
+---
+
 # Privacy & Security Guidelines
 
 Security best practices and privacy requirements for Android applications.

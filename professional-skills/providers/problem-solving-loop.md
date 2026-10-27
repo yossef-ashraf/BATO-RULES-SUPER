@@ -1,3 +1,10 @@
+---
+name: problem-solving-loop
+description: Reference/checklist/template: Systematic Problem-Solving Loop. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: professional-skills/providers
+---
+
 # Systematic Problem-Solving Loop
 
 ## 1. Problem Definition

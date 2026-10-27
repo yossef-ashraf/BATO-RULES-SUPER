@@ -1,3 +1,10 @@
+---
+name: adaptive-screens
+description: Reference/checklist/template: Adaptive Screens Guidelines. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/mobile/providers/references
+---
+
 # Adaptive Screens Guidelines
 
 Requirements for large screens, tablets, foldables, and multi-window support.

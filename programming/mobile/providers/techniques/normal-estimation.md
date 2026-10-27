@@ -1,3 +1,10 @@
+---
+name: normal-estimation
+description: Reference/checklist/template: SDF Normal Estimation — Detailed Reference. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/mobile/providers/techniques
+---
+
 # SDF Normal Estimation — Detailed Reference
 
 This document is a detailed supplement to [SKILL.md](../../skills/shader-dev.md), containing prerequisite knowledge, step-by-step explanations, mathematical derivations, variant analysis, and complete combination code examples.

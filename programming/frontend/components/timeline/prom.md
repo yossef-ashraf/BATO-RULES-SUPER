@@ -1,3 +1,10 @@
+---
+name: timeline
+description: React/shadcn UI component prompt: timeline. Use when the user needs this component or a similar UI pattern.
+type: component
+category: programming/frontend/components/timeline
+---
+
 انا عاوز الشكل ده مثلا لما ادخل ع سنجل الشهر في الفلوس يكون فيه الشكل ده 
 الشكل ده عاوز بالعرف ف اخر صفحه الاوفر فيو بيعرض الشهور كلها من السيستم بس فعاوز اقدر افتلر فيه و يكون الشكل باالعرض 
 

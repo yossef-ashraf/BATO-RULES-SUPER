@@ -1,3 +1,10 @@
+---
+name: formats
+description: Reference/checklist/template: Mentor file formats. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: ai-and-modern-tools/providers
+---
+
 # Mentor file formats
 
 All state lives under `~/.claude/mentor/`. Create directories as needed. Use kebab-case file names (`rabbitmq.md`, `system-design.md`) and absolute dates everywhere.

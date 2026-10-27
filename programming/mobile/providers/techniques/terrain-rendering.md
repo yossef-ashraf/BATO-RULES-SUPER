@@ -1,3 +1,10 @@
+---
+name: terrain-rendering
+description: Reference/checklist/template: Heightfield Ray Marching Terrain Rendering — Detailed Reference. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/mobile/providers/techniques
+---
+
 # Heightfield Ray Marching Terrain Rendering — Detailed Reference
 
 > This document is a detailed supplement to [SKILL.md](../../skills/shader-dev.md), covering prerequisites, complete explanations for each step (what/why), variant details, in-depth performance optimization analysis, and complete code examples for combination suggestions.

@@ -1,3 +1,10 @@
+---
+name: technical-writing-template
+description: Reference/checklist/template: Technical Specification & Runbook Template. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: communication-and-emails/providers
+---
+
 # Technical Specification & Runbook Template
 
 # [Document Title]

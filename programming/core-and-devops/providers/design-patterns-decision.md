@@ -1,3 +1,10 @@
+---
+name: design-patterns-decision
+description: Reference/checklist/template: Design Pattern Decision Card. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/core-and-devops/providers
+---
+
 # Design Pattern Decision Card
 
 - **Problem (One Sentence):** What coupling, duplication, or extensibility pain exists in the current code.

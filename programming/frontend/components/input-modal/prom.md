@@ -1,3 +1,10 @@
+---
+name: input-modal
+description: React/shadcn UI component prompt: input modal. Use when the user needs this component or a similar UI pattern.
+type: component
+category: programming/frontend/components/input-modal
+---
+
 
 // --- Component ---
 'use client';

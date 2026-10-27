@@ -1,3 +1,10 @@
+---
+name: fluid-simulation
+description: Reference/checklist/template: Real-Time Fluid Simulation. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/mobile/providers/techniques
+---
+
 **IMPORTANT: Common Error When Extracting Shaders from HTML Script Tags**: When extracting source from `<script type="x-shader/x-fragment">`, you must ensure `#version` is the **very first character** of the string, with no leading whitespace or newlines:
 ```javascript
 // WRONG: indentation/newline inside script tag

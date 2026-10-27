@@ -1,3 +1,10 @@
+---
+name: code-reviewer
+description: Reference/checklist/template: Code Reviewer Prompt Template. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/core-and-devops/providers
+---
+
 # Code Reviewer Prompt Template
 
 Use this template when dispatching a code reviewer subagent.

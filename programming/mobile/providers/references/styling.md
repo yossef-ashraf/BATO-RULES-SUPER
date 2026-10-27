@@ -1,3 +1,10 @@
+---
+name: styling
+description: Reference/checklist/template: Styling Reference. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/mobile/providers/references
+---
+
 # Styling Reference
 
 StyleSheet, NativeWind/Tailwind, platform-specific styles, and theming for Expo/React Native.

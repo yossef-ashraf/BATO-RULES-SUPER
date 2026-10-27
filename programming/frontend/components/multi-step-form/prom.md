@@ -1,3 +1,10 @@
+---
+name: multi-step-form
+description: React/shadcn UI component prompt: multi step form. Use when the user needs this component or a similar UI pattern.
+type: component
+category: programming/frontend/components/multi-step-form
+---
+
 You are given a task to integrate an existing React component in the codebase
 
 The codebase should support:

@@ -1,3 +1,10 @@
+---
+name: cellular-automata
+description: Reference/checklist/template: Cellular Automata & Reaction-Diffusion — Detailed Reference. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/mobile/providers/techniques
+---
+
 # Cellular Automata & Reaction-Diffusion — Detailed Reference
 
 This document is a detailed supplement to [SKILL.md](../../skills/shader-dev.md), containing prerequisites, step-by-step explanations, variant details, performance analysis, and complete code examples for combination suggestions.

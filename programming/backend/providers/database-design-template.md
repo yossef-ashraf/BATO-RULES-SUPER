@@ -1,3 +1,10 @@
+---
+name: database-design-template
+description: Reference/checklist/template: Database design template. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/backend/providers
+---
+
 # Database design template
 
 ## Facts (ticket + existing schema only)

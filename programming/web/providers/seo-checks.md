@@ -1,3 +1,10 @@
+---
+name: seo-checks
+description: Reference/checklist/template: Technical SEO check catalog (categories A–E). Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/web/providers
+---
+
 # Technical SEO check catalog (categories A–E)
 
 Developer-scope technical SEO only — crawlability, indexability, rendering,

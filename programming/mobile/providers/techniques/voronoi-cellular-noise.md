@@ -1,3 +1,10 @@
+---
+name: voronoi-cellular-noise
+description: Reference/checklist/template: Voronoi & Cellular Noise — Detailed Reference. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/mobile/providers/techniques
+---
+
 # Voronoi & Cellular Noise — Detailed Reference
 
 This document is a detailed supplement to [SKILL.md](../../skills/shader-dev.md), containing prerequisites, step-by-step explanations, variant descriptions, performance analysis, and complete combination code.

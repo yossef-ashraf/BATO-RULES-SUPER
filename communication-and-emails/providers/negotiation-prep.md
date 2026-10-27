@@ -1,3 +1,10 @@
+---
+name: negotiation-prep
+description: Reference/checklist/template: Negotiation Preparation & Trade-Off Sheet. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: communication-and-emails/providers
+---
+
 # Negotiation Preparation & Trade-Off Sheet
 
 ## 1. Boundaries & Authority

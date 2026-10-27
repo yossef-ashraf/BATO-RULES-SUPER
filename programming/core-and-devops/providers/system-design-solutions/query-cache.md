@@ -1,3 +1,10 @@
+---
+name: query-cache
+description: Reference/checklist/template: Design a key-value cache to save the results of the most recent web server queries. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/core-and-devops/providers/system-design-solutions
+---
+
 # Design a key-value cache to save the results of the most recent web server queries
 
 *Note: This document links directly to relevant areas found in the [system design topics](https://github.com/donnemartin/system-design-primer#index-of-system-design-topics) to avoid duplication.  Refer to the linked content for general talking points, tradeoffs, and alternatives.*

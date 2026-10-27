@@ -1,3 +1,10 @@
+---
+name: camera-effects
+description: Reference/checklist/template: Camera & Lens Effects. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/mobile/providers/techniques
+---
+
 # Camera & Lens Effects
 
 ## Use Cases

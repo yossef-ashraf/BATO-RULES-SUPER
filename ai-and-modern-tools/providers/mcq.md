@@ -1,3 +1,10 @@
+---
+name: mcq
+description: Reference/checklist/template: MCQs. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: ai-and-modern-tools/providers
+---
+
 # MCQs
 
 Every multiple-choice question in every skill follows these rules. Ask via AskUserQuestion, **one question per call**.

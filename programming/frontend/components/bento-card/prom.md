@@ -1,3 +1,10 @@
+---
+name: bento-card
+description: React/shadcn UI component prompt: bento card. Use when the user needs this component or a similar UI pattern.
+type: component
+category: programming/frontend/components/bento-card
+---
+
 عاوز شكل البار في الداش بورد كده و كمان في داشوبرد التاسكات يكون فيها البار ده
 
 You are given a task to integrate an existing React component in the codebase

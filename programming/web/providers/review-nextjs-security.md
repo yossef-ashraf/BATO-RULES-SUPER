@@ -1,3 +1,10 @@
+---
+name: review-nextjs-security
+description: Reference/checklist/template: Security Review Reference. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/web/providers
+---
+
 # Security Review Reference
 
 Use this reference selectively. Review the changed attack surface and verify reachable paths rather than applying every item mechanically.

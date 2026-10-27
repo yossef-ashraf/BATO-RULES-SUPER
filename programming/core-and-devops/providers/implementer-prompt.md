@@ -1,3 +1,10 @@
+---
+name: implementer-prompt
+description: Reference/checklist/template: Implementer Subagent Prompt Template. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/core-and-devops/providers
+---
+
 # Implementer Subagent Prompt Template
 
 Use this template when dispatching an implementer subagent.

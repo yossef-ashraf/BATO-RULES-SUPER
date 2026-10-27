@@ -1,3 +1,10 @@
+---
+name: leadership-canvas
+description: Reference/checklist/template: Technical Leadership & Alignment Canvas. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: professional-skills/providers
+---
+
 # Technical Leadership & Alignment Canvas
 
 ## 1. Mission & Definition of Done

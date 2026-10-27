@@ -1,3 +1,10 @@
+---
+name: shadow-techniques
+description: Reference/checklist/template: SDF Soft Shadow Techniques. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/mobile/providers/techniques
+---
+
 # SDF Soft Shadow Techniques
 
 ## Core Principles

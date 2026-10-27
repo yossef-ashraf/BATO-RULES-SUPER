@@ -1,4 +1,11 @@
-﻿# دليل المنظومة الشامل وخارطة الطريق (System Blueprint & Master Guide)
+---
+name: system-guide
+description: Reference/checklist/template: دليل المنظومة الشامل وخارطة الطريق (System Blueprint & Master Guide). Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/core-and-devops/providers
+---
+
+# دليل المنظومة الشامل وخارطة الطريق (System Blueprint & Master Guide)
 
 > **المؤلف**: يوسف أشرف (Youssef Ashraf) & معايير هندسة النظم المتقدمة (Staff / Principal Engineering Standards)  
 > **تاريخ التوثيق**: أغسطس 2026  

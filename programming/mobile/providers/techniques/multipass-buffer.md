@@ -1,3 +1,10 @@
+---
+name: multipass-buffer
+description: Reference/checklist/template: Multi-Pass Buffer Techniques. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/mobile/providers/techniques
+---
+
 ### Standalone HTML Complete Shader Template (Must Be Strictly Followed)
 
 **IMPORTANT: The following template can be copied directly; every line must be strictly followed**:

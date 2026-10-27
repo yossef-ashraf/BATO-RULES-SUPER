@@ -1,3 +1,10 @@
+---
+name: review-scoring
+description: Reference/checklist/template: Scoring reference — Pass / Warn / Fail per measurement. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/backend/providers
+---
+
 # Scoring reference — Pass / Warn / Fail per measurement
 
 The pre-push review rates three measurements independently — **Security**, **Performance**, and **Clean Code** —

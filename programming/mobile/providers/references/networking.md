@@ -1,3 +1,10 @@
+---
+name: networking
+description: Reference/checklist/template: Networking Reference. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/mobile/providers/references
+---
+
 # Networking Reference
 
 Building a robust data layer for Expo apps: API clients, server state, authentication, and server-side routes.

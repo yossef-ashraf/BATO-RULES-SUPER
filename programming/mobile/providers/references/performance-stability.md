@@ -1,3 +1,10 @@
+---
+name: performance-stability
+description: Reference/checklist/template: Performance & Stability Guidelines. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/mobile/providers/references
+---
+
 # Performance & Stability Guidelines
 
 Android Vitals thresholds, performance requirements, and stability best practices.

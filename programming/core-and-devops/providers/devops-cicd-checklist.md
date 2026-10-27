@@ -1,3 +1,10 @@
+---
+name: devops-cicd-checklist
+description: Reference/checklist/template: CI/CD checklist. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/core-and-devops/providers
+---
+
 # CI/CD checklist
 
 - [ ] Existing workflow identified

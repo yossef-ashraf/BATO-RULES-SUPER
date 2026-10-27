@@ -1,3 +1,10 @@
+---
+name: webgl-pitfalls
+description: Reference/checklist/template: WebGL2 Pitfalls & Common Errors. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/mobile/providers/techniques
+---
+
 # WebGL2 Pitfalls & Common Errors
 
 ## Use Cases

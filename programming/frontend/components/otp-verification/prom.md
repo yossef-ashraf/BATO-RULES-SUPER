@@ -1,3 +1,10 @@
+---
+name: otp-verification
+description: React/shadcn UI component prompt: otp verification. Use when the user needs this component or a similar UI pattern.
+type: component
+category: programming/frontend/components/otp-verification
+---
+
 
 You are given a task to integrate an existing React component in the codebase
 

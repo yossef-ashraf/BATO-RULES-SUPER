@@ -1,3 +1,10 @@
+---
+name: testing-cases-template
+description: Reference/checklist/template: Test Case Matrix & Verification Template. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/core-and-devops/providers
+---
+
 # Test Case Matrix & Verification Template
 
 | # | Scenario Category | Input / Precondition | Expected Outcome | Test Layer (Unit / Integration / E2E) |

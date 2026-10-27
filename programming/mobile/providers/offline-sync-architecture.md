@@ -1,3 +1,10 @@
+---
+name: offline-sync-architecture
+description: Reference/checklist/template: Mobile Offline-First Sync Architecture. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/mobile/providers
+---
+
 # Mobile Offline-First Sync Architecture
 **Layer:** Flutter / Mobile Architecture Blueprint  
 **Standard:** Enterprise Grade | Unbreakable Offline Operation & Eventual Consistency

@@ -1,3 +1,10 @@
+---
+name: seo-severity-rubric
+description: Reference/checklist/template: Severity, scoring & ID rubric. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/web/providers
+---
+
 # Severity, scoring & ID rubric
 
 How findings are rated and how the two scores are computed. The engine

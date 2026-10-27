@@ -1,3 +1,10 @@
+---
+name: business-communication-template
+description: Reference/checklist/template: Business Status & Decision Update Template. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: communication-and-emails/providers
+---
+
 # Business Status & Decision Update Template
 
 **Overall Status:** `On Track` | `At Risk` | `Blocked`

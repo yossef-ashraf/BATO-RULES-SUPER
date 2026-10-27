@@ -1,3 +1,10 @@
+---
+name: html2pptx
+description: Reference/checklist/template: HTML to PowerPoint Guide. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: documents-and-office/providers
+---
+
 # HTML to PowerPoint Guide
 
 Convert HTML slides to PowerPoint presentations with accurate positioning using the `html2pptx.js` library.

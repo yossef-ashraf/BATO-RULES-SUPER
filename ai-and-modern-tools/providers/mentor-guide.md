@@ -1,3 +1,10 @@
+---
+name: mentor-guide
+description: Reference/checklist/template: Mentor - quick guide. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: ai-and-modern-tools/providers
+---
+
 # Mentor: quick guide
 
 Not sure what to type? Just type **`/mentor`** and it will ask what you need.

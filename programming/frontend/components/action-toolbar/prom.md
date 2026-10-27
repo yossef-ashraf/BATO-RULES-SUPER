@@ -1,3 +1,10 @@
+---
+name: action-toolbar
+description: React/shadcn UI component prompt: action toolbar. Use when the user needs this component or a similar UI pattern.
+type: component
+category: programming/frontend/components/action-toolbar
+---
+
 عندي فوق المفروض شكل التاجات الداش بورد في الداش بورد عاوزها اقرب للشكل ده 
 You are given a task to integrate an existing React component in the codebase
 

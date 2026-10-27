@@ -1,3 +1,10 @@
+---
+name: codebase
+description: React/shadcn UI component prompt: codebase. Use when the user needs this component or a similar UI pattern.
+type: component
+category: programming/frontend/components/codebase
+---
+
 
 You are given a task to integrate an existing React component in the codebase
 

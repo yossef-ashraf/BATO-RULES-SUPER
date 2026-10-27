@@ -1,3 +1,10 @@
+---
+name: debugging-report
+description: Reference/checklist/template: Root-Cause Debugging Report. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/core-and-devops/providers
+---
+
 # Root-Cause Debugging Report
 
 - **Symptom:** Exact error message, failing test, or unexpected behavior observed.

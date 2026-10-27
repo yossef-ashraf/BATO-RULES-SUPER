@@ -1,3 +1,10 @@
+---
+name: project-detail-view
+description: React/shadcn UI component prompt: project detail view. Use when the user needs this component or a similar UI pattern.
+type: component
+category: programming/frontend/components/project-detail-view
+---
+
 عاوز ده شكل السنجل تاسك لو ليها علاقه بمشروع او لا و كمان شكل اللييدز و شكل المشروع و اي سنجل ينفع تستخدم الشكل ده 
 You are given a task to integrate an existing React component in the codebase
 

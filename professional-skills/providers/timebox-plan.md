@@ -1,3 +1,10 @@
+---
+name: timebox-plan
+description: Reference/checklist/template: Timeboxed Execution & Prioritization Matrix. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: professional-skills/providers
+---
+
 # Timeboxed Execution & Prioritization Matrix
 
 | Task / Work Item | Priority (Must / Should / Later) | Dependency | Timebox Budget | Cut / Simplify If Slipping? |

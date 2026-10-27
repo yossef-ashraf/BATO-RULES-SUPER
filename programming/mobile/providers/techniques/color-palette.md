@@ -1,3 +1,10 @@
+---
+name: color-palette
+description: Reference/checklist/template: Color Palette & Color Space Techniques - Detailed Reference. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/mobile/providers/techniques
+---
+
 # Color Palette & Color Space Techniques - Detailed Reference
 
 This document is a detailed supplement to [SKILL.md](../../skills/shader-dev.md), containing step-by-step tutorials, mathematical derivations, and advanced usage.

@@ -1,3 +1,10 @@
+---
+name: tech-communication-template
+description: Reference/checklist/template: Engineering technical communication template. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: communication-and-emails/providers
+---
+
 # Engineering technical communication template
 
 Use with `SKILLS-tech-communication`. No fabricated names.

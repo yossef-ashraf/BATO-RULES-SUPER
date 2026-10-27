@@ -1,3 +1,10 @@
+---
+name: color-tokens
+description: Reference/checklist/template: Semantic Color Token & Contrast Mapping. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: design/providers
+---
+
 # Semantic Color Token & Contrast Mapping
 
 | Semantic Intent | Token Name | Light Mode Value | Dark Mode Value | Applied To | WCAG Contrast Ratio |

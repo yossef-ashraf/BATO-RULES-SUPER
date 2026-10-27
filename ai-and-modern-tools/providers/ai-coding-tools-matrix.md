@@ -1,3 +1,10 @@
+---
+name: ai-coding-tools-matrix
+description: Reference/checklist/template: AI coding tools matrix. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: ai-and-modern-tools/providers
+---
+
 # AI coding tools matrix
 
 | Tool | Best for | Mode | Notes |

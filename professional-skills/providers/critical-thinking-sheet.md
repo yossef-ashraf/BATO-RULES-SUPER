@@ -1,3 +1,10 @@
+---
+name: critical-thinking-sheet
+description: Reference/checklist/template: Critical Thinking & Evidence Evaluation Sheet. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: professional-skills/providers
+---
+
 # Critical Thinking & Evidence Evaluation Sheet
 
 ## 1. Claim Under Evaluation

@@ -1,3 +1,10 @@
+---
+name: design-style-guide
+description: Reference/checklist/template: Design Style Guide. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/mobile/providers/references
+---
+
 # Design Style Guide
 
 Match visual design to app category and target audience for cohesive user experience.

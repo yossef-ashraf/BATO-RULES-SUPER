@@ -1,3 +1,10 @@
+---
+name: documentation-checklist
+description: Reference/checklist/template: Engineering Documentation Quality Checklist. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: communication-and-emails/providers
+---
+
 # Engineering Documentation Quality Checklist
 
 - [ ] **Placement & Naming:** Location and filename match repository conventions (`kebab-case.md`).

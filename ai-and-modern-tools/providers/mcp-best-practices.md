@@ -1,3 +1,10 @@
+---
+name: mcp-best-practices
+description: Reference/checklist/template: MCP Server Best Practices. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: ai-and-modern-tools/providers
+---
+
 # MCP Server Best Practices
 
 ## Quick Reference

@@ -1,3 +1,10 @@
+---
+name: curricula-system-design
+description: Reference/checklist/template: System design. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: ai-and-modern-tools/providers
+---
+
 # System design
 
 Domain: system design · Levels covered: L1–L7 · Canon: DDIA, *System Design Interview* vol. 1–2, *The System Design Primer*, *Understanding Distributed Systems*, SRE book

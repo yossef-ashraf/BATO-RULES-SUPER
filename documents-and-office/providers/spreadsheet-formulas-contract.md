@@ -1,3 +1,10 @@
+---
+name: spreadsheet-formulas-contract
+description: Reference/checklist/template: Spreadsheet (XLSX) Formulas & Integrity Contract. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: documents-and-office/providers
+---
+
 # Spreadsheet (XLSX) Formulas & Integrity Contract
 
 ## Formula Standards

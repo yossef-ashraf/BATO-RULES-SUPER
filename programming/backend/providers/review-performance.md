@@ -1,3 +1,10 @@
+---
+name: review-performance
+description: Reference/checklist/template: Performance Review Reference (Laravel / PHP). Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/backend/providers
+---
+
 # Performance Review Reference (Laravel / PHP)
 
 Performance guidance must be tied to the installed Laravel/PHP versions and the changed execution path. Never invent query counts or timings.

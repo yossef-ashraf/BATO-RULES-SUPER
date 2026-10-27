@@ -1,3 +1,10 @@
+---
+name: docx-style-guide
+description: Reference/checklist/template: Corporate Document (DOCX) Style Guide. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: documents-and-office/providers
+---
+
 # Corporate Document (DOCX) Style Guide
 
 ## Typography & Hierarchy

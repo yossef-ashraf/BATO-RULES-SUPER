@@ -1,3 +1,10 @@
+---
+name: idempotent-webhooks-pipeline
+description: Reference/checklist/template: Idempotent Webhook Processing Pipeline. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/backend/providers
+---
+
 # Idempotent Webhook Processing Pipeline
 **Layer:** Backend Architecture & Security Blueprint  
 **Standard:** Enterprise Grade | Zero Tolerance for Data Corruption & Replay Attacks

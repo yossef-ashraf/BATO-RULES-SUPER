@@ -1,3 +1,10 @@
+---
+name: post-processing
+description: Reference/checklist/template: Screen-Space Post-Processing Effects. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/mobile/providers/techniques
+---
+
 ## WebGL2 Adaptation Requirements
 
 **IMPORTANT: Critical Warning for Standalone HTML Deployment**: Post-processing effects require an input texture to work. When generating standalone HTML, you must:

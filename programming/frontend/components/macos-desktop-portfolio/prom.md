@@ -1,3 +1,10 @@
+---
+name: macos-desktop-portfolio
+description: React/shadcn UI component prompt: macOS Desktop Portfolio Template. Use when the user needs this component or a similar UI pattern.
+type: component
+category: programming/frontend/components/macos-desktop-portfolio
+---
+
 # macOS Desktop Portfolio Template
 
 Reference template: [21st.dev/@alanagoyal/templates/macos-desktop-portfolio](https://21st.dev/@alanagoyal/templates/macos-desktop-portfolio)

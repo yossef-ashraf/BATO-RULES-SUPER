@@ -1,3 +1,10 @@
+---
+name: layout-system
+description: Reference/checklist/template: Layout System. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/mobile/providers/references
+---
+
 # Layout System
 
 iOS layout system guide covering touch targets, safe areas, UICollectionView, and Compositional Layout.

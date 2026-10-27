@@ -1,3 +1,10 @@
+---
+name: wireframe-annotation
+description: Reference/checklist/template: Wireframe & User Flow Annotation Table. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: design/providers
+---
+
 # Wireframe & User Flow Annotation Table
 
 | Step # | Screen / Frame Name | User Intent & Primary Action | System Response / Next State | Edge Cases & Microcopy Notes |

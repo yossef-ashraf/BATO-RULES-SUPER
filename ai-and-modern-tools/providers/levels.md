@@ -1,3 +1,10 @@
+---
+name: levels
+description: Reference/checklist/template: Levels - L1 intern → L7 principal. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: ai-and-modern-tools/providers
+---
+
 # Levels: L1 intern → L7 principal
 
 The rubric behind placement, level-up gaps, promotion challenges, and how every lesson is pitched. A level is assessed **per topic**. An L5 backend engineer can be L2 in frontend. Level is a teaching setting, never a grade.

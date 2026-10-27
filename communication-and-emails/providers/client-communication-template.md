@@ -1,3 +1,10 @@
+---
+name: client-communication-template
+description: Reference/checklist/template: Client Status & Action Update Template. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: communication-and-emails/providers
+---
+
 # Client Status & Action Update Template
 
 Hi [Client Name],

@@ -1,3 +1,10 @@
+---
+name: ascii-art-effect
+description: React/shadcn UI component prompt: ascii art effect. Use when the user needs this component or a similar UI pattern.
+type: component
+category: programming/frontend/components/ascii-art-effect
+---
+
 
 Recreate the "Herbarium" ASCII-art effect from 21st.dev (<https://21st.dev/community/ascii>) using Canvas2D (or an equivalent 2D raster API).
 

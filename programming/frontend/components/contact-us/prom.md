@@ -1,3 +1,10 @@
+---
+name: contact-us
+description: React/shadcn UI component prompt: contact us. Use when the user needs this component or a similar UI pattern.
+type: component
+category: programming/frontend/components/contact-us
+---
+
 
 // --- Component ---
 "use client";

@@ -1,3 +1,10 @@
+---
+name: requirements-brief
+description: Reference/checklist/template: Requirements brief. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: communication-and-emails/providers
+---
+
 # Requirements brief
 
 ## Goal

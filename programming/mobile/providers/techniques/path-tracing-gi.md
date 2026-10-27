@@ -1,3 +1,10 @@
+---
+name: path-tracing-gi
+description: Reference/checklist/template: Path Tracing & Global Illumination - Detailed Reference. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/mobile/providers/techniques
+---
+
 # Path Tracing & Global Illumination - Detailed Reference
 
 This document is a complete reference for [SKILL.md](../../skills/shader-dev.md), covering prerequisite knowledge, step-by-step detailed explanations, mathematical derivations, and advanced usage.

@@ -1,3 +1,10 @@
+---
+name: review-nextjs-template
+description: Reference/checklist/template: Next.js PR Code Review. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/web/providers
+---
+
 # Next.js PR Code Review
 
 > Replace every placeholder. Remove this instruction before saving the final report.

@@ -1,3 +1,10 @@
+---
+name: todo-card
+description: React/shadcn UI component prompt: todo card. Use when the user needs this component or a similar UI pattern.
+type: component
+category: programming/frontend/components/todo-card
+---
+
 انا عاوز شكل السينجل to do كده 
 https://21st.dev/?q=to+do&preview=%2F%40rafa-porto%2Fcomponents%2Fto-do-card
 

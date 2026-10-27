@@ -1,3 +1,10 @@
+---
+name: lighting-model
+description: Reference/checklist/template: Lighting Models Detailed Reference. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/mobile/providers/techniques
+---
+
 # Lighting Models Detailed Reference
 
 This document is a detailed supplementary reference to [SKILL.md](../../skills/shader-dev.md), covering prerequisite knowledge, in-depth explanations for each step, complete descriptions of variants, performance optimization analysis, and full code examples for combination suggestions.

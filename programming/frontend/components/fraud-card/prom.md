@@ -1,3 +1,10 @@
+---
+name: fraud-card
+description: React/shadcn UI component prompt: fraud card. Use when the user needs this component or a similar UI pattern.
+type: component
+category: programming/frontend/components/fraud-card
+---
+
 You are given a task to integrate an existing React component in the codebase
 
 The codebase should support:

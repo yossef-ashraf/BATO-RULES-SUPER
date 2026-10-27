@@ -1,3 +1,10 @@
+---
+name: reorder-list
+description: React/shadcn UI component prompt: reorder list. Use when the user needs this component or a similar UI pattern.
+type: component
+category: programming/frontend/components/reorder-list
+---
+
 
 You are given a task to integrate an existing React component in the codebase
 

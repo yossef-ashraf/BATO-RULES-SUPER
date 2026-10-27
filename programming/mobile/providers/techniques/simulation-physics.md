@@ -1,3 +1,10 @@
+---
+name: simulation-physics
+description: Reference/checklist/template: GPU Physics Simulation Skill. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/mobile/providers/techniques
+---
+
 - **Key**: Multi-pass rendering requires creating framebuffers and textures, switching the render target from screen to texture
 
 ### WebGL2 Multi-Pass Rendering Complete Template

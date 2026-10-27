@@ -1,3 +1,10 @@
+---
+name: system-integration
+description: Reference/checklist/template: System Integration. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/mobile/providers/references
+---
+
 # System Integration
 
 iOS system integration guide covering permissions, location, sharing, app lifecycle, and haptic feedback.

@@ -1,3 +1,10 @@
+---
+name: functional-requirements
+description: Reference/checklist/template: Functional Requirements. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/mobile/providers/references
+---
+
 # Functional Requirements
 
 Audio, video, notifications, and other functional behavior requirements.

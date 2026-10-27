@@ -1,3 +1,10 @@
+---
+name: ooxml
+description: Reference/checklist/template: Office Open XML Technical Reference. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: documents-and-office/providers
+---
+
 # Office Open XML Technical Reference
 
 **Important: Read this entire document before starting.** This document covers:

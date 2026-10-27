@@ -1,3 +1,10 @@
+---
+name: financial-transactions-ledger
+description: Reference/checklist/template: Financial Transactions Ledger Architecture. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/backend/providers
+---
+
 # Financial Transactions Ledger Architecture
 **Layer:** FinTech, Wallets & Financial Accounting  
 **Standard:** Enterprise Grade Double-Entry Bookkeeping | Immutable & Zero-Float Arithmetic

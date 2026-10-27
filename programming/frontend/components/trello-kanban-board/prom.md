@@ -1,3 +1,10 @@
+---
+name: trello-kanban-board
+description: React/shadcn UI component prompt: trello kanban board. Use when the user needs this component or a similar UI pattern.
+type: component
+category: programming/frontend/components/trello-kanban-board
+---
+
 عاوز دي شكل صفحات التاسكات و اقدر اغير بين الاعمده 
 You are given a task to integrate an existing React component in the codebase
 

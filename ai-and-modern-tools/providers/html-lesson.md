@@ -1,3 +1,10 @@
+---
+name: html-lesson
+description: Reference/checklist/template: Opt-in HTML lesson page. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: ai-and-modern-tools/providers
+---
+
 # Opt-in HTML lesson page
 
 The terminal is the default. Offer a rendered page **only** when a picture is too big for ASCII, and ask first:

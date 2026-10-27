@@ -1,3 +1,10 @@
+---
+name: changelog
+description: React/shadcn UI component prompt: changelog. Use when the user needs this component or a similar UI pattern.
+type: component
+category: programming/frontend/components/changelog
+---
+
 
 // --- Component ---
 import { Badge } from "@/components/ui/badge";

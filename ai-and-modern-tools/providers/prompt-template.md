@@ -1,3 +1,10 @@
+---
+name: prompt-template
+description: Reference/checklist/template: Production Prompt Specification Template. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: ai-and-modern-tools/providers
+---
+
 # Production Prompt Specification Template
 
 ## 1. System Role & Objective

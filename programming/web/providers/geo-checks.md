@@ -1,3 +1,10 @@
+---
+name: geo-checks
+description: Reference/checklist/template: GEO check catalog (category F) — Generative Engine Optimization. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/web/providers
+---
+
 # GEO check catalog (category F) — Generative Engine Optimization
 
 GEO is the AI-visibility layer: how well ChatGPT, Claude, Perplexity, and Gemini can

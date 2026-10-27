@@ -1,3 +1,10 @@
+---
+name: particle-system
+description: Reference/checklist/template: Particle System. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/mobile/providers/techniques
+---
+
 # Particle System
 
 **IMPORTANT: GLSL ES 3.0 return values**: All code paths in non-void functions must return a value. Every branch of an if statement must have a return.

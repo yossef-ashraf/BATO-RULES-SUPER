@@ -1,3 +1,10 @@
+---
+name: domain-warping
+description: Reference/checklist/template: Domain Warping — Detailed Reference. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/mobile/providers/techniques
+---
+
 # Domain Warping — Detailed Reference
 
 This document contains the complete step-by-step tutorial, mathematical derivations, and advanced usage for domain warping techniques. See [SKILL.md](../../skills/shader-dev.md) for the condensed version.

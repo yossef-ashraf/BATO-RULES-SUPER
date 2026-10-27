@@ -1,3 +1,10 @@
+---
+name: review-security
+description: Reference/checklist/template: Security Review Reference (Laravel / PHP). Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/backend/providers
+---
+
 # Security Review Reference (Laravel / PHP)
 
 Use this reference selectively. Review the changed attack surface and verify reachable paths rather than applying every item mechanically. Interpret guidance against the installed Laravel and PHP versions.

@@ -1,3 +1,10 @@
+---
+name: node-mcp-server
+description: Reference/checklist/template: Node/TypeScript MCP Server Implementation Guide. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: ai-and-modern-tools/providers
+---
+
 # Node/TypeScript MCP Server Implementation Guide
 
 ## Overview

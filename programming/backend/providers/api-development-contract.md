@@ -1,3 +1,10 @@
+---
+name: api-development-contract
+description: Reference/checklist/template: API contract template. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/backend/providers
+---
+
 # API contract template
 
 ## Endpoint
