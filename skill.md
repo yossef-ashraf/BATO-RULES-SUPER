@@ -67,12 +67,11 @@ If two BATO files conflict, do not silently choose. Report the conflict and foll
 ## Bundle navigation
 
 - Full inventory: `catalog.md`
-- Missing or intentionally unbundled files: `missing-files.md`
 - Core shared policy: `core-rules.md`
-- Original pre-cleanup root gateway: `archive/root-skill-v3.3.0.md`
-- CLI linter: `bato-lint.mjs`
-- IDE synchronizer: `sync-to-ide.mjs`
+- CLI linter: `scripts/bato-lint.mjs`
+- IDE synchronizer: `scripts/sync-to-ide.mjs`
+- Historical reference archive: `archive/`
 
 ## Missing references policy
 
-Never fabricate a missing reference. If a selected skill links to a file listed in `missing-files.md`, say that the reference is unavailable, continue with the available rule text, and flag the limitation in the final report.
+All authoritative references are locally resolved. Never fabricate references. If an external skill reference is unavailable, continue with the available rule text and flag the limitation in the final report.

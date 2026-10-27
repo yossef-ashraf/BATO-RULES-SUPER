@@ -7,9 +7,8 @@ Complete inventory of all governance indexes, skills, providers, and UI componen
 - [`skill.md`](skill.md) — Primary AI Gateway & Router
 - [`core-rules.md`](core-rules.md) — Shared Mandatory Engineering Rules
 - [`cheatsheet.md`](cheatsheet.md) — Quick CLI & Architecture Reference
-- [`missing-files.md`](missing-files.md) — Upstream Reference Restoration Status
-- `bato-lint.mjs` — Automated Architecture Linter (Laravel / Flutter / Clean Code)
-- `sync-to-ide.mjs` — Multi-IDE Rules Synchronizer
+- [`scripts/bato-lint.mjs`](scripts/bato-lint.mjs) — Automated Architecture Linter (Laravel / Flutter / Clean Code)
+- [`scripts/sync-to-ide.mjs`](scripts/sync-to-ide.mjs) — Multi-IDE Rules Synchronizer
 
 ---
 
@@ -95,7 +94,7 @@ Complete inventory of all governance indexes, skills, providers, and UI componen
 
 ## Design & UI/UX ([`design/skill.md`](design/skill.md))
 
-### Skills (43)
+### Skills (55)
 - [`design/skills/accessibility.md`](design/skills/accessibility.md)
 - [`design/skills/banner-design.md`](design/skills/banner-design.md)
 - [`design/skills/brand-guidelines.md`](design/skills/brand-guidelines.md)
@@ -135,6 +134,18 @@ Complete inventory of all governance indexes, skills, providers, and UI componen
 - [`design/skills/ui-ux-design.md`](design/skills/ui-ux-design.md)
 - [`design/skills/ui-ux-pro-max.md`](design/skills/ui-ux-pro-max.md)
 - [`design/skills/ux-heuristics-review.md`](design/skills/ux-heuristics-review.md)
+- [`design/skills/ux-ui-atoms.md`](design/skills/ux-ui-atoms.md)
+- [`design/skills/ux-ui-data-display.md`](design/skills/ux-ui-data-display.md)
+- [`design/skills/ux-ui-data-viz.md`](design/skills/ux-ui-data-viz.md)
+- [`design/skills/ux-ui-doctrine.md`](design/skills/ux-ui-doctrine.md)
+- [`design/skills/ux-ui-feedback.md`](design/skills/ux-ui-feedback.md)
+- [`design/skills/ux-ui-forms-advanced.md`](design/skills/ux-ui-forms-advanced.md)
+- [`design/skills/ux-ui-icon-system.md`](design/skills/ux-ui-icon-system.md)
+- [`design/skills/ux-ui-molecules.md`](design/skills/ux-ui-molecules.md)
+- [`design/skills/ux-ui-navigation.md`](design/skills/ux-ui-navigation.md)
+- [`design/skills/ux-ui-organisms.md`](design/skills/ux-ui-organisms.md)
+- [`design/skills/ux-ui-overlays.md`](design/skills/ux-ui-overlays.md)
+- [`design/skills/ux-ui-templates.md`](design/skills/ux-ui-templates.md)
 - [`design/skills/ux-writing.md`](design/skills/ux-writing.md)
 - [`design/skills/web-design.md`](design/skills/web-design.md)
 - [`design/skills/wireframing-user-flows.md`](design/skills/wireframing-user-flows.md)

@@ -307,7 +307,7 @@ Design tools & scripts: `design/scripts/contrast.py` & `design/scripts/contrast.
 
 | Tool / Reference | Purpose | Path |
 | :--- | :--- | :--- |
-| **BATO Rules Linter** | Automated CLI verification of zero-comments, Laravel layers & Flutter rules | [`bato-lint.mjs`](../bato-lint.mjs) |
-| **Multi-IDE Sync** | Synchronizes rules to Cursor, Copilot, Windsurf & Claude Code | [`sync-to-ide.mjs`](../sync-to-ide.mjs) |
+| **BATO Rules Linter** | Automated CLI verification of zero-comments, Laravel layers & Flutter rules | [`bato-lint.mjs`](../scripts/bato-lint.mjs) |
+| **Multi-IDE Sync** | Synchronizes rules to Cursor, Copilot, Windsurf & Claude Code | [`sync-to-ide.mjs`](../scripts/sync-to-ide.mjs) |
 | **Universal Cheatsheet** | 1-page summary of the 18 commandments and quality pipeline | [`cheatsheet.md`](../cheatsheet.md) |
 

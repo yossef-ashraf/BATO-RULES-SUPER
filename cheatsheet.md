@@ -19,7 +19,7 @@
 [ Phase 3: Systematic Debug ]  ──> Formulate hypothesis, isolate with logs, verify root cause before edit.
                │
                ▼
-[ Phase 4: Automated Lint ]    ──> Run `node bato-lint.mjs` (Zero comments, zero layer leaks).
+[ Phase 4: Automated Lint ]    ──> Run `node scripts/bato-lint.mjs` (Zero comments, zero layer leaks).
                │
                ▼
 [ Phase 5: Terminal Evidence ] ──> Run tests & build commands in terminal. Verify real output.
@@ -60,13 +60,13 @@
 | Domain | Governance Document | Path |
 | :--- | :--- | :--- |
 | **Root Gateway** | Global Index & Process Gates | [`skill.md`](skill.md) |
-| **CLI Linter** | Automated Rule Validator | [`bato-lint.mjs`](bato-lint.mjs) |
-| **IDE Synchronizer**| Multi-IDE Sync (Cursor, Copilot, Claude) | [`sync-to-ide.mjs`](sync-to-ide.mjs) |
+| **CLI Linter** | Automated Rule Validator | [`scripts/bato-lint.mjs`](scripts/bato-lint.mjs) |
+| **IDE Synchronizer**| Multi-IDE Sync (Cursor, Copilot, Claude) | [`scripts/sync-to-ide.mjs`](scripts/sync-to-ide.mjs) |
 | **Webhooks** | Idempotent Webhook Processing | [`idempotent-webhooks-pipeline.md`](programming/backend/providers/idempotent-webhooks-pipeline.md) |
 | **Multi-Tenancy** | Multi-Tenancy & Data Isolation | [`multi-tenancy-isolation.md`](programming/backend/providers/multi-tenancy-isolation.md) |
 | **Ledger / FinTech**| Double-Entry Accounting Ledger | [`financial-transactions-ledger.md`](programming/backend/providers/financial-transactions-ledger.md) |
 | **Mobile Offline** | Offline-First Sync & Outbox | [`offline-sync-architecture.md`](programming/mobile/providers/offline-sync-architecture.md) |
-| **Component Gallery**| 15 Production UI Components | `programming/frontend/components/` |
+| **Component Gallery**| 20 Production UI Components | `programming/frontend/components/` |
 | **Bug Blueprints** | SQLi, Leaks, Null, Bounds, Concurrency | `programming/core-and-devops/providers/bug-*.md` |
 | **System Guide** | Master Architecture & Operations Guide | [`system-guide.md`](programming/core-and-devops/providers/system-guide.md) |
 | **PR Review Report**| Enterprise PR Review Report Template | [`pr-review-report-template.md`](programming/backend/providers/pr-review-report-template.md) |
@@ -85,19 +85,19 @@
 ### Run Governance Linter
 ```bash
 # Lint the entire current project
-node /path/to/BATO-RULES-SUPER-PLUS/bato-lint.mjs
+node scripts/bato-lint.mjs
 
 # Lint a specific project path with strict mode (fails on warnings)
-node /path/to/BATO-RULES-SUPER-PLUS/bato-lint.mjs /path/to/MyProject --strict
+node scripts/bato-lint.mjs /path/to/MyProject --strict
 ```
 
 ### Sync Rules to IDEs
 ```bash
 # Sync to target project (.cursorrules, .cursor/rules/, .github/copilot-instructions.md, .claude/skills/)
-node /path/to/BATO-RULES-SUPER-PLUS/sync-to-ide.mjs /path/to/MyProject
+node scripts/sync-to-ide.mjs /path/to/MyProject
 
 # Preview sync actions (Dry Run)
-node /path/to/BATO-RULES-SUPER-PLUS/sync-to-ide.mjs /path/to/MyProject --dry-run
+node scripts/sync-to-ide.mjs /path/to/MyProject --dry-run
 ```
 
 ### Git Double-Yes Push Protocol
