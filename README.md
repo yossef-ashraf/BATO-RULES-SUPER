@@ -21,6 +21,7 @@
 - [`professional-skills/`](professional-skills/skill.md) — المهارات الاحترافية والقيادة وحل المشكلات
 - [`programming/`](programming/skill.md) — المنظومة البرمجية الشاملة (Backend, Frontend, Mobile, Web, Core & DevOps)
   - [`programming/frontend/components/`](programming/frontend/components/) — معرض مكونات الواجهة الأمامية التفاعلية (20 مكوناً كاملاً مع صور المعاينة `image.png`)
+  - [`programming/frontend/skills/21st-dev/`](programming/frontend/skills/21st-dev/) — حزمة مهارات 21st.dev السبعة (CLI, AI Generation, Registry, Build, Explore, Review, Theme Sync)
 - [`archive/`](archive/) — أرشيف المخططات والتقارير المرجعية السابقة
 
 ---

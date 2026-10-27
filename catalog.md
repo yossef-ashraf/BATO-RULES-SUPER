@@ -257,6 +257,15 @@ Complete inventory of all governance indexes, skills, providers, and UI componen
 - [`programming/frontend/skills/web-performance.md`](programming/frontend/skills/web-performance.md)
 - [`programming/frontend/skills/webapp-testing.md`](programming/frontend/skills/webapp-testing.md)
 
+### 21st.dev Component & UI Intelligence Skills (7)
+- [`programming/frontend/skills/21st-dev/21st-cli-use/SKILL.md`](programming/frontend/skills/21st-dev/21st-cli-use/SKILL.md)
+- [`programming/frontend/skills/21st-dev/21st-ai/SKILL.md`](programming/frontend/skills/21st-dev/21st-ai/SKILL.md)
+- [`programming/frontend/skills/21st-dev/21st-registry/SKILL.md`](programming/frontend/skills/21st-dev/21st-registry/SKILL.md)
+- [`programming/frontend/skills/21st-dev/21st-design-sync/SKILL.md`](programming/frontend/skills/21st-dev/21st-design-sync/SKILL.md)
+- [`programming/frontend/skills/21st-dev/21st-ui-build/SKILL.md`](programming/frontend/skills/21st-dev/21st-ui-build/SKILL.md)
+- [`programming/frontend/skills/21st-dev/21st-ui-explore/SKILL.md`](programming/frontend/skills/21st-dev/21st-ui-explore/SKILL.md)
+- [`programming/frontend/skills/21st-dev/21st-ui-review/SKILL.md`](programming/frontend/skills/21st-dev/21st-ui-review/SKILL.md)
+
 ### Providers & Checklists (3)
 - [`programming/frontend/providers/component-design-guidelines.md`](programming/frontend/providers/component-design-guidelines.md)
 - [`programming/frontend/providers/frontend-architecture-checklist.md`](programming/frontend/providers/frontend-architecture-checklist.md)
