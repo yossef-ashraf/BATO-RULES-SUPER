@@ -1,6 +1,6 @@
 ---
 name: action-toolbar
-description: React/shadcn UI component prompt: action toolbar. Use when the user needs this component or a similar UI pattern.
+description: Toolbar of toggle/dropdown action buttons with badges and counts. Use for text-align bars, bulk actions, editor or filter toolbars.
 type: component
 category: programming/frontend/components/action-toolbar
 ---

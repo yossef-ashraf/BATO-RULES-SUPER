@@ -1,6 +1,6 @@
 ---
 name: animated-card-status-list
-description: React/shadcn UI component prompt: animated card status list. Use when the user needs this component or a similar UI pattern.
+description: Animated list of cards with completed/updates-found/syncing status and sync actions. Use for onboarding checklists and data-sync progress.
 type: component
 category: programming/frontend/components/animated-card-status-list
 ---

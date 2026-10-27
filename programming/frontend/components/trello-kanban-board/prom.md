@@ -1,6 +1,6 @@
 ---
 name: trello-kanban-board
-description: React/shadcn UI component prompt: trello kanban board. Use when the user needs this component or a similar UI pattern.
+description: Kanban board with draggable columns and labeled task cards. Use for task pages where status columns can be changed.
 type: component
 category: programming/frontend/components/trello-kanban-board
 ---

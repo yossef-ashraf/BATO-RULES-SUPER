@@ -1,6 +1,6 @@
 ---
 name: timeline
-description: React/shadcn UI component prompt: timeline. Use when the user needs this component or a similar UI pattern.
+description: Vertical/horizontal timeline with status icons and scroll area. Use for history, audit trails and month-by-month views.
 type: component
 category: programming/frontend/components/timeline
 ---

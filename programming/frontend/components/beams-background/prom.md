@@ -1,3 +1,14 @@
+---
+name: beams-background
+description: Animated Tailwind/SVG light-beams background. Use for hero and landing-page backgrounds.
+type: component
+category: programming/frontend/components/beams-background
+---
+
+# beams-background
+
+Preview: ![preview](image.png)
+
 You are given a task to integrate an existing React component in the codebase
 
 The codebase should support:

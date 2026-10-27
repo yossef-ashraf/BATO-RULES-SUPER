@@ -1,6 +1,6 @@
 ---
 name: otp-verification
-description: React/shadcn UI component prompt: otp verification. Use when the user needs this component or a similar UI pattern.
+description: 6-digit one-time-password verification card using react-hook-form and zod. Use for 2FA and email/phone verification.
 type: component
 category: programming/frontend/components/otp-verification
 ---

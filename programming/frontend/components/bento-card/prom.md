@@ -1,6 +1,6 @@
 ---
 name: bento-card
-description: React/shadcn UI component prompt: bento card. Use when the user needs this component or a similar UI pattern.
+description: Tabbed bento dashboard grid with stat cards and animated layout. Use for dashboard overviews and KPI summaries.
 type: component
 category: programming/frontend/components/bento-card
 ---
@@ -51,7 +51,7 @@ label: string;
 icon: any;
 badge?: string;
 header: string;
-description: string;
+description: Tabbed bento dashboard grid with stat cards and animated layout. Use for dashboard overviews and KPI summaries.
 }
 
 const TABS: TabConfig[] = [
@@ -60,14 +60,14 @@ id: "dashboard",
 label: "Dashboard",
 icon: DashboardSquare01Icon,
 header: "Project Overview",
-description: "Daily summary of your team performance.",
+description: Tabbed bento dashboard grid with stat cards and animated layout. Use for dashboard overviews and KPI summaries.
 },
 {
 id: "management",
 label: "Management",
 icon: UserGroupIcon,
 header: "Team Management",
-description: "Manage roles and user permissions.",
+description: Tabbed bento dashboard grid with stat cards and animated layout. Use for dashboard overviews and KPI summaries.
 badge: "10",
 },
 {
@@ -75,7 +75,7 @@ id: "threads",
 label: "Threads",
 icon: Message01Icon,
 header: "Communications",
-description: "High-priority team discussions.",
+description: Tabbed bento dashboard grid with stat cards and animated layout. Use for dashboard overviews and KPI summaries.
 badge: "12",
 },
 {
@@ -83,7 +83,7 @@ id: "resources",
 label: "Resources",
 icon: Folder02Icon,
 header: "System Assets",
-description: "Shared documentation and media logs.",
+description: Tabbed bento dashboard grid with stat cards and animated layout. Use for dashboard overviews and KPI summaries.
 },
 ];
 

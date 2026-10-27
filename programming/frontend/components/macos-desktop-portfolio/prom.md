@@ -1,6 +1,6 @@
 ---
 name: macos-desktop-portfolio
-description: React/shadcn UI component prompt: macOS Desktop Portfolio Template. Use when the user needs this component or a similar UI pattern.
+description: macOS-style desktop with menu bar, draggable windows and dock. Use for portfolio and showcase templates.
 type: component
 category: programming/frontend/components/macos-desktop-portfolio
 ---

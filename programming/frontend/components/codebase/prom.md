@@ -1,6 +1,6 @@
 ---
 name: codebase
-description: React/shadcn UI component prompt: codebase. Use when the user needs this component or a similar UI pattern.
+description: Code block viewer with syntax display. Use for docs, snippets and repository code previews.
 type: component
 category: programming/frontend/components/codebase
 ---

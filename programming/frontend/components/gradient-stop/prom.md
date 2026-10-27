@@ -1,6 +1,6 @@
 ---
 name: gradient-stop
-description: React/shadcn UI component prompt: gradient stop. Use when the user needs this component or a similar UI pattern.
+description: Gradient shimmer text/background effect. Use for animated headings and loading highlights.
 type: component
 category: programming/frontend/components/gradient-stop
 ---

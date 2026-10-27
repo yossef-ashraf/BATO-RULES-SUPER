@@ -1,6 +1,6 @@
 ---
 name: multi-step-form
-description: React/shadcn UI component prompt: multi step form. Use when the user needs this component or a similar UI pattern.
+description: Multi-step wizard form with progress bar and per-step validation. Use for onboarding and signup flows.
 type: component
 category: programming/frontend/components/multi-step-form
 ---

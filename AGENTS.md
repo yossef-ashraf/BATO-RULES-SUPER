@@ -58,3 +58,31 @@ Before writing any code or answering technical questions, identify the user's in
 3. **Flutter State Management:** Strictly BLoC/Cubit. ZERO `setState()` calls. ZERO raw `print()` statements.
 4. **Double-Yes Push Gate:** NEVER push or merge code to remote without asking the user twice and receiving two explicit confirmations.
 5. **Validation:** Run `node scripts/bato-lint.mjs` before finishing any implementation task.
+
+
+## UI Component Index (programming/frontend/components/<name>/prom.md)
+
+Each folder has `prom.md` (full code + integration prompt, frontmatter `description` says when to use it) and `image.png` (preview). To pick a component: grep the `description:` line of `prom.md` files for the user's keywords, open the matching folder, view `image.png`, then follow `prom.md`.
+
+| Component | Use for |
+|---|---|
+| `action-toolbar` | Toolbar of toggle/dropdown action buttons with badges and counts. Use for text-align bars, bulk actions, editor or filter toolbars. |
+| `animated-card-status-list` | Animated list of cards with completed/updates-found/syncing status and sync actions. Use for onboarding checklists and data-sync progress. |
+| `ascii-art-effect` | Interactive ASCII/matrix canvas text effect. Use for hero sections and decorative landing visuals. |
+| `beams-background` | Animated Tailwind/SVG light-beams background. Use for hero and landing-page backgrounds. |
+| `bento-card` | Tabbed bento dashboard grid with stat cards and animated layout. Use for dashboard overviews and KPI summaries. |
+| `changelog` | Release changelog list with version, date and Added/Improved/Fixed tabs. Use for product update and release-notes pages. |
+| `checkbox` | Accessible Radix checkbox with checked/indeterminate states and animated strikethrough label. Use for todo items and form consent fields. |
+| `codebase` | Code block viewer with syntax display. Use for docs, snippets and repository code previews. |
+| `contact-us` | Validated contact/support inquiry form. Use for contact and help pages. |
+| `fraud-card` | Fintech fraud/risk indicator card. Use for payment security and risk-score dashboards. |
+| `gradient-stop` | Gradient shimmer text/background effect. Use for animated headings and loading highlights. |
+| `input-modal` | Accessible dialog modal with input field. Use for rename, create and quick-input prompts. |
+| `macos-desktop-portfolio` | macOS-style desktop with menu bar, draggable windows and dock. Use for portfolio and showcase templates. |
+| `multi-step-form` | Multi-step wizard form with progress bar and per-step validation. Use for onboarding and signup flows. |
+| `otp-verification` | 6-digit one-time-password verification card using react-hook-form and zod. Use for 2FA and email/phone verification. |
+| `project-detail-view` | Project/task detail page with assignees, tags, attachments and table. Use for single task, lead or project views. |
+| `reorder-list` | Drag-and-drop reorderable list with layout animations. Use for sortable priorities and ordering UIs. |
+| `timeline` | Vertical/horizontal timeline with status icons and scroll area. Use for history, audit trails and month-by-month views. |
+| `todo-card` | Todo card with live date/time, toggle items, reset and confetti. Use for single to-do or checklist widgets. |
+| `trello-kanban-board` | Kanban board with draggable columns and labeled task cards. Use for task pages where status columns can be changed. |

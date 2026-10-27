@@ -1,6 +1,6 @@
 ---
 name: project-detail-view
-description: React/shadcn UI component prompt: project detail view. Use when the user needs this component or a similar UI pattern.
+description: Project/task detail page with assignees, tags, attachments and table. Use for single task, lead or project views.
 type: component
 category: programming/frontend/components/project-detail-view
 ---

@@ -1,6 +1,6 @@
 ---
 name: reorder-list
-description: React/shadcn UI component prompt: reorder list. Use when the user needs this component or a similar UI pattern.
+description: Drag-and-drop reorderable list with layout animations. Use for sortable priorities and ordering UIs.
 type: component
 category: programming/frontend/components/reorder-list
 ---

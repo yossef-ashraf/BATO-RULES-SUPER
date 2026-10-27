@@ -1,6 +1,6 @@
 ---
 name: ascii-art-effect
-description: React/shadcn UI component prompt: ascii art effect. Use when the user needs this component or a similar UI pattern.
+description: Interactive ASCII/matrix canvas text effect. Use for hero sections and decorative landing visuals.
 type: component
 category: programming/frontend/components/ascii-art-effect
 ---

@@ -1,6 +1,6 @@
 ---
 name: fraud-card
-description: React/shadcn UI component prompt: fraud card. Use when the user needs this component or a similar UI pattern.
+description: Fintech fraud/risk indicator card. Use for payment security and risk-score dashboards.
 type: component
 category: programming/frontend/components/fraud-card
 ---

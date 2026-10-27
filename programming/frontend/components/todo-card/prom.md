@@ -1,6 +1,6 @@
 ---
 name: todo-card
-description: React/shadcn UI component prompt: todo card. Use when the user needs this component or a similar UI pattern.
+description: Todo card with live date/time, toggle items, reset and confetti. Use for single to-do or checklist widgets.
 type: component
 category: programming/frontend/components/todo-card
 ---

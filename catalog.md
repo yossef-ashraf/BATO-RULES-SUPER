@@ -278,7 +278,7 @@ Complete inventory of all governance indexes, skills, providers, and UI componen
 - [`programming/frontend/components/action-toolbar/prom.md`](programming/frontend/components/action-toolbar/prom.md)
 - [`programming/frontend/components/animated-card-status-list/prom.md`](programming/frontend/components/animated-card-status-list/prom.md)
 - [`programming/frontend/components/ascii-art-effect/prom.md`](programming/frontend/components/ascii-art-effect/prom.md)
-- [`programming/frontend/components/beams-background/beams-background.txt`](programming/frontend/components/beams-background/beams-background.txt)
+- [`programming/frontend/components/beams-background/prom.md`](programming/frontend/components/beams-background/prom.md)
 - [`programming/frontend/components/bento-card/prom.md`](programming/frontend/components/bento-card/prom.md)
 - [`programming/frontend/components/changelog/prom.md`](programming/frontend/components/changelog/prom.md)
 - [`programming/frontend/components/checkbox/prom.md`](programming/frontend/components/checkbox/prom.md)

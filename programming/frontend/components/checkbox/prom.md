@@ -1,6 +1,6 @@
 ---
 name: checkbox
-description: React/shadcn UI component prompt: checkbox. Use when the user needs this component or a similar UI pattern.
+description: Accessible Radix checkbox with checked/indeterminate states and animated strikethrough label. Use for todo items and form consent fields.
 type: component
 category: programming/frontend/components/checkbox
 ---

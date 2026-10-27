@@ -1,6 +1,6 @@
 ---
 name: contact-us
-description: React/shadcn UI component prompt: contact us. Use when the user needs this component or a similar UI pattern.
+description: Validated contact/support inquiry form. Use for contact and help pages.
 type: component
 category: programming/frontend/components/contact-us
 ---
