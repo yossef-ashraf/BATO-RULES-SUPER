@@ -1,3 +1,10 @@
+---
+name: swift-coding-standards
+description: Reference/checklist/template: Swift Coding Standards. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/mobile/providers/references
+---
+
 # Swift Coding Standards
 
 Best practices for writing clean, safe, and idiomatic Swift code following Apple's guidelines and modern Swift conventions.

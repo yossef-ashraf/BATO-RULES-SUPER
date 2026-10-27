@@ -1,3 +1,10 @@
+---
+name: sdf-3d
+description: Reference/checklist/template: 3D Signed Distance Fields (3D SDF) — Detailed Reference. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/mobile/providers/techniques
+---
+
 # 3D Signed Distance Fields (3D SDF) — Detailed Reference
 
 This document is a detailed supplement to [SKILL.md](../../skills/shader-dev.md), covering prerequisites, step-by-step explanations, mathematical derivations, and advanced usage.

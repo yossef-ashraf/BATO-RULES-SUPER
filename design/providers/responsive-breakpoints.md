@@ -1,3 +1,10 @@
+---
+name: responsive-breakpoints
+description: Reference/checklist/template: Responsive Breakpoints & Adaptive Layout Matrix. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: design/providers
+---
+
 # Responsive Breakpoints & Adaptive Layout Matrix
 
 | Breakpoint Tier | Viewport Width | Grid / Columns | Navigation Pattern | Layout Adaptation |

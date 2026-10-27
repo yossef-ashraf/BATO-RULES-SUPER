@@ -1,3 +1,10 @@
+---
+name: polar-uv-manipulation
+description: Reference/checklist/template: Polar Coordinates & UV Manipulation — Detailed Reference. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/mobile/providers/techniques
+---
+
 # Polar Coordinates & UV Manipulation — Detailed Reference
 
 > This document is a detailed supplement to [SKILL.md](../../skills/shader-dev.md), covering prerequisites, step-by-step explanations, variant details, in-depth performance analysis, and complete combination code examples.

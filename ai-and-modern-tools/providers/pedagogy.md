@@ -1,3 +1,10 @@
+---
+name: pedagogy
+description: Reference/checklist/template: Pedagogy - how every mentor skill teaches. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: ai-and-modern-tools/providers
+---
+
 # Pedagogy: how every mentor skill teaches
 
 Shared reference for every skill in this plugin. Each skill points here; nothing here is repeated in the skills.

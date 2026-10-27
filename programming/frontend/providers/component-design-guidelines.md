@@ -1,3 +1,10 @@
+---
+name: component-design-guidelines
+description: Reference/checklist/template: Component Design Guidelines. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/frontend/providers
+---
+
 # Component Design Guidelines
 
 ## Component Sizing & Composition

@@ -1,3 +1,10 @@
+---
+name: team-handoff
+description: Reference/checklist/template: Engineering Shift & Task Handoff Template. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: professional-skills/providers
+---
+
 # Engineering Shift & Task Handoff Template
 
 ## 1. Ownership & Context

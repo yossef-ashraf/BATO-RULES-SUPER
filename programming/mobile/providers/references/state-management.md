@@ -1,3 +1,10 @@
+---
+name: state-management
+description: Reference/checklist/template: State Management Reference. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/mobile/providers/references
+---
+
 # State Management Reference
 
 Patterns for local, shared, and server state in React Native / Expo apps.

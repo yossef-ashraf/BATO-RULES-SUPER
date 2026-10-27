@@ -1,3 +1,10 @@
+---
+name: reorder-list
+description: Drag-and-drop reorderable list with layout animations. Use for sortable priorities and ordering UIs.
+type: component
+category: programming/frontend/components/reorder-list
+---
+
 
 You are given a task to integrate an existing React component in the codebase
 

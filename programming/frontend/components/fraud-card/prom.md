@@ -1,3 +1,10 @@
+---
+name: fraud-card
+description: Fintech fraud/risk indicator card. Use for payment security and risk-score dashboards.
+type: component
+category: programming/frontend/components/fraud-card
+---
+
 You are given a task to integrate an existing React component in the codebase
 
 The codebase should support:

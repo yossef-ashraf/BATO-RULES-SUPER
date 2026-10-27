@@ -1,3 +1,10 @@
+---
+name: animated-card-status-list
+description: Animated list of cards with completed/updates-found/syncing status and sync actions. Use for onboarding checklists and data-sync progress.
+type: component
+category: programming/frontend/components/animated-card-status-list
+---
+
 You are given a task to integrate an existing React component in the codebase
 
 The codebase should support:

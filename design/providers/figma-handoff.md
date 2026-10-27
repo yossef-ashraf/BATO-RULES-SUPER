@@ -1,3 +1,10 @@
+---
+name: figma-handoff
+description: Reference/checklist/template: Design-to-Engineering Figma Handoff Specification. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: design/providers
+---
+
 # Design-to-Engineering Figma Handoff Specification
 
 ## 1. Source Reference

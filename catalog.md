@@ -4,12 +4,14 @@ Complete inventory of all governance indexes, skills, providers, and UI componen
 
 ## Root Entry Points
 
+- [`AGENTS.md`](AGENTS.md) — Universal AI Agent Fast Router & Direct Intent Matrix
 - [`skill.md`](skill.md) — Primary AI Gateway & Router
+- [`CLAUDE.md`](CLAUDE.md) — Claude Code Autonomous Operating Instructions
+- [`.cursorrules`](.cursorrules) — Cursor AI Automated Workspace Governance
 - [`core-rules.md`](core-rules.md) — Shared Mandatory Engineering Rules
 - [`cheatsheet.md`](cheatsheet.md) — Quick CLI & Architecture Reference
-- [`missing-files.md`](missing-files.md) — Upstream Reference Restoration Status
-- `bato-lint.mjs` — Automated Architecture Linter (Laravel / Flutter / Clean Code)
-- `sync-to-ide.mjs` — Multi-IDE Rules Synchronizer
+- [`scripts/bato-lint.mjs`](scripts/bato-lint.mjs) — Automated Architecture Linter (Laravel / Flutter / Clean Code)
+- [`scripts/sync-to-ide.mjs`](scripts/sync-to-ide.mjs) — Multi-IDE Rules Synchronizer
 
 ---
 
@@ -35,7 +37,7 @@ Complete inventory of all governance indexes, skills, providers, and UI componen
 - [`ai-and-modern-tools/skills/quiz.md`](ai-and-modern-tools/skills/quiz.md)
 - [`ai-and-modern-tools/skills/resources.md`](ai-and-modern-tools/skills/resources.md)
 - [`ai-and-modern-tools/skills/skill-creator.md`](ai-and-modern-tools/skills/skill-creator.md)
-- [`ai-and-modern-tools/skills/skills-delegate.md`](ai-and-modern-tools/skills/skills-delegate.md)
+- [`ai-and-modern-tools/skills/task-delegation.md`](ai-and-modern-tools/skills/task-delegation.md)
 - [`ai-and-modern-tools/skills/workflow-automation.md`](ai-and-modern-tools/skills/workflow-automation.md)
 
 ### Providers & Checklists (20)
@@ -76,7 +78,7 @@ Complete inventory of all governance indexes, skills, providers, and UI componen
 - [`communication-and-emails/skills/presentation-skills.md`](communication-and-emails/skills/presentation-skills.md)
 - [`communication-and-emails/skills/professional-email-writing.md`](communication-and-emails/skills/professional-email-writing.md)
 - [`communication-and-emails/skills/requirements-gathering.md`](communication-and-emails/skills/requirements-gathering.md)
-- [`communication-and-emails/skills/skills-tech-communication.md`](communication-and-emails/skills/skills-tech-communication.md)
+- [`communication-and-emails/skills/technical-communication.md`](communication-and-emails/skills/technical-communication.md)
 - [`communication-and-emails/skills/technical-writing.md`](communication-and-emails/skills/technical-writing.md)
 - [`communication-and-emails/skills/to-spec.md`](communication-and-emails/skills/to-spec.md)
 - [`communication-and-emails/skills/to-tickets.md`](communication-and-emails/skills/to-tickets.md)
@@ -95,7 +97,7 @@ Complete inventory of all governance indexes, skills, providers, and UI componen
 
 ## Design & UI/UX ([`design/skill.md`](design/skill.md))
 
-### Skills (43)
+### Skills (55)
 - [`design/skills/accessibility.md`](design/skills/accessibility.md)
 - [`design/skills/banner-design.md`](design/skills/banner-design.md)
 - [`design/skills/brand-guidelines.md`](design/skills/brand-guidelines.md)
@@ -135,6 +137,18 @@ Complete inventory of all governance indexes, skills, providers, and UI componen
 - [`design/skills/ui-ux-design.md`](design/skills/ui-ux-design.md)
 - [`design/skills/ui-ux-pro-max.md`](design/skills/ui-ux-pro-max.md)
 - [`design/skills/ux-heuristics-review.md`](design/skills/ux-heuristics-review.md)
+- [`design/skills/ux-ui-atoms.md`](design/skills/ux-ui-atoms.md)
+- [`design/skills/ux-ui-data-display.md`](design/skills/ux-ui-data-display.md)
+- [`design/skills/ux-ui-data-viz.md`](design/skills/ux-ui-data-viz.md)
+- [`design/skills/ux-ui-doctrine.md`](design/skills/ux-ui-doctrine.md)
+- [`design/skills/ux-ui-feedback.md`](design/skills/ux-ui-feedback.md)
+- [`design/skills/ux-ui-forms-advanced.md`](design/skills/ux-ui-forms-advanced.md)
+- [`design/skills/ux-ui-icon-system.md`](design/skills/ux-ui-icon-system.md)
+- [`design/skills/ux-ui-molecules.md`](design/skills/ux-ui-molecules.md)
+- [`design/skills/ux-ui-navigation.md`](design/skills/ux-ui-navigation.md)
+- [`design/skills/ux-ui-organisms.md`](design/skills/ux-ui-organisms.md)
+- [`design/skills/ux-ui-overlays.md`](design/skills/ux-ui-overlays.md)
+- [`design/skills/ux-ui-templates.md`](design/skills/ux-ui-templates.md)
 - [`design/skills/ux-writing.md`](design/skills/ux-writing.md)
 - [`design/skills/web-design.md`](design/skills/web-design.md)
 - [`design/skills/wireframing-user-flows.md`](design/skills/wireframing-user-flows.md)
@@ -208,11 +222,11 @@ Complete inventory of all governance indexes, skills, providers, and UI componen
 - [`programming/backend/skills/rest-api-design.md`](programming/backend/skills/rest-api-design.md)
 - [`programming/backend/skills/safe-database-migrations.md`](programming/backend/skills/safe-database-migrations.md)
 - [`programming/backend/skills/schema-design-normalization.md`](programming/backend/skills/schema-design-normalization.md)
-- [`programming/backend/skills/skills-analysis.md`](programming/backend/skills/skills-analysis.md)
-- [`programming/backend/skills/skills-coding.md`](programming/backend/skills/skills-coding.md)
-- [`programming/backend/skills/skills-comment-cleanup.md`](programming/backend/skills/skills-comment-cleanup.md)
-- [`programming/backend/skills/skills-data-modeling.md`](programming/backend/skills/skills-data-modeling.md)
-- [`programming/backend/skills/skills-review.md`](programming/backend/skills/skills-review.md)
+- [`programming/backend/skills/ticket-analysis.md`](programming/backend/skills/ticket-analysis.md)
+- [`programming/backend/skills/coding-standards.md`](programming/backend/skills/coding-standards.md)
+- [`programming/backend/skills/comment-cleanup.md`](programming/backend/skills/comment-cleanup.md)
+- [`programming/backend/skills/data-modeling.md`](programming/backend/skills/data-modeling.md)
+- [`programming/backend/skills/code-review.md`](programming/backend/skills/code-review.md)
 - [`programming/backend/skills/sql-query-optimization.md`](programming/backend/skills/sql-query-optimization.md)
 - [`programming/backend/skills/transactions-and-concurrency.md`](programming/backend/skills/transactions-and-concurrency.md)
 
@@ -246,25 +260,30 @@ Complete inventory of all governance indexes, skills, providers, and UI componen
 - [`programming/frontend/skills/web-performance.md`](programming/frontend/skills/web-performance.md)
 - [`programming/frontend/skills/webapp-testing.md`](programming/frontend/skills/webapp-testing.md)
 
+### 21st.dev Component & UI Intelligence Skills (7)
+- [`programming/frontend/skills/21st-dev/21st-cli-use/SKILL.md`](programming/frontend/skills/21st-dev/21st-cli-use/SKILL.md)
+- [`programming/frontend/skills/21st-dev/21st-ai/SKILL.md`](programming/frontend/skills/21st-dev/21st-ai/SKILL.md)
+- [`programming/frontend/skills/21st-dev/21st-registry/SKILL.md`](programming/frontend/skills/21st-dev/21st-registry/SKILL.md)
+- [`programming/frontend/skills/21st-dev/21st-design-sync/SKILL.md`](programming/frontend/skills/21st-dev/21st-design-sync/SKILL.md)
+- [`programming/frontend/skills/21st-dev/21st-ui-build/SKILL.md`](programming/frontend/skills/21st-dev/21st-ui-build/SKILL.md)
+- [`programming/frontend/skills/21st-dev/21st-ui-explore/SKILL.md`](programming/frontend/skills/21st-dev/21st-ui-explore/SKILL.md)
+- [`programming/frontend/skills/21st-dev/21st-ui-review/SKILL.md`](programming/frontend/skills/21st-dev/21st-ui-review/SKILL.md)
+
 ### Providers & Checklists (3)
 - [`programming/frontend/providers/component-design-guidelines.md`](programming/frontend/providers/component-design-guidelines.md)
 - [`programming/frontend/providers/frontend-architecture-checklist.md`](programming/frontend/providers/frontend-architecture-checklist.md)
 - [`programming/frontend/providers/frontend-performance-checklist.md`](programming/frontend/providers/frontend-performance-checklist.md)
 
-### Interactive UI Components (24)
+### Interactive UI Components (20)
 - [`programming/frontend/components/action-toolbar/prom.md`](programming/frontend/components/action-toolbar/prom.md)
 - [`programming/frontend/components/animated-card-status-list/prom.md`](programming/frontend/components/animated-card-status-list/prom.md)
 - [`programming/frontend/components/ascii-art-effect/prom.md`](programming/frontend/components/ascii-art-effect/prom.md)
-- [`programming/frontend/components/beams-background/beams-background.txt`](programming/frontend/components/beams-background/beams-background.txt)
+- [`programming/frontend/components/beams-background/prom.md`](programming/frontend/components/beams-background/prom.md)
 - [`programming/frontend/components/bento-card/prom.md`](programming/frontend/components/bento-card/prom.md)
 - [`programming/frontend/components/changelog/prom.md`](programming/frontend/components/changelog/prom.md)
 - [`programming/frontend/components/checkbox/prom.md`](programming/frontend/components/checkbox/prom.md)
 - [`programming/frontend/components/codebase/prom.md`](programming/frontend/components/codebase/prom.md)
 - [`programming/frontend/components/contact-us/prom.md`](programming/frontend/components/contact-us/prom.md)
-- [`programming/frontend/components/excalidraw-visual-whiteboard/prom.md`](programming/frontend/components/excalidraw-visual-whiteboard/prom.md)
-- [`programming/frontend/components/freshrss/prom.md`](programming/frontend/components/freshrss/prom.md)
-- [`programming/frontend/components/geogebra/prom.md`](programming/frontend/components/geogebra/prom.md)
-- [`programming/frontend/components/notesnook/prom.md`](programming/frontend/components/notesnook/prom.md)
 - [`programming/frontend/components/fraud-card/prom.md`](programming/frontend/components/fraud-card/prom.md)
 - [`programming/frontend/components/gradient-stop/prom.md`](programming/frontend/components/gradient-stop/prom.md)
 - [`programming/frontend/components/input-modal/prom.md`](programming/frontend/components/input-modal/prom.md)

@@ -1,3 +1,10 @@
+---
+name: backend-development-checklist
+description: Reference/checklist/template: Backend development checklist. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/backend/providers
+---
+
 # Backend development checklist
 
 - [ ] Ticket restated; file list agreed

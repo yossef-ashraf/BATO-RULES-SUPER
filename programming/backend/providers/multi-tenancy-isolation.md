@@ -1,3 +1,10 @@
+---
+name: multi-tenancy-isolation
+description: Reference/checklist/template: Multi-Tenancy Architecture & Data Isolation Guide. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/backend/providers
+---
+
 # Multi-Tenancy Architecture & Data Isolation Guide
 **Layer:** Backend Architecture & Data Governance  
 **Standard:** Enterprise Grade | Zero Cross-Tenant Data Leakage Guarantee

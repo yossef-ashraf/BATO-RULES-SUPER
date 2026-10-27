@@ -1,3 +1,10 @@
+---
+name: docx-js
+description: Reference/checklist/template: DOCX Library Tutorial. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: documents-and-office/providers
+---
+
 # DOCX Library Tutorial
 
 Generate .docx files with JavaScript/TypeScript.

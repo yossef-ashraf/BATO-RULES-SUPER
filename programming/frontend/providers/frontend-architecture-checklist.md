@@ -1,3 +1,10 @@
+---
+name: frontend-architecture-checklist
+description: Reference/checklist/template: Frontend Architecture Checklist. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/frontend/providers
+---
+
 # Frontend Architecture Checklist
 
 - [ ] Component boundaries strictly separated: Presentational vs Container/Hook

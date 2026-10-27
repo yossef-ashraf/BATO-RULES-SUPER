@@ -1,3 +1,10 @@
+---
+name: procedural-2d-pattern
+description: Reference/checklist/template: 2D Procedural Patterns — Detailed Reference. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/mobile/providers/techniques
+---
+
 # 2D Procedural Patterns — Detailed Reference
 
 This document is a complete supplement to [SKILL.md](../../skills/shader-dev.md), containing prerequisites, detailed explanations for each step, variant descriptions, in-depth performance analysis, and combination example code.

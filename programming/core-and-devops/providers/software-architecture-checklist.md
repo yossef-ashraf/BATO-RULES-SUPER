@@ -1,3 +1,10 @@
+---
+name: software-architecture-checklist
+description: Reference/checklist/template: Software architecture checklist. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/core-and-devops/providers
+---
+
 # Software architecture checklist
 
 Copy and fill.

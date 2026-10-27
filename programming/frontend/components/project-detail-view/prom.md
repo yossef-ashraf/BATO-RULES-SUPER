@@ -1,3 +1,10 @@
+---
+name: project-detail-view
+description: Project/task detail page with assignees, tags, attachments and table. Use for single task, lead or project views.
+type: component
+category: programming/frontend/components/project-detail-view
+---
+
 عاوز ده شكل السنجل تاسك لو ليها علاقه بمشروع او لا و كمان شكل اللييدز و شكل المشروع و اي سنجل ينفع تستخدم الشكل ده 
 You are given a task to integrate an existing React component in the codebase
 

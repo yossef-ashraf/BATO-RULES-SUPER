@@ -1,3 +1,10 @@
+---
+name: design-system-mapping
+description: Reference/checklist/template: Design System Component & Token Mapping. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: design/providers
+---
+
 # Design System Component & Token Mapping
 
 | Figma / Spec Element | Existing System Component / Token | Variant & State Coverage | Gap / Action Required |

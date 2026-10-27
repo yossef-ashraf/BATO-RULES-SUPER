@@ -1,3 +1,10 @@
+---
+name: changelog
+description: Release changelog list with version, date and Added/Improved/Fixed tabs. Use for product update and release-notes pages.
+type: component
+category: programming/frontend/components/changelog
+---
+
 
 // --- Component ---
 import { Badge } from "@/components/ui/badge";

@@ -1,3 +1,10 @@
+---
+name: navigation-patterns
+description: Reference/checklist/template: Navigation Patterns. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/mobile/providers/references
+---
+
 # Navigation Patterns
 
 iOS navigation patterns guide covering Tab navigation, Navigation Controller, and modal presentation.

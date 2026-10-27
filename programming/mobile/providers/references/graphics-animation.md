@@ -1,3 +1,10 @@
+---
+name: graphics-animation
+description: Reference/checklist/template: Graphics & Animation. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/mobile/providers/references
+---
+
 # Graphics & Animation
 
 iOS graphics and animation guide covering CAShapeLayer, CAGradientLayer, UIBezierPath, and Core Animation.

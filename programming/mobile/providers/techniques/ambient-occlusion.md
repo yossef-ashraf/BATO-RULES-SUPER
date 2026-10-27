@@ -1,3 +1,10 @@
+---
+name: ambient-occlusion
+description: Reference/checklist/template: SDF Ambient Occlusion — Detailed Reference. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/mobile/providers/techniques
+---
+
 # SDF Ambient Occlusion — Detailed Reference
 
 This document is a detailed supplement to [SKILL.md](../../skills/shader-dev.md), containing a complete step-by-step tutorial, mathematical derivations, variant analysis, and advanced usage.

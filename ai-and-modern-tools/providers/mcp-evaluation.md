@@ -1,3 +1,10 @@
+---
+name: mcp-evaluation
+description: Reference/checklist/template: MCP Server Evaluation Guide. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: ai-and-modern-tools/providers
+---
+
 # MCP Server Evaluation Guide
 
 ## Overview

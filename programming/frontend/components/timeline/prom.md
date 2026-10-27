@@ -1,3 +1,10 @@
+---
+name: timeline
+description: Vertical/horizontal timeline with status icons and scroll area. Use for history, audit trails and month-by-month views.
+type: component
+category: programming/frontend/components/timeline
+---
+
 انا عاوز الشكل ده مثلا لما ادخل ع سنجل الشهر في الفلوس يكون فيه الشكل ده 
 الشكل ده عاوز بالعرف ف اخر صفحه الاوفر فيو بيعرض الشهور كلها من السيستم بس فعاوز اقدر افتلر فيه و يكون الشكل باالعرض 
 

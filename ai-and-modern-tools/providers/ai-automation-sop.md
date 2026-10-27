@@ -1,3 +1,10 @@
+---
+name: ai-automation-sop
+description: Reference/checklist/template: AI Automation Standard Operating Procedure (SOP). Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: ai-and-modern-tools/providers
+---
+
 # AI Automation Standard Operating Procedure (SOP)
 
 ## 1. Workflow Decomposition

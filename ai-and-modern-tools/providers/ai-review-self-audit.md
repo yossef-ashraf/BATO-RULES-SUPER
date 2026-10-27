@@ -1,3 +1,10 @@
+---
+name: ai-review-self-audit
+description: Reference/checklist/template: AI Code Review Self-Audit Checklist. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: ai-and-modern-tools/providers
+---
+
 # AI Code Review Self-Audit Checklist
 
 Before publishing any automated or AI-assisted code review, verify every item:

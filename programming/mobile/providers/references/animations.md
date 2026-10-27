@@ -1,3 +1,10 @@
+---
+name: animations
+description: Reference/checklist/template: Animations Reference. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/mobile/providers/references
+---
+
 # Animations Reference
 
 Reanimated 3 animations, gestures, and transitions for Expo/React Native.

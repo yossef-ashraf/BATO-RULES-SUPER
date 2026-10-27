@@ -1,3 +1,10 @@
+---
+name: workflow-automation-map
+description: Reference/checklist/template: Workflow Automation Architecture Map. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: ai-and-modern-tools/providers
+---
+
 # Workflow Automation Architecture Map
 
 | Stage | Trigger / Input | Execution Type (Deterministic / LLM / Human) | Side Effects | Failure & Rollback |

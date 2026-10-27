@@ -1,3 +1,10 @@
+---
+name: procedural-noise
+description: Reference/checklist/template: Procedural Noise — Detailed Reference. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/mobile/providers/techniques
+---
+
 # Procedural Noise — Detailed Reference
 
 This document is a detailed supplement to [SKILL.md](../../skills/shader-dev.md), containing step-by-step tutorials, mathematical derivations, and advanced usage.

@@ -1,3 +1,10 @@
+---
+name: volumetric-rendering
+description: Reference/checklist/template: Volumetric Rendering — Detailed Reference. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/mobile/providers/techniques
+---
+
 # Volumetric Rendering — Detailed Reference
 
 This document is a detailed supplement to [SKILL.md](../../skills/shader-dev.md), covering prerequisites, step-by-step explanations, mathematical derivations, and advanced usage.

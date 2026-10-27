@@ -18,7 +18,7 @@ metadata:
 | AI Automation | `skills/ai-automation.md` |
 | LLM Integration | `skills/llm-integration.md` |
 | Workflow Automation | `skills/workflow-automation.md` |
-| Delegate to another CLI (existing) | `skills/skills-delegate.md` |
+| Delegate to another CLI (existing) | `skills/task-delegation.md` |
 | AI Senior Mentor (Router) | `skills/mentor.md` |
 | Design Partner (Architecture Pairing) | `skills/design-partner.md` |
 | Explain The Diff (Anti-Dependency) | `skills/explain-the-diff.md` |

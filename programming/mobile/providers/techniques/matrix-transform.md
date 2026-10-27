@@ -1,3 +1,10 @@
+---
+name: matrix-transform
+description: Reference/checklist/template: Matrix Transforms & Camera — Detailed Reference. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/mobile/providers/techniques
+---
+
 # Matrix Transforms & Camera — Detailed Reference
 
 This document is the complete detailed version of [SKILL.md](../../skills/shader-dev.md), covering step-by-step tutorials, mathematical derivations, detailed explanations, and advanced usage.

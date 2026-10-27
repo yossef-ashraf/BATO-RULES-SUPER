@@ -1,3 +1,10 @@
+---
+name: otp-verification
+description: 6-digit one-time-password verification card using react-hook-form and zod. Use for 2FA and email/phone verification.
+type: component
+category: programming/frontend/components/otp-verification
+---
+
 
 You are given a task to integrate an existing React component in the codebase
 

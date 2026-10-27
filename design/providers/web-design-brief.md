@@ -1,3 +1,10 @@
+---
+name: web-design-brief
+description: Reference/checklist/template: Web Page & Interface Design Brief. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: design/providers
+---
+
 # Web Page & Interface Design Brief
 
 ## 1. Objective & Audience

@@ -1,3 +1,10 @@
+---
+name: motion-system
+description: Reference/checklist/template: Motion System Guidelines. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/mobile/providers/references
+---
+
 # Motion System Guidelines
 
 Animation and transition specifications for Material Design 3.

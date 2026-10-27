@@ -1,3 +1,10 @@
+---
+name: forms
+description: Reference/checklist/template: Forms Reference. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/mobile/providers/references
+---
+
 # Forms Reference
 
 React Hook Form + Zod validation for React Native / Expo.

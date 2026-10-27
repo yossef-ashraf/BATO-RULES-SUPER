@@ -1,3 +1,10 @@
+---
+name: accessibility
+description: Reference/checklist/template: Accessibility Guidelines. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/mobile/providers/references
+---
+
 # Accessibility Guidelines
 
 Comprehensive accessibility requirements for Android applications.

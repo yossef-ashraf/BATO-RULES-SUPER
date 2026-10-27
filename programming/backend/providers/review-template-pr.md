@@ -1,3 +1,10 @@
+---
+name: review-template-pr
+description: Reference/checklist/template: Laravel PR Code Review. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/backend/providers
+---
+
 # Laravel PR Code Review
 
 > Replace every placeholder. Remove this instruction before saving the final report.

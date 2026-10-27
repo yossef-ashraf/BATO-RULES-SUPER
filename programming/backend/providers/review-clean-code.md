@@ -1,3 +1,10 @@
+---
+name: review-clean-code
+description: Reference/checklist/template: Clean Code Review Reference (Laravel / PHP). Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/backend/providers
+---
+
 # Clean Code Review Reference (Laravel / PHP)
 
 Use these principles as context-sensitive heuristics, not rigid laws. Repository conventions, framework idioms, correctness, and clarity take priority over personal style. Follow PSR-12 and the project's tooling (Pint, PHP_CodeSniffer, PHPStan/Larastan) where established.

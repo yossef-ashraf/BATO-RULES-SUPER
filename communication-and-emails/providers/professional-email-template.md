@@ -1,3 +1,10 @@
+---
+name: professional-email-template
+description: Reference/checklist/template: Professional email template. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: communication-and-emails/providers
+---
+
 # Professional email template
 
 Subject: [Topic] — [Action if any]

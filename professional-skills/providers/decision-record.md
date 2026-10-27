@@ -1,3 +1,10 @@
+---
+name: decision-record
+description: Reference/checklist/template: Architecture & Product Decision Record (ADR). Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: professional-skills/providers
+---
+
 # Architecture & Product Decision Record (ADR)
 
 - **Decision Title:** [Short descriptive title]

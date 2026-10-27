@@ -1,3 +1,10 @@
+---
+name: review-nextjs-clean-code
+description: Reference/checklist/template: Clean Code Review Reference. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/web/providers
+---
+
 # Clean Code Review Reference
 
 Use these principles as context-sensitive heuristics, not rigid laws. Repository conventions, framework idioms, correctness, and clarity take priority over personal style.

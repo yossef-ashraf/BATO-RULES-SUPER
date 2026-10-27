@@ -1,3 +1,10 @@
+---
+name: bloc-state-management-template
+description: Reference/checklist/template: BLoC / Cubit State Management Template. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/mobile/providers
+---
+
 # BLoC / Cubit State Management Template
 
 ## State Structure

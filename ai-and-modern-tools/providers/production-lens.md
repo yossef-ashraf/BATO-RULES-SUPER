@@ -1,3 +1,10 @@
+---
+name: production-lens
+description: Reference/checklist/template: The production lens. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: ai-and-modern-tools/providers
+---
+
 # The production lens
 
 The questions a senior engineer asks of any code or design before it meets real traffic. Used by production-review, by code reviews in code-along, by "break it on purpose" in crash-course, and by the deep dives in system-design.

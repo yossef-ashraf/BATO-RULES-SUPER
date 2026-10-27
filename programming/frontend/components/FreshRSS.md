@@ -1,1 +1,0 @@
-git -c core.hooksPath=/dev/null clone --no-checkout -- '<https://github.com/FreshRSS/FreshRSS>' 'freshrss' && git -C 'freshrss' -c core.hooksPath=/dev/null checkout --detach '74092a7fda2867e9d8919bf4e803673c3cfc5c0e'

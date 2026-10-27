@@ -1,3 +1,10 @@
+---
+name: ui-ux-heuristics
+description: Reference/checklist/template: UI/UX heuristics + state matrix. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: design/providers
+---
+
 # UI/UX heuristics + state matrix
 
 ## State matrix

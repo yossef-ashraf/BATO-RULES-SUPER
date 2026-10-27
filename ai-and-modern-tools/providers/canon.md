@@ -1,3 +1,10 @@
+---
+name: canon
+description: Reference/checklist/template: The canon - vetted reading per domain. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: ai-and-modern-tools/providers
+---
+
 # The canon: vetted reading per domain
 
 The seed list the resources skill starts from before searching for newer or niche material. These are books and papers senior engineers actually cite.

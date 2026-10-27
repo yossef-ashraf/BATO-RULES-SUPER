@@ -1,3 +1,10 @@
+---
+name: writing-good-tests
+description: Reference/checklist/template: Writing Good Tests. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/core-and-devops/providers
+---
+
 # Writing Good Tests
 
 **Load this reference when:** writing or changing tests, adding mocks, or

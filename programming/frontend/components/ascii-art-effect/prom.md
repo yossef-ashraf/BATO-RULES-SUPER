@@ -1,3 +1,10 @@
+---
+name: ascii-art-effect
+description: Interactive ASCII/matrix canvas text effect. Use for hero sections and decorative landing visuals.
+type: component
+category: programming/frontend/components/ascii-art-effect
+---
+
 
 Recreate the "Herbarium" ASCII-art effect from 21st.dev (<https://21st.dev/community/ascii>) using Canvas2D (or an equivalent 2D raster API).
 

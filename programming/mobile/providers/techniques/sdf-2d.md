@@ -1,3 +1,10 @@
+---
+name: sdf-2d
+description: Reference/checklist/template: 2D SDF Detailed Reference. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/mobile/providers/techniques
+---
+
 # 2D SDF Detailed Reference
 
 This file contains the complete step-by-step tutorial, mathematical derivations, detailed explanations, and advanced usage for [SKILL.md](../../skills/shader-dev.md).

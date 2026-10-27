@@ -58,6 +58,23 @@ metadata:
 | Image Enhancer & Prompting | `skills/image-enhancer.md` |
 | Slack Animated GIFs | `skills/slack-gif-creator.md` |
 
+## Atomic UX/UI Design Architecture
+
+| Skill | Path |
+|-------|------|
+| UX/UI Architecture Doctrine | `skills/ux-ui-doctrine.md` |
+| Atomic Primitives (Atoms) | `skills/ux-ui-atoms.md` |
+| Component Primitives (Molecules) | `skills/ux-ui-molecules.md` |
+| Complex Components (Organisms) | `skills/ux-ui-organisms.md` |
+| Page Layouts & Archetypes (Templates) | `skills/ux-ui-templates.md` |
+| Data Display & Badges | `skills/ux-ui-data-display.md` |
+| Data Visualization & Charts | `skills/ux-ui-data-viz.md` |
+| Feedback, States & Toasts | `skills/ux-ui-feedback.md` |
+| Advanced Forms & Inputs | `skills/ux-ui-forms-advanced.md` |
+| Iconography & Optical Alignment | `skills/ux-ui-icon-system.md` |
+| Navigation Systems | `skills/ux-ui-navigation.md` |
+| Overlays, Sheets & Modals | `skills/ux-ui-overlays.md` |
+
 ## Specialized Tooling & Scripts
 
 - `scripts/contrast.py` — WCAG contrast, auto-fix, 50-900 tint/shade generator (Python 3).

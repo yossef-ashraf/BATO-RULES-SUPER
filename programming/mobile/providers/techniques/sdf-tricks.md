@@ -1,3 +1,10 @@
+---
+name: sdf-tricks
+description: Reference/checklist/template: SDF Advanced Tricks & Optimization. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/mobile/providers/techniques
+---
+
 # SDF Advanced Tricks & Optimization
 
 ## Use Cases

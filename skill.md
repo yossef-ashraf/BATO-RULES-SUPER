@@ -1,78 +1,116 @@
 ---
 name: bato-rules
-description: Engineering governance bundle for AI agents. Use at the start of software, design, document, communication, or professional-work tasks to route to the smallest relevant rule set, apply safety gates, and verify work before completion.
+description: >-
+  Universal Engineering Governance Bundle and Fast Router for AI Coding Agents.
+  ALWAYS load this file FIRST at the start of any programming, UI design, document,
+  communication, architecture, or code-review task to route to the exact skill.
+  Triggers: automatically triggers on all coding, refactoring, API building, UI styling,
+  bug fixing, database design, Flutter development, PR review, or documentation tasks.
 license: MIT
 metadata:
   author: Youssef Ashraf
-  version: "3.4.0"
+  version: "3.5.0"
   category: Engineering Standards
 ---
 
-# BATO Rules — AI Gateway
+# BATO Rules — AI Gateway & Fast Router
 
-## Purpose
+## 1. AI Agent Mandatory Execution Protocol
 
-Use this file as the only entry point. Do not load the whole bundle by default. First identify the task domain, then load one category index and only the specific skill files required for the current task.
+When answering or executing any user request, follow this exact 4-step protocol:
 
-## Mandatory load order
+1. **Step 1 — Identify User Intent & Domain:** Match the user prompt against the **Fast-Path Intent Matrix** below.
+2. **Step 2 — Load Exact Skill File(s):** Read ONLY the specific skill file(s) mapped to that intent. Do NOT guess or invent code rules.
+3. **Step 3 — Apply Universal Quality Gates:**
+   - Adhere strictly to [`core-rules.md`](core-rules.md) (Layered boundaries, zero comments in code, self-documenting code).
+   - If writing backend code, ensure Controllers only validate, Services hold business logic, Repositories handle queries.
+   - If writing Flutter code, strictly use BLoC/Cubit; never use `setState()` or raw `print()`.
+4. **Step 4 — Verification:** Run `node scripts/bato-lint.mjs` before claiming completion.
 
-1. Read this file.
-2. Choose one category index:
-   - Programming: `programming/skill.md`
-   - Documents and Office: `documents-and-office/skill.md`
-   - Communication and Emails: `communication-and-emails/skill.md`
-   - Design: `design/skill.md`
-   - AI and Modern Tools: `ai-and-modern-tools/skill.md`
-   - Professional Skills: `professional-skills/skill.md`
-3. Read the selected category `skill.md`.
-4. Read only the matching skill file(s).
-5. Read a provider/checklist only when the selected skill references it or the task is security-, finance-, data-, or release-sensitive.
+---
 
-## Rule precedence
+## 2. Universal Fast-Path Intent Matrix (Instant Router)
 
-When rules conflict, apply this order:
+Consult this table to immediately identify the exact skill file for any request:
 
-1. User request and explicit project instructions.
-2. Safety, privacy, security, legal, and data-integrity constraints.
-3. Existing project conventions and tests.
-4. The selected domain skill.
-5. This gateway's defaults.
+| User Intent / Keywords in Prompt | Action Domain | Exact File to Read |
+|---|---|---|
+| **Laravel / API / Controller / Service / Repository** | Backend | [`programming/backend/skills/api-development.md`](programming/backend/skills/api-development.md) & [`programming/backend/skills/coding-standards.md`](programming/backend/skills/coding-standards.md) |
+| **Database Schema / Migration / 3NF / Normalization** | Backend Persistence | [`programming/backend/skills/database-design.md`](programming/backend/skills/database-design.md) & [`programming/backend/skills/safe-database-migrations.md`](programming/backend/skills/safe-database-migrations.md) |
+| **SQL Query / N+1 Problem / EXPLAIN / Indexes** | Database Performance | [`programming/backend/skills/sql-query-optimization.md`](programming/backend/skills/sql-query-optimization.md) & [`programming/backend/skills/indexing-strategy.md`](programming/backend/skills/indexing-strategy.md) |
+| **Transactions / Locks / Concurrency / Deadlocks** | Backend Concurrency | [`programming/backend/skills/transactions-and-concurrency.md`](programming/backend/skills/transactions-and-concurrency.md) |
+| **Background Jobs / Queues / Workers / Redis** | Distributed Jobs | [`programming/backend/skills/background-jobs-queues.md`](programming/backend/skills/background-jobs-queues.md) |
+| **Caching / Cache-Aside / TTL / Stampede** | Caching Architecture | [`programming/backend/skills/caching-strategies.md`](programming/backend/skills/caching-strategies.md) |
+| **Idempotent Webhooks Pipeline** | Reliability Architecture | [`programming/backend/providers/idempotent-webhooks-pipeline.md`](programming/backend/providers/idempotent-webhooks-pipeline.md) |
+| **Multi-Tenancy & Data Isolation** | Enterprise Architecture | [`programming/backend/providers/multi-tenancy-isolation.md`](programming/backend/providers/multi-tenancy-isolation.md) |
+| **Double-Entry Financial Accounting Ledger** | FinTech Architecture | [`programming/backend/providers/financial-transactions-ledger.md`](programming/backend/providers/financial-transactions-ledger.md) |
+| **Code Review / PR Review / Pre-push Scorecard** | Code Quality | [`programming/backend/skills/code-review.md`](programming/backend/skills/code-review.md) & [`programming/backend/providers/pr-review-report-template.md`](programming/backend/providers/pr-review-report-template.md) |
+| **React / shadcn / Tailwind UI Components** | Frontend UI | [`programming/frontend/skill.md`](programming/frontend/skill.md) & [`programming/frontend/components/`](programming/frontend/components/) |
+| **21st.dev Component Search / CLI / AI Generation** | Frontend 21st | [`programming/frontend/skills/21st-dev/21st-cli-use/SKILL.md`](programming/frontend/skills/21st-dev/21st-cli-use/SKILL.md) & [`programming/frontend/skills/21st-dev/21st-ai/SKILL.md`](programming/frontend/skills/21st-dev/21st-ai/SKILL.md) |
+| **Responsive Layout / CSS Grid / Flexbox** | Frontend CSS | [`programming/frontend/skills/responsive-css-layout.md`](programming/frontend/skills/responsive-css-layout.md) |
+| **Frontend State / Zustand / React Query / Optimistic** | Frontend State | [`programming/frontend/skills/frontend-state-management.md`](programming/frontend/skills/frontend-state-management.md) |
+| **Core Web Vitals / LCP / INP / CLS / Bundle Audit** | Frontend Performance | [`programming/frontend/skills/web-performance-core-web-vitals.md`](programming/frontend/skills/web-performance-core-web-vitals.md) |
+| **Accessibility (a11y) / WCAG 2.1 AA / ARIA** | Frontend A11y | [`programming/frontend/skills/web-accessibility-a11y.md`](programming/frontend/skills/web-accessibility-a11y.md) |
+| **End-to-End Browser Testing / Playwright** | Frontend Testing | [`programming/frontend/skills/webapp-testing.md`](programming/frontend/skills/webapp-testing.md) |
+| **Flutter Architecture / BLoC / Cubit / Strict Six** | Mobile Flutter | [`programming/mobile/skills/bloc-patterns.md`](programming/mobile/skills/bloc-patterns.md) & [`programming/mobile/skills/clean-code-and-refactoring.md`](programming/mobile/skills/clean-code-and-refactoring.md) |
+| **Flutter Offline-First Sync & Outbox Queue** | Mobile Architecture | [`programming/mobile/providers/offline-sync-architecture.md`](programming/mobile/providers/offline-sync-architecture.md) |
+| **Flutter Navigation / Deep Linking / Multi-Screen** | Mobile Navigation | [`programming/mobile/skills/navigation-patterns.md`](programming/mobile/skills/navigation-patterns.md) & [`programming/mobile/skills/multi-screen-flow.md`](programming/mobile/skills/multi-screen-flow.md) |
+| **Flutter Arabic / RTL Layout Standards** | Mobile RTL | [`design/skills/rtl-arabic.md`](design/skills/rtl-arabic.md) |
+| **Next.js App Router / SSR / Server Actions PR** | Fullstack Web | [`programming/web/skills/nextjs-pr-review.md`](programming/web/skills/nextjs-pr-review.md) |
+| **Technical SEO / AI Crawler GEO Audits / Sitemap** | Technical SEO | [`programming/web/skills/technical-seo-geo-audit.md`](programming/web/skills/technical-seo-geo-audit.md) |
+| **Software Architecture / System Design / TDD** | Core & DevOps | [`programming/core-and-devops/skills/software-architecture.md`](programming/core-and-devops/skills/software-architecture.md) & [`programming/core-and-devops/skills/unit-testing-tdd.md`](programming/core-and-devops/skills/unit-testing-tdd.md) |
+| **Bug Blueprints (SQLi, Memory Leaks, Race Conditions)** | Debugging | [`programming/core-and-devops/providers/debugging-report.md`](programming/core-and-devops/providers/debugging-report.md) & [`programming/core-and-devops/providers/bug-race-conditions.md`](programming/core-and-devops/providers/bug-race-conditions.md) |
+| **UI/UX Design / Design Doctrine / Wireframing** | UI/UX Design | [`design/skills/ui-ux-design.md`](design/skills/ui-ux-design.md) & [`design/skills/design-doctrine.md`](design/skills/design-doctrine.md) |
+| **Atomic Design Tokens / Atoms / Molecules / Organisms** | Design Systems | [`design/skills/ux-ui-atoms.md`](design/skills/ux-ui-atoms.md), [`ux-ui-molecules.md`](design/skills/ux-ui-molecules.md) & [`ux-ui-organisms.md`](design/skills/ux-ui-organisms.md) |
+| **Color Contrast (WCAG) / Theme Palette Tuning** | Color Systems | [`design/skills/color-palette-tuning.md`](design/skills/color-palette-tuning.md) & [`design/scripts/contrast.mjs`](design/scripts/contrast.mjs) |
+| **Figma MCP / Figma to Flutter / Widget Mapping** | Figma Tooling | [`design/skills/figma-mcp-mapping.md`](design/skills/figma-mcp-mapping.md) & [`design/skills/figma-to-flutter.md`](design/skills/figma-to-flutter.md) |
+| **Word Document Generation (.docx)** | Office / Docs | [`documents-and-office/skills/docx.md`](documents-and-office/skills/docx.md) |
+| **Excel Spreadsheet Generation (.xlsx)** | Office / Docs | [`documents-and-office/skills/xlsx.md`](documents-and-office/skills/xlsx.md) |
+| **PowerPoint Deck Generation (.pptx)** | Office / Docs | [`documents-and-office/skills/pptx.md`](documents-and-office/skills/pptx.md) |
+| **PDF Generation & Invoicing** | Office / Docs | [`documents-and-office/skills/pdf.md`](documents-and-office/skills/pdf.md) & [`documents-and-office/skills/invoice-organizer.md`](documents-and-office/skills/invoice-organizer.md) |
+| **Technical Spec / PRD / User Stories** | Communications | [`communication-and-emails/skills/to-spec.md`](communication-and-emails/skills/to-spec.md) |
+| **Convert Spec to Actionable Tickets** | Communications | [`communication-and-emails/skills/to-tickets.md`](communication-and-emails/skills/to-tickets.md) |
+| **Executive Tech Emails / Outage & Incident Updates** | Communications | [`communication-and-emails/skills/executive-tech-email.md`](communication-and-emails/skills/executive-tech-email.md) |
+| **Grill-Me Architectural Interview** | Planning & Consensus | [`communication-and-emails/skills/grill-me.md`](communication-and-emails/skills/grill-me.md) |
+| **MCP Server Development & Building** | AI Tooling | [`ai-and-modern-tools/skills/mcp-builder.md`](ai-and-modern-tools/skills/mcp-builder.md) |
+| **Advanced Prompt Engineering & LLM Integration** | AI Engineering | [`ai-and-modern-tools/skills/prompt-engineering.md`](ai-and-modern-tools/skills/prompt-engineering.md) & [`ai-and-modern-tools/skills/llm-integration.md`](ai-and-modern-tools/skills/llm-integration.md) |
+| **LangSmith Tracing & Observability** | AI Observability | [`ai-and-modern-tools/skills/langsmith-fetch.md`](ai-and-modern-tools/skills/langsmith-fetch.md) |
+| **Task Delegation Across CLI Agents** | Agent Tooling | [`ai-and-modern-tools/skills/task-delegation.md`](ai-and-modern-tools/skills/task-delegation.md) |
 
-If two BATO files conflict, do not silently choose. Report the conflict and follow the higher-precedence source above.
+---
 
-## Universal quality gates
+## 3. Domain Master Categories
 
-- Do not invent business rules; ask only when the missing choice changes the result.
-- Inspect existing code and files before changing them.
-- Write or update a focused test for behavior changes when the project has tests.
-- Run the relevant tests, linter, build, or validation command before claiming completion.
-- Never expose secrets, credentials, personal data, or private paths in generated output.
-- Do not push, merge, publish, delete data, or change access/billing/security settings without the required user authorization.
-- Keep comments when they explain a non-obvious invariant, security reason, public API contract, or operational hazard. Remove comments that merely restate code.
+If your task spans multiple topics, enter through the domain category router:
 
-## Routing map
+1. **Programming Master:** [`programming/skill.md`](programming/skill.md)
+   - Backend: [`programming/backend/skill.md`](programming/backend/skill.md)
+   - Frontend & 20 UI Components: [`programming/frontend/skill.md`](programming/frontend/skill.md)
+   - Mobile & Flutter: [`programming/mobile/skill.md`](programming/mobile/skill.md)
+   - Fullstack Web & SEO: [`programming/web/skill.md`](programming/web/skill.md)
+   - Core DevOps & Architecture: [`programming/core-and-devops/skill.md`](programming/core-and-devops/skill.md)
+2. **Design & UI/UX:** [`design/skill.md`](design/skill.md)
+3. **Documents & Office (Word/Excel/PowerPoint/PDF):** [`documents-and-office/skill.md`](documents-and-office/skill.md)
+4. **Communication, Tickets & Specs:** [`communication-and-emails/skill.md`](communication-and-emails/skill.md)
+5. **AI, Prompts & MCP Tooling:** [`ai-and-modern-tools/skill.md`](ai-and-modern-tools/skill.md)
+6. **Professional & Soft Skills:** [`professional-skills/skill.md`](professional-skills/skill.md)
 
-| Task | Start here |
-|---|---|
-| Backend/API/database | `programming/backend/skill.md` |
-| Frontend/web UI | `programming/frontend/skill.md` or `programming/web/skill.md` |
-| Flutter/native/React Native | `programming/mobile/skill.md` |
-| Architecture/testing/DevOps/Git | `programming/core-and-devops/skill.md` |
-| DOCX/XLSX/PPTX/PDF | `documents-and-office/skill.md` |
-| Email/specs/requirements | `communication-and-emails/skill.md` |
-| UX/design/brand/Figma | `design/skill.md` |
-| Prompting/LLM/MCP/automation | `ai-and-modern-tools/skill.md` |
-| Planning/leadership/decision making | `professional-skills/skill.md` |
+---
 
-## Bundle navigation
+## 4. Rule Precedence & Absolute Gates
 
-- Full inventory: `catalog.md`
-- Missing or intentionally unbundled files: `missing-files.md`
-- Core shared policy: `core-rules.md`
-- Original pre-cleanup root gateway: `archive/root-skill-v3.3.0.md`
-- CLI linter: `bato-lint.mjs`
-- IDE synchronizer: `sync-to-ide.mjs`
+When executing tasks, apply this strict precedence order:
 
-## Missing references policy
+1. **Explicit user instructions** for the current task.
+2. **Safety, privacy, and security constraints** (never expose keys, tokens, or private customer data).
+3. **Core BATO Engineering Standards** ([`core-rules.md`](core-rules.md)).
+4. **The specific domain skill**.
+5. **The Double-Yes Push Protocol:** NEVER run `git push` or open a pull request without two explicit confirmations from the user.
 
-Never fabricate a missing reference. If a selected skill links to a file listed in `missing-files.md`, say that the reference is unavailable, continue with the available rule text, and flag the limitation in the final report.
+---
+
+## 5. Automated Governance & Verification
+
+- **Automated Linter:** Run `node scripts/bato-lint.mjs` to verify zero comments, proper layering, and Flutter rules.
+- **Multi-IDE Synchronizer:** Run `node scripts/sync-to-ide.mjs` to sync rules into Cursor, Copilot, Windsurf, or Claude Code.
+- **Full Inventory:** Master directory of all skills, components, and providers is in [`catalog.md`](catalog.md).

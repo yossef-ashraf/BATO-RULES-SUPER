@@ -1,3 +1,10 @@
+---
+name: water-ocean
+description: Reference/checklist/template: Water & Ocean Rendering — Detailed Reference. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/mobile/providers/techniques
+---
+
 # Water & Ocean Rendering — Detailed Reference
 
 This document is the complete reference for [SKILL.md](../../skills/shader-dev.md), covering prerequisites, detailed explanations for each step, variant descriptions, in-depth performance optimization analysis, and complete code examples for combination suggestions.

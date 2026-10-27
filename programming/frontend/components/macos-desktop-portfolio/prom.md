@@ -1,3 +1,10 @@
+---
+name: macos-desktop-portfolio
+description: macOS-style desktop with menu bar, draggable windows and dock. Use for portfolio and showcase templates.
+type: component
+category: programming/frontend/components/macos-desktop-portfolio
+---
+
 # macOS Desktop Portfolio Template
 
 Reference template: [21st.dev/@alanagoyal/templates/macos-desktop-portfolio](https://21st.dev/@alanagoyal/templates/macos-desktop-portfolio)

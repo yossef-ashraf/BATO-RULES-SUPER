@@ -1,3 +1,10 @@
+---
+name: native-capabilities
+description: Reference/checklist/template: Native Capabilities Reference. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/mobile/providers/references
+---
+
 # Native Capabilities Reference
 
 Camera, location, permissions, haptics, notifications, and biometrics for Expo/React Native.

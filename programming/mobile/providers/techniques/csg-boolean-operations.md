@@ -1,3 +1,10 @@
+---
+name: csg-boolean-operations
+description: Reference/checklist/template: CSG Boolean Operations — Detailed Reference. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/mobile/providers/techniques
+---
+
 # CSG Boolean Operations — Detailed Reference
 
 This document is a complete reference manual for [SKILL.md](../../skills/shader-dev.md), including step-by-step tutorials, mathematical derivations, variant details, and advanced usage.

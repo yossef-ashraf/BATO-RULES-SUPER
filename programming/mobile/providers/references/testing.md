@@ -1,3 +1,10 @@
+---
+name: testing
+description: Reference/checklist/template: Testing. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/mobile/providers/references
+---
+
 # Testing
 
 Detailed examples and patterns for each Android test layer. Read the section relevant to the layer you're working with.

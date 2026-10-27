@@ -20,7 +20,7 @@ metadata:
 | Requirements Gathering | `skills/requirements-gathering.md` |
 | Presentation Skills | `skills/presentation-skills.md` |
 | Negotiation | `skills/negotiation.md` |
-| Engineering updates (existing) | `skills/skills-tech-communication.md` |
+| Engineering updates (existing) | `skills/technical-communication.md` |
 | Executive Tech Communication | `skills/executive-tech-email.md` |
 | Content Research & Writing | `skills/content-research-writer.md` |
 | Twitter Algorithm Optimization | `skills/twitter-algorithm-optimizer.md` |

@@ -1,3 +1,10 @@
+---
+name: swiftui-design-guidelines
+description: Reference/checklist/template: SwiftUI Design Guidelines. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/mobile/providers/references
+---
+
 # SwiftUI Design Guidelines
 
 Design rules based on Apple Human Interface Guidelines for building native iOS interfaces with SwiftUI.

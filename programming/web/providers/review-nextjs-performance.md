@@ -1,3 +1,10 @@
+---
+name: review-nextjs-performance
+description: Reference/checklist/template: Performance Review Reference. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/web/providers
+---
+
 # Performance Review Reference
 
 Performance guidance must be tied to the installed Next.js/React versions and the changed execution path. Never invent measurements.

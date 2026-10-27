@@ -1,3 +1,10 @@
+---
+name: project-plan
+description: Reference/checklist/template: Engineering Project Execution Plan. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: professional-skills/providers
+---
+
 # Engineering Project Execution Plan
 
 ## 1. Scope Boundaries

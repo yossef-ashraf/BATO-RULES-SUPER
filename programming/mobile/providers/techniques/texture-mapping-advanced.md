@@ -1,3 +1,10 @@
+---
+name: texture-mapping-advanced
+description: Reference/checklist/template: Advanced Texture Mapping Techniques. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/mobile/providers/techniques
+---
+
 # Advanced Texture Mapping Techniques
 
 ## Use Cases

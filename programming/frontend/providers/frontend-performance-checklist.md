@@ -1,3 +1,10 @@
+---
+name: frontend-performance-checklist
+description: Reference/checklist/template: Frontend Performance Checklist. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/frontend/providers
+---
+
 # Frontend Performance Checklist
 
 - [ ] LCP: Hero image is preloaded (`fetchpriority="high"`, AVIF/WebP, explicit sizes)

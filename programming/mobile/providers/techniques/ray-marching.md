@@ -1,3 +1,10 @@
+---
+name: ray-marching
+description: Reference/checklist/template: Ray Marching Detailed Reference. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/mobile/providers/techniques
+---
+
 # Ray Marching Detailed Reference
 
 This document serves as a detailed reference for the Ray Marching Skill, covering prerequisites, step-by-step tutorials, mathematical derivations, and advanced usage.

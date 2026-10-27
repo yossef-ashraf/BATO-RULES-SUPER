@@ -1,3 +1,10 @@
+---
+name: flutter-feature-checklist
+description: Reference/checklist/template: Flutter Feature Implementation Checklist. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/mobile/providers
+---
+
 # Flutter Feature Implementation Checklist
 
 ## The Strict Six Rules Verification

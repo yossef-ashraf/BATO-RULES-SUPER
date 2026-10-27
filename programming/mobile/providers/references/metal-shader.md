@@ -1,3 +1,10 @@
+---
+name: metal-shader
+description: Reference/checklist/template: Metal Shader Reference. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/mobile/providers/references
+---
+
 # Metal Shader Reference
 
 Expert reference for Metal shaders, real-time rendering, and Apple's Tile-Based Deferred Rendering (TBDR) architecture.

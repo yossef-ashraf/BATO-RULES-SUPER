@@ -1,3 +1,10 @@
+---
+name: mobile-performance-rubric
+description: Reference/checklist/template: Mobile Performance & Release Checklists. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/mobile/providers
+---
+
 # Mobile Performance & Release Checklists
 
 ## Mobile Performance Rubric

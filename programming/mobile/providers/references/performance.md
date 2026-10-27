@@ -1,3 +1,10 @@
+---
+name: performance
+description: Reference/checklist/template: Performance Reference. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/mobile/providers/references
+---
+
 # Performance Reference
 
 Diagnosing and fixing performance issues in React Native / Expo apps.

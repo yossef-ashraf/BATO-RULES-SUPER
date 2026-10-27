@@ -1,3 +1,10 @@
+---
+name: sound-synthesis
+description: Reference/checklist/template: Sound Synthesis — Detailed Reference. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/mobile/providers/techniques
+---
+
 # Sound Synthesis — Detailed Reference
 
 This document is a complete reference supplement to [SKILL.md](../../skills/shader-dev.md), covering prerequisites, detailed explanations of each step, in-depth variant descriptions, performance optimization analysis, and complete combination code examples.

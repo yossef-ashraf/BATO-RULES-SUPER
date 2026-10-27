@@ -1,3 +1,10 @@
+---
+name: navigation
+description: Reference/checklist/template: Navigation Reference. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/mobile/providers/references
+---
+
 # Navigation Reference
 
 Expo Router file-based navigation: Stack, Tabs, modals, links, and context menus.

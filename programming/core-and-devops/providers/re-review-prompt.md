@@ -1,3 +1,10 @@
+---
+name: re-review-prompt
+description: Reference/checklist/template: Scoped Re-Review Prompt Template. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/core-and-devops/providers
+---
+
 # Scoped Re-Review Prompt Template
 
 Use this template when dispatching a re-review after a fix round. The

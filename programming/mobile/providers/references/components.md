@@ -1,3 +1,10 @@
+---
+name: components
+description: Reference/checklist/template: Components Reference. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/mobile/providers/references
+---
+
 # Components Reference
 
 Native UI components, media, visual effects, and storage patterns for Expo/React Native.

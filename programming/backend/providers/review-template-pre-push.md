@@ -1,3 +1,10 @@
+---
+name: review-template-pre-push
+description: Reference/checklist/template: Pre-Push Local Review. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/backend/providers
+---
+
 # Pre-Push Local Review
 
 > Replace every placeholder. Remove this instruction before saving the final report.

@@ -1,3 +1,10 @@
+---
+name: action-toolbar
+description: Toolbar of toggle/dropdown action buttons with badges and counts. Use for text-align bars, bulk actions, editor or filter toolbars.
+type: component
+category: programming/frontend/components/action-toolbar
+---
+
 عندي فوق المفروض شكل التاجات الداش بورد في الداش بورد عاوزها اقرب للشكل ده 
 You are given a task to integrate an existing React component in the codebase
 

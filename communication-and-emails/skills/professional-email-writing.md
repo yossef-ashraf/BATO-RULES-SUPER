@@ -40,4 +40,4 @@ Subject + body ready to send, placeholders visible, ask highlighted.
 
 - Read `../providers/PROFESSIONAL-EMAIL-TEMPLATE.md` and fill it. Do not skip the checklist.
 
-- Engineering incident/release emails: `skills-tech-communication.md`
+- Engineering incident/release emails: `technical-communication.md`

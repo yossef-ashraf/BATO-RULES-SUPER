@@ -1,3 +1,10 @@
+---
+name: llm-integration-checklist
+description: Reference/checklist/template: LLM integration checklist. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: ai-and-modern-tools/providers
+---
+
 # LLM integration checklist
 
 - [ ] Existing client reused or creation approved

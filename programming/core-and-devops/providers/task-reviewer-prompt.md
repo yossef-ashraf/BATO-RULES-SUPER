@@ -1,3 +1,10 @@
+---
+name: task-reviewer-prompt
+description: Reference/checklist/template: Task Reviewer Prompt Template. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/core-and-devops/providers
+---
+
 # Task Reviewer Prompt Template
 
 Use this template when dispatching a task reviewer subagent. The reviewer

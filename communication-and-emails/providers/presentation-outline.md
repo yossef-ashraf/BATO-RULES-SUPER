@@ -1,3 +1,10 @@
+---
+name: presentation-outline
+description: Reference/checklist/template: Executive & Technical Presentation Outline. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: communication-and-emails/providers
+---
+
 # Executive & Technical Presentation Outline
 
 - **Audience & Context:** [Who is in the room and what they care about]

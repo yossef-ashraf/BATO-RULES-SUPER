@@ -1,3 +1,10 @@
+---
+name: contact-us
+description: Validated contact/support inquiry form. Use for contact and help pages.
+type: component
+category: programming/frontend/components/contact-us
+---
+
 
 // --- Component ---
 "use client";

@@ -1,3 +1,10 @@
+---
+name: input-modal
+description: Accessible dialog modal with input field. Use for rename, create and quick-input prompts.
+type: component
+category: programming/frontend/components/input-modal
+---
+
 
 // --- Component ---
 'use client';

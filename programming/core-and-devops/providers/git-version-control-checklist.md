@@ -1,3 +1,10 @@
+---
+name: git-version-control-checklist
+description: Reference/checklist/template: Git & Release Hygiene Checklist. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/core-and-devops/providers
+---
+
 # Git & Release Hygiene Checklist
 
 - [ ] **Diff & Status Inspected:** `git status` and `git diff` reviewed line-by-line before staging.

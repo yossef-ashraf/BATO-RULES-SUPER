@@ -1,3 +1,10 @@
+---
+name: gradient-stop
+description: Gradient shimmer text/background effect. Use for animated headings and loading highlights.
+type: component
+category: programming/frontend/components/gradient-stop
+---
+
 You are given a task to integrate an existing React component in the codebase
 
 The codebase should support:

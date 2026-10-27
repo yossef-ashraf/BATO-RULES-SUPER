@@ -40,4 +40,4 @@ ER notes + table definitions + index list + migration plan + open questions.
 
 - Read `../providers/DATABASE-DESIGN-TEMPLATE.md` and fill it. Do not skip the checklist.
 
-- Domain/ER voice: `skills-data-modeling.md`
+- Domain/ER voice: `data-modeling.md`

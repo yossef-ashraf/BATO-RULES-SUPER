@@ -1,3 +1,10 @@
+---
+name: typography-scale
+description: Reference/checklist/template: Typography Scale & Semantic Role Mapping. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: design/providers
+---
+
 # Typography Scale & Semantic Role Mapping
 
 | Semantic Role | Figma Style | CSS / Token Name | Size / Line-Height | Weight | Max Measure & RTL Notes |

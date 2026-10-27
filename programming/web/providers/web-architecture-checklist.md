@@ -1,3 +1,10 @@
+---
+name: web-architecture-checklist
+description: Reference/checklist/template: Web Architecture Checklist. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/web/providers
+---
+
 # Web Architecture Checklist
 
 - [ ] Chosen rendering mode (SSR vs SSG vs ISR) justified by latency and personalization needs

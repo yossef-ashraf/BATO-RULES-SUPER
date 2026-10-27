@@ -1,3 +1,10 @@
+---
+name: seo-geo-audit-template
+description: Reference/checklist/template: Technical SEO & GEO Audit — {{target}}. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/web/providers
+---
+
 # Technical SEO & GEO Audit — {{target}}
 
 > Canonical report skeleton. `scripts/report.mjs` fills this automatically; the

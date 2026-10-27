@@ -1,3 +1,10 @@
+---
+name: visual-design
+description: Reference/checklist/template: Visual Design Guidelines. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/mobile/providers/references
+---
+
 # Visual Design Guidelines
 
 Detailed specifications for colors, typography, spacing, elevation, and shapes in Material Design 3.

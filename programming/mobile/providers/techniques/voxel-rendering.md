@@ -1,3 +1,10 @@
+---
+name: voxel-rendering
+description: Reference/checklist/template: Voxel Rendering Skill. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/mobile/providers/techniques
+---
+
 ## WebGL2 Adaptation Requirements
 
 The code templates in this document use ShaderToy GLSL style. When generating standalone HTML pages, you must adapt for WebGL2:

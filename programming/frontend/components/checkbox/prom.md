@@ -1,3 +1,10 @@
+---
+name: checkbox
+description: Accessible Radix checkbox with checked/indeterminate states and animated strikethrough label. Use for todo items and form consent fields.
+type: component
+category: programming/frontend/components/checkbox
+---
+
 You are given a task to integrate an existing React component in the codebase
 
 The codebase should support:

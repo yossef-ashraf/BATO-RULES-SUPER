@@ -1,3 +1,10 @@
+---
+name: codebase
+description: Code block viewer with syntax display. Use for docs, snippets and repository code previews.
+type: component
+category: programming/frontend/components/codebase
+---
+
 
 You are given a task to integrate an existing React component in the codebase
 

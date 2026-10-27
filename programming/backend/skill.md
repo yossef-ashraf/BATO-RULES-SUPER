@@ -35,11 +35,11 @@ Never run `git push` or open a PR on your own initiative. Ask directly, get an e
 | Backend Development | `skills/backend-development.md` | Global server engineering, boundaries, authz, logging |
 | API Development | `skills/api-development.md` | REST, versioning, rate limiting, idempotency keys, error schemas |
 | Database Design | `skills/database-design.md` | Normalization, indexing, ACID transactions, migrations |
-| Ticket & Bug Analysis | `skills/skills-analysis.md` | Pre-flight check, file list bounding, scoping, reproducing bugs |
-| Coding Standards | `skills/skills-coding.md` | Layered architecture, enums, performance, recurring mistakes guardrail |
-| Comment Cleanup | `skills/skills-comment-cleanup.md` | Zero comments standard, docblock ordering |
-| Data Modeling & Enums | `skills/skills-data-modeling.md` | Enterprise business schemas, domain terminology, status enums |
-| Code Review | `skills/skills-review.md` | Self-review, PR review report, pre-push scorecard |
+| Ticket & Bug Analysis | `skills/ticket-analysis.md` | Pre-flight check, file list bounding, scoping, reproducing bugs |
+| Coding Standards | `skills/coding-standards.md` | Layered architecture, enums, performance, recurring mistakes guardrail |
+| Comment Cleanup | `skills/comment-cleanup.md` | Zero comments standard, docblock ordering |
+| Data Modeling & Enums | `skills/data-modeling.md` | Enterprise business schemas, domain terminology, status enums |
+| Code Review | `skills/code-review.md` | Self-review, PR review report, pre-push scorecard |
 | Enterprise Data Architect | `skills/enterprise-data-architect.md` | Enterprise schema topology, high-throughput modeling, retention |
 | Indexing Strategy | `skills/indexing-strategy.md` | B-tree, covering indexes, partial indexes, cardinality, EXPLAIN plans |
 | Safe DB Migrations | `skills/safe-database-migrations.md` | Zero-downtime migrations, lock avoidance, rollback safety |

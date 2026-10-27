@@ -1,3 +1,10 @@
+---
+name: atmospheric-scattering
+description: Reference/checklist/template: Atmospheric & Subsurface Scattering — Detailed Reference. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/mobile/providers/techniques
+---
+
 # Atmospheric & Subsurface Scattering — Detailed Reference
 
 This document is a detailed supplement to [SKILL.md](../../skills/shader-dev.md), covering prerequisites, step-by-step explanations, mathematical derivations, variant details, and complete combination code examples.

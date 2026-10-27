@@ -1,3 +1,10 @@
+---
+name: trello-kanban-board
+description: Kanban board with draggable columns and labeled task cards. Use for task pages where status columns can be changed.
+type: component
+category: programming/frontend/components/trello-kanban-board
+---
+
 عاوز دي شكل صفحات التاسكات و اقدر اغير بين الاعمده 
 You are given a task to integrate an existing React component in the codebase
 

@@ -1,3 +1,10 @@
+---
+name: presentation-layout-template
+description: Reference/checklist/template: Presentation (PPTX) Layout & Structure Template. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: documents-and-office/providers
+---
+
 # Presentation (PPTX) Layout & Structure Template
 
 ## Slide Deck Flow (The Executive Standard)

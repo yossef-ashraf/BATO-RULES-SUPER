@@ -1,3 +1,10 @@
+---
+name: engineering
+description: Reference/checklist/template: Engineering Reference. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/mobile/providers/references
+---
+
 # Engineering Reference
 
 Project structure, tooling, builds, releases, and platform integration for Expo / React Native.

@@ -1,3 +1,10 @@
+---
+name: diagrams
+description: Reference/checklist/template: Diagrams. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: ai-and-modern-tools/providers
+---
+
 # Diagrams
 
 A diagram earns its place when it shows the **mechanism**: who talks to whom, in what order, and what state exists at each moment. Decorative boxes don't. Default to ASCII in the terminal. Offer mermaid when the learner wants it outside the terminal, and an HTML lesson page ([html-lesson.md](html-lesson.md)) for big system-design pictures.

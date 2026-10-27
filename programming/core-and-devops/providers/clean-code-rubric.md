@@ -1,3 +1,10 @@
+---
+name: clean-code-rubric
+description: Reference/checklist/template: Clean code rubric. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/core-and-devops/providers
+---
+
 # Clean code rubric
 
 | Check | Pass if |

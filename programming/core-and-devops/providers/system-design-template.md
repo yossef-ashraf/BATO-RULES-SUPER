@@ -1,3 +1,10 @@
+---
+name: system-design-template
+description: Reference/checklist/template: System design template. Load only when a selected skill references it or the task needs this checklist.
+type: provider
+category: programming/core-and-devops/providers
+---
+
 # System design template
 
 ## Requirements

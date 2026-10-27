@@ -1,3 +1,10 @@
+---
+name: todo-card
+description: Todo card with live date/time, toggle items, reset and confetti. Use for single to-do or checklist widgets.
+type: component
+category: programming/frontend/components/todo-card
+---
+
 انا عاوز شكل السينجل to do كده 
 https://21st.dev/?q=to+do&preview=%2F%40rafa-porto%2Fcomponents%2Fto-do-card
 
