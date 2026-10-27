@@ -1,1 +1,0 @@
-git -c core.hooksPath=/dev/null clone --no-checkout -- 'https://github.com/excalidraw/excalidraw' 'excalidraw' && git -C 'excalidraw' -c core.hooksPath=/dev/null checkout --detach 'afa3a653fc5d2b742adcbd5a6063187b056d2419'

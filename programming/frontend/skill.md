@@ -51,10 +51,6 @@ Located in `components/`:
 - `contact-us` — Validated contact and support inquiry interface.
 - `input-modal` — Accessible command/input dialog modal.
 - `otp-verification` — One-time password (OTP) verification input flow.
-- `notesnook` — Notesnook open-source encrypted notes application template.
-- `geogebra` — GeoGebra interactive mathematics & geometry browser workspace.
-- `freshrss` — FreshRSS self-hosted RSS reader web interface.
-- `excalidraw-visual-whiteboard` — Excalidraw collaborative visual whiteboard suite.
 
 ## Providers & Checklists
 
