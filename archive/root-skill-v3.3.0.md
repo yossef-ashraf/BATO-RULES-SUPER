@@ -91,12 +91,12 @@ Detail: `programming/core-and-devops/skills/git-version-control.md`.
 | Authentication, JWT & RBAC/ABAC | `authentication-authorization` | `programming/backend/skills/authentication-authorization.md` |
 | Background Jobs, Queues & Retries | `background-jobs-queues` | `programming/backend/skills/background-jobs-queues.md` |
 | Caching Strategies & Stampede Protection | `caching-strategies` | `programming/backend/skills/caching-strategies.md` |
-| Ticket & Bug Analysis | `SKILLS-analysis` | `programming/backend/skills/skills-analysis.md` |
-| Laravel / PHP Coding Standards | `SKILLS-coding` | `programming/backend/skills/skills-coding.md` |
-| Comment Cleanup | `SKILLS-comment-cleanup` | `programming/backend/skills/skills-comment-cleanup.md` |
-| Enterprise Data Modeling & Architecture | `SKILLS-data-modeling` | `programming/backend/skills/skills-data-modeling.md` |
+| Ticket & Bug Analysis | `SKILLS-analysis` | `programming/backend/skills/ticket-analysis.md` |
+| Laravel / PHP Coding Standards | `SKILLS-coding` | `programming/backend/skills/coding-standards.md` |
+| Comment Cleanup | `SKILLS-comment-cleanup` | `programming/backend/skills/comment-cleanup.md` |
+| Enterprise Data Modeling & Architecture | `SKILLS-data-modeling` | `programming/backend/skills/data-modeling.md` |
 | Enterprise Data Architect Standards | `enterprise-data-architect` | `programming/backend/skills/enterprise-data-architect.md` |
-| Code Review (Self, PR, Pre-push) | `SKILLS-review` | `programming/backend/skills/skills-review.md` |
+| Code Review (Self, PR, Pre-push) | `SKILLS-review` | `programming/backend/skills/code-review.md` |
 
 
 Review & Security templates: `programming/backend/providers/REVIEW-*.md`.
@@ -232,7 +232,7 @@ Core checklists, System Guide & Common Bugs Prevention: `programming/core-and-de
 | Splitting to Tickets | `to-tickets` | `communication-and-emails/skills/to-tickets.md` |
 | Automated Changelog Generator | `changelog-generator` | `communication-and-emails/skills/changelog-generator.md` |
 | Internal & Incident Comms | `internal-comms` | `communication-and-emails/skills/internal-comms.md` |
-| Engineering Update Email | `SKILLS-tech-communication` | `communication-and-emails/skills/skills-tech-communication.md` |
+| Engineering Update Email | `SKILLS-tech-communication` | `communication-and-emails/skills/technical-communication.md` |
 | Executive Tech Email Standards | `executive-tech-email` | `communication-and-emails/skills/executive-tech-email.md` |
 | Professional Email Writing | `professional-email-writing` | `communication-and-emails/skills/professional-email-writing.md` |
 | Business Communication | `business-communication` | `communication-and-emails/skills/business-communication.md` |
@@ -287,7 +287,7 @@ Design tools & scripts: `design/scripts/contrast.py` & `design/scripts/contrast.
 | AI Automation | `ai-automation` | `ai-and-modern-tools/skills/ai-automation.md` |
 | LLM Integration | `llm-integration` | `ai-and-modern-tools/skills/llm-integration.md` |
 | Workflow Automation | `workflow-automation` | `ai-and-modern-tools/skills/workflow-automation.md` |
-| Delegate to a Named CLI | `SKILLS-delegate` | `ai-and-modern-tools/skills/skills-delegate.md` |
+| Delegate to a Named CLI | `SKILLS-delegate` | `ai-and-modern-tools/skills/task-delegation.md` |
 
 ### 10. professional-skills (`professional-skills/`)
 

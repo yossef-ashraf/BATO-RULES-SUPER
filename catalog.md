@@ -4,7 +4,10 @@ Complete inventory of all governance indexes, skills, providers, and UI componen
 
 ## Root Entry Points
 
+- [`AGENTS.md`](AGENTS.md) — Universal AI Agent Fast Router & Direct Intent Matrix
 - [`skill.md`](skill.md) — Primary AI Gateway & Router
+- [`CLAUDE.md`](CLAUDE.md) — Claude Code Autonomous Operating Instructions
+- [`.cursorrules`](.cursorrules) — Cursor AI Automated Workspace Governance
 - [`core-rules.md`](core-rules.md) — Shared Mandatory Engineering Rules
 - [`cheatsheet.md`](cheatsheet.md) — Quick CLI & Architecture Reference
 - [`scripts/bato-lint.mjs`](scripts/bato-lint.mjs) — Automated Architecture Linter (Laravel / Flutter / Clean Code)
@@ -34,7 +37,7 @@ Complete inventory of all governance indexes, skills, providers, and UI componen
 - [`ai-and-modern-tools/skills/quiz.md`](ai-and-modern-tools/skills/quiz.md)
 - [`ai-and-modern-tools/skills/resources.md`](ai-and-modern-tools/skills/resources.md)
 - [`ai-and-modern-tools/skills/skill-creator.md`](ai-and-modern-tools/skills/skill-creator.md)
-- [`ai-and-modern-tools/skills/skills-delegate.md`](ai-and-modern-tools/skills/skills-delegate.md)
+- [`ai-and-modern-tools/skills/task-delegation.md`](ai-and-modern-tools/skills/task-delegation.md)
 - [`ai-and-modern-tools/skills/workflow-automation.md`](ai-and-modern-tools/skills/workflow-automation.md)
 
 ### Providers & Checklists (20)
@@ -75,7 +78,7 @@ Complete inventory of all governance indexes, skills, providers, and UI componen
 - [`communication-and-emails/skills/presentation-skills.md`](communication-and-emails/skills/presentation-skills.md)
 - [`communication-and-emails/skills/professional-email-writing.md`](communication-and-emails/skills/professional-email-writing.md)
 - [`communication-and-emails/skills/requirements-gathering.md`](communication-and-emails/skills/requirements-gathering.md)
-- [`communication-and-emails/skills/skills-tech-communication.md`](communication-and-emails/skills/skills-tech-communication.md)
+- [`communication-and-emails/skills/technical-communication.md`](communication-and-emails/skills/technical-communication.md)
 - [`communication-and-emails/skills/technical-writing.md`](communication-and-emails/skills/technical-writing.md)
 - [`communication-and-emails/skills/to-spec.md`](communication-and-emails/skills/to-spec.md)
 - [`communication-and-emails/skills/to-tickets.md`](communication-and-emails/skills/to-tickets.md)
@@ -219,11 +222,11 @@ Complete inventory of all governance indexes, skills, providers, and UI componen
 - [`programming/backend/skills/rest-api-design.md`](programming/backend/skills/rest-api-design.md)
 - [`programming/backend/skills/safe-database-migrations.md`](programming/backend/skills/safe-database-migrations.md)
 - [`programming/backend/skills/schema-design-normalization.md`](programming/backend/skills/schema-design-normalization.md)
-- [`programming/backend/skills/skills-analysis.md`](programming/backend/skills/skills-analysis.md)
-- [`programming/backend/skills/skills-coding.md`](programming/backend/skills/skills-coding.md)
-- [`programming/backend/skills/skills-comment-cleanup.md`](programming/backend/skills/skills-comment-cleanup.md)
-- [`programming/backend/skills/skills-data-modeling.md`](programming/backend/skills/skills-data-modeling.md)
-- [`programming/backend/skills/skills-review.md`](programming/backend/skills/skills-review.md)
+- [`programming/backend/skills/ticket-analysis.md`](programming/backend/skills/ticket-analysis.md)
+- [`programming/backend/skills/coding-standards.md`](programming/backend/skills/coding-standards.md)
+- [`programming/backend/skills/comment-cleanup.md`](programming/backend/skills/comment-cleanup.md)
+- [`programming/backend/skills/data-modeling.md`](programming/backend/skills/data-modeling.md)
+- [`programming/backend/skills/code-review.md`](programming/backend/skills/code-review.md)
 - [`programming/backend/skills/sql-query-optimization.md`](programming/backend/skills/sql-query-optimization.md)
 - [`programming/backend/skills/transactions-and-concurrency.md`](programming/backend/skills/transactions-and-concurrency.md)
 

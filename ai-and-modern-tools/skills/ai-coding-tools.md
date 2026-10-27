@@ -38,4 +38,4 @@ Tool + mode + skills to load + verification plan.
 
 - Read `../providers/AI-CODING-TOOLS-MATRIX.md` and fill it. Do not skip the checklist.
 
-- `skills-delegate.md` for headless CLI dispatch
+- `task-delegation.md` for headless CLI dispatch

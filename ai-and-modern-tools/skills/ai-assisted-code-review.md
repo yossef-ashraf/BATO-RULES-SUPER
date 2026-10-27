@@ -38,4 +38,4 @@ The stack’s review report, plus an AI-specific self-audit (what might be a fal
 
 - Read `../providers/AI-REVIEW-SELF-AUDIT.md` and fill it. Do not skip the checklist.
 
-- `../../programming/skills/skills-review.md`, `../../programming/skills/nextjs-pr-review.md`
+- `../../programming/skills/code-review.md`, `../../programming/skills/nextjs-pr-review.md`

@@ -40,5 +40,5 @@ Working change inside existing layers, with validation, error handling, and a sh
 
 - Read `../providers/BACKEND-DEVELOPMENT-CHECKLIST.md` and fill it. Do not skip the checklist.
 
-- Laravel detail: `skills-coding.md`
-- Review: `skills-review.md`
+- Laravel detail: `coding-standards.md`
+- Review: `code-review.md`
