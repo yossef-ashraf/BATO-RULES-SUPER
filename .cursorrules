@@ -1,4 +1,4 @@
 # BATO Rules Super — Cursor
 
-Follow AGENTS.md. Route every task through a command in commands/ (`/bato` lists them) and read commands/md.md first so you warn the user before repeating a known mistake.
+Follow AGENTS.md. Route every task through a command in commands/ (`/bato` lists them) and read commands/bato-md.md first so you warn the user before repeating a known mistake.
 Never push or open a PR without two explicit confirmations from the user.

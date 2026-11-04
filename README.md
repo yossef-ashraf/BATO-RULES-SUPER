@@ -12,8 +12,8 @@ Engineering skills and rules for AI coding agents (Claude Code, Codex, Cursor, C
    node scripts/sync-to-ide.mjs /path/to/your/project
    ```
 2. **Open your agent in that project and type** `/bato`. It lists every command.
-3. **Work through a command**, for example `/backend add pagination to the users API`.
-4. **Before you commit, type** `/md`. It checks your changes against the known mistakes.
+3. **Work through a command**, for example `/bato-backend add pagination to the users API`.
+4. **Before you commit, type** `/bato-md`. It checks your changes against the known mistakes.
 
 ## How to run a skill
 
@@ -21,49 +21,49 @@ There are three ways to run a skill, and they all end up reading the same files:
 
 | Way | Example | When |
 |---|---|---|
-| **Slash command** | `/backend add a refund endpoint` | Your tool supports custom commands (Claude Code, Cursor, Windsurf, Copilot prompts, Gemini CLI, Codex). |
-| **Say the command name** | `use BATO backend: add a refund endpoint` | Your tool has no slash commands, or you are in a chat window. |
+| **Slash command** | `/bato-backend add a refund endpoint` | Your tool supports custom commands (Claude Code, Cursor, Windsurf, Copilot prompts, Gemini CLI, Codex). |
+| **Say the command name** | `use bato-backend: add a refund endpoint` | Your tool has no slash commands, or you are in a chat window. |
 | **Name the file** | `read .bato/programming/backend/skills/safe-database-migrations.md and add the column` | You already know the exact skill. |
 
 What happens when you run a command:
 
-1. The agent reads [`commands/md.md`](commands/md.md) (the traps list) and warns you with **`⚠️ BATO /md: #N`** before it breaks a rule.
+1. The agent reads [`commands/bato-md.md`](commands/bato-md.md) (the traps list) and warns you with **`⚠️ /bato-md: #N`** before it breaks a rule.
 2. It picks only the rows that match your task from the command's table and reads those skill files.
 3. It runs the checks those skills ask for before it says "done".
 
-If you run a command with no text after it (e.g. just `/backend`), the agent shows the command's table and asks what you want.
+If you run a command with no text after it (e.g. just `/bato-backend`), the agent shows the command's table and asks what you want.
 
 ## The two special commands
 
 ### `/bato` — help and auto-route
 
 - `/bato` on its own lists all commands.
-- `/bato <task>` picks the right command(s) for you. Example: `/bato the checkout page is slow and the SQL is heavy` loads `/frontend` and `/backend`.
+- `/bato <task>` picks the right command(s) for you. Example: `/bato the checkout page is slow and the SQL is heavy` loads `/bato-frontend` and `/bato-backend`.
 - If nothing matches, it searches [`catalog.md`](catalog.md) and tells you which file it used.
 
-### `/md` — warnings (mistakes we keep making)
+### `/bato-md` — warnings (mistakes we keep making)
 
-[`commands/md.md`](commands/md.md) holds 38 traps, grouped as **All tasks**, **Backend**, **Database**, **Frontend**, **Mobile** and **Security**.
+[`commands/bato-md.md`](commands/bato-md.md) holds 38 traps, grouped as **All tasks**, **Backend**, **Database**, **Frontend**, **Mobile** and **Security**.
 
 ```text
-/md                          → check the current git diff + the plan in this chat
-/md plan: add wallet top-up  → check a plan before any code is written
-/md app/Services/Order.php   → check one file or folder
+/bato-md                          → check the current git diff + the plan in this chat
+/bato-md plan: add wallet top-up  → check a plan before any code is written
+/bato-md app/Services/Order.php   → check one file or folder
 ```
 
-The output is a table (`# | Trap | ❌ violated / ⚠️ at risk | Where | Fix`), then the first thing to fix and the command that verifies it. `/md` warns but does not fix anything unless you ask.
-**Add your own repeated mistakes** to the *My personal traps* table at the bottom of the file. `/md` checks them on every run.
+The output is a table (`# | Trap | ❌ violated / ⚠️ at risk | Where | Fix`), then the first thing to fix and the command that verifies it. `/bato-md` warns but does not fix anything unless you ask.
+**Add your own repeated mistakes** to the *My personal traps* table at the bottom of the file. `/bato-md` checks them on every run.
 
 ## Commands — what each one does and how to run it
 
-### `/backend`
+### `/bato-backend`
 
 Laravel/PHP backends: APIs, auth, database design, migrations, SQL performance, transactions, queues, caching, webhooks, multi-tenancy and money.
 
 **Run:**
 
 ```text
-/backend add a refund endpoint to the orders API
+/bato-backend add a refund endpoint to the orders API
 ```
 
 | You want | Skill it loads |
@@ -85,19 +85,19 @@ Laravel/PHP backends: APIs, auth, database design, migrations, SQL performance, 
 | Clean up comments | [`programming/backend/skills/comment-cleanup.md`](programming/backend/skills/comment-cleanup.md) |
 | Anything else backend | [`programming/backend/skill.md`](programming/backend/skill.md) |
 
-### `/frontend`
+### `/bato-frontend`
 
 React frontends: component architecture, state, responsive CSS, performance, accessibility, polish and browser tests.
 
 **Run:**
 
 ```text
-/frontend the dashboard re-renders on every keystroke, fix it
+/bato-frontend the dashboard re-renders on every keystroke, fix it
 ```
 
 | You want | Skill it loads |
 |---|---|
-| Ready-made UI component or 21st.dev | [`21st-dev/SKILL.md`](21st-dev/SKILL.md) (or use /ui) |
+| Ready-made UI component or 21st.dev | [`21st-dev/SKILL.md`](21st-dev/SKILL.md) (or use /bato-ui) |
 | Component architecture, data flow | [`programming/frontend/skills/frontend-development.md`](programming/frontend/skills/frontend-development.md) + [`programming/frontend/skills/react-component-patterns.md`](programming/frontend/skills/react-component-patterns.md) |
 | Clean frontend code, custom hooks | [`programming/frontend/skills/clean-code-frontend.md`](programming/frontend/skills/clean-code-frontend.md) |
 | State: Zustand, Redux, React Query | [`programming/frontend/skills/frontend-state-management.md`](programming/frontend/skills/frontend-state-management.md) |
@@ -110,14 +110,14 @@ React frontends: component architecture, state, responsive CSS, performance, acc
 | Multi-file React/Tailwind artifact | [`programming/frontend/skills/web-artifacts-builder.md`](programming/frontend/skills/web-artifacts-builder.md) |
 | Anything else frontend | [`programming/frontend/skill.md`](programming/frontend/skill.md) |
 
-### `/ui`
+### `/bato-ui`
 
 Get a UI component: pick one of the 20 saved 21st.dev components, search/install from the live 21st.dev catalog, or generate a new one.
 
 **Run:**
 
 ```text
-/ui I need an OTP verification screen
+/bato-ui I need an OTP verification screen
 ```
 
 | You want | Skill it loads |
@@ -130,14 +130,14 @@ Get a UI component: pick one of the 20 saved 21st.dev components, search/install
 | Review existing UI | [`21st-dev/skills/21st-ui-review/SKILL.md`](21st-dev/skills/21st-ui-review/SKILL.md) |
 | Publish a component / theme | [`21st-dev/skills/21st-registry/SKILL.md`](21st-dev/skills/21st-registry/SKILL.md) + [`21st-dev/skills/21st-design-sync/SKILL.md`](21st-dev/skills/21st-design-sync/SKILL.md) |
 
-### `/mobile`
+### `/bato-mobile`
 
 Flutter apps (BLoC/Cubit, clean code, API pipeline, navigation, offline sync) plus native iOS/Android and React Native.
 
 **Run:**
 
 ```text
-/mobile build the login feature with BLoC
+/bato-mobile build the login feature with BLoC
 ```
 
 | You want | Skill it loads |
@@ -156,14 +156,14 @@ Flutter apps (BLoC/Cubit, clean code, API pipeline, navigation, offline sync) pl
 | Review after finishing a feature | [`programming/mobile/skills/post-feature-review.md`](programming/mobile/skills/post-feature-review.md) |
 | Anything else mobile | [`programming/mobile/skill.md`](programming/mobile/skill.md) |
 
-### `/web`
+### `/bato-web`
 
 Fullstack web: Next.js, rendering/caching, SEO and AI-crawler (GEO) audits, headless CMS, WordPress and WooCommerce.
 
 **Run:**
 
 ```text
-/web audit the SEO of the marketing site
+/bato-web audit the SEO of the marketing site
 ```
 
 | You want | Skill it loads |
@@ -176,14 +176,14 @@ Fullstack web: Next.js, rendering/caching, SEO and AI-crawler (GEO) audits, head
 | WooCommerce | [`programming/review-and-security/skills/woo-guard/SKILL.md`](programming/review-and-security/skills/woo-guard/SKILL.md) |
 | Anything else web | [`programming/web/skill.md`](programming/web/skill.md) |
 
-### `/design`
+### `/bato-design`
 
 UI/UX design work: doctrine, critique, design systems and tokens, atomic components, color and typography, wireframes, Figma, brand.
 
 **Run:**
 
 ```text
-/design create a color palette and tokens for the app
+/bato-design create a color palette and tokens for the app
 ```
 
 | You want | Skill it loads |
@@ -199,14 +199,14 @@ UI/UX design work: doctrine, critique, design systems and tokens, atomic compone
 | Arabic / RTL | [`design/skills/rtl-arabic.md`](design/skills/rtl-arabic.md) |
 | Anything else design | [`design/skill.md`](design/skill.md) |
 
-### `/arch`
+### `/bato-arch`
 
 Architecture and system design: boundaries, layering, scaling, monolith vs microservices, patterns, ADRs, and Archify HTML diagrams.
 
 **Run:**
 
 ```text
-/arch draw the architecture of the payment flow
+/bato-arch draw the architecture of the payment flow
 ```
 
 | You want | Skill it loads |
@@ -219,14 +219,14 @@ Architecture and system design: boundaries, layering, scaling, monolith vs micro
 | Record a decision (ADR) | [`programming/core-and-devops/skills/architecture-decision-records.md`](programming/core-and-devops/skills/architecture-decision-records.md) |
 | Worked case studies | [`programming/core-and-devops/references/system-design-solutions/`](programming/core-and-devops/references/system-design-solutions/) |
 
-### `/devops`
+### `/bato-devops`
 
 Engineering process: TDD, systematic debugging, verification before "done", plans, git/worktrees, CI/CD, integration/load/E2E tests, production readiness.
 
 **Run:**
 
 ```text
-/devops this test fails only on CI, find the root cause
+/bato-devops this test fails only on CI, find the root cause
 ```
 
 | You want | Skill it loads |
@@ -242,14 +242,14 @@ Engineering process: TDD, systematic debugging, verification before "done", plan
 | Clean code | [`programming/core-and-devops/skills/clean-code.md`](programming/core-and-devops/skills/clean-code.md) |
 | Anything else | [`programming/core-and-devops/skill.md`](programming/core-and-devops/skill.md) |
 
-### `/review`
+### `/bato-review`
 
 Review code after it is written: clean-code / test / docs guards, two-model debate PR review, PR babysitting until merge, Laravel and Next.js review.
 
 **Run:**
 
 ```text
-/review run the guards on my last change
+/bato-review run the guards on my last change
 ```
 
 | You want | Skill it loads |
@@ -265,14 +265,14 @@ Review code after it is written: clean-code / test / docs guards, two-model deba
 | Receiving review comments | [`programming/core-and-devops/skills/receiving-code-review.md`](programming/core-and-devops/skills/receiving-code-review.md) |
 | Everything in this area | [`programming/review-and-security/skill.md`](programming/review-and-security/skill.md) |
 
-### `/security`
+### `/bato-security`
 
 Security: full codebase audit (Cloudflare method), injection checks, backend/Next.js security review, auth and permissions, WordPress/WooCommerce.
 
 **Run:**
 
 ```text
-/security audit this repo
+/bato-security audit this repo
 ```
 
 | You want | Skill it loads |
@@ -284,14 +284,14 @@ Security: full codebase audit (Cloudflare method), injection checks, backend/Nex
 | Next.js security | [`programming/web/references/review-nextjs-security.md`](programming/web/references/review-nextjs-security.md) |
 | WordPress / WooCommerce security | [`programming/review-and-security/skills/wp-guard/SKILL.md`](programming/review-and-security/skills/wp-guard/SKILL.md) + [`programming/review-and-security/skills/woo-guard/SKILL.md`](programming/review-and-security/skills/woo-guard/SKILL.md) |
 
-### `/delegate`
+### `/bato-delegate`
 
 Hand implementation to another AI CLI (Codex, Claude Code, Cursor, Aider, OpenCode, Copilot, ...), then review its diff yourself.
 
 **Run:**
 
 ```text
-/delegate have Codex write the tests for services/billing
+/bato-delegate have Codex write the tests for services/billing
 ```
 
 | You want | Skill it loads |
@@ -300,14 +300,14 @@ Hand implementation to another AI CLI (Codex, Claude Code, Cursor, Aider, OpenCo
 | Codex / Claude Code / Cursor / Aider / OpenCode / Antigravity / Copilot / ... | `ai-and-modern-tools/skills/delegate/<cli>-delegate/SKILL.md` (list in ai-and-modern-tools/skills/delegate/README.md) |
 | Split work across parallel subagents | [`programming/core-and-devops/skills/subagent-driven-development.md`](programming/core-and-devops/skills/subagent-driven-development.md) |
 
-### `/office`
+### `/bato-office`
 
 Create or edit Word, Excel, PowerPoint and PDF files; organize invoices and files.
 
 **Run:**
 
 ```text
-/office turn this report into a PowerPoint deck
+/bato-office turn this report into a PowerPoint deck
 ```
 
 | You want | Skill it loads |
@@ -318,14 +318,14 @@ Create or edit Word, Excel, PowerPoint and PDF files; organize invoices and file
 | PDF | [`documents-and-office/skills/pdf.md`](documents-and-office/skills/pdf.md) |
 | Invoices / file organizing | [`documents-and-office/skills/invoice-organizer.md`](documents-and-office/skills/invoice-organizer.md) + [`documents-and-office/skills/file-organizer.md`](documents-and-office/skills/file-organizer.md) |
 
-### `/comms`
+### `/bato-comms`
 
 Specs, tickets, "grill me" interviews, executive/incident emails, client emails, technical writing and changelogs.
 
 **Run:**
 
 ```text
-/comms write a spec for the notifications feature
+/bato-comms write a spec for the notifications feature
 ```
 
 | You want | Skill it loads |
@@ -338,14 +338,14 @@ Specs, tickets, "grill me" interviews, executive/incident emails, client emails,
 | Docs, technical writing, changelog | [`communication-and-emails/skills/technical-writing.md`](communication-and-emails/skills/technical-writing.md) + [`communication-and-emails/skills/changelog-generator.md`](communication-and-emails/skills/changelog-generator.md) |
 | Anything else | [`communication-and-emails/skill.md`](communication-and-emails/skill.md) |
 
-### `/ai`
+### `/bato-ai`
 
 AI tooling: prompt engineering, LLM integration, MCP servers, creating skills, automation, mentoring/quizzes, explaining a diff.
 
 **Run:**
 
 ```text
-/ai build an MCP server for our Jira
+/bato-ai build an MCP server for our Jira
 ```
 
 | You want | Skill it loads |
@@ -359,14 +359,14 @@ AI tooling: prompt engineering, LLM integration, MCP servers, creating skills, a
 | Explain a diff | [`ai-and-modern-tools/skills/explain-the-diff.md`](ai-and-modern-tools/skills/explain-the-diff.md) |
 | Anything else | [`ai-and-modern-tools/skill.md`](ai-and-modern-tools/skill.md) |
 
-### `/pro`
+### `/bato-pro`
 
 Professional skills: project planning, time management, decisions, problem solving, leadership, teamwork, tailored CV.
 
 **Run:**
 
 ```text
-/pro help me plan this project in two-week milestones
+/bato-pro help me plan this project in two-week milestones
 ```
 
 | You want | Skill it loads |
@@ -381,61 +381,61 @@ Professional skills: project planning, time management, decisions, problem solvi
 
 These packs are copied unchanged from upstream. Most of them need nothing installed. Some ship scripts, and those need the tools listed below.
 
-### 21st.dev (`/ui`) — [`21st-dev/SKILL.md`](21st-dev/SKILL.md)
+### 21st.dev (`/bato-ui`) — [`21st-dev/SKILL.md`](21st-dev/SKILL.md)
 
 | Skill | What it does | Run it like | Needs |
 |---|---|---|---|
-| Saved components (`21st-dev/components/<name>/`) | 20 ready React/shadcn components. Each one has `prompt.md` (code + integration steps) and `preview.png`. | `/ui add the kanban board component to the projects page` | A shadcn + Tailwind + TypeScript project |
-| [`21st-cli-use`](21st-dev/skills/21st-cli-use/SKILL.md) | Search, install and pull code from the 21st.dev catalog | `/ui search 21st for a pricing table and install the best one` | `npx @21st-dev/cli` |
-| [`21st-ai`](21st-dev/skills/21st-ai/SKILL.md) | Generate a new component with 21st AI | `/ui generate a glassmorphism login card with 21st AI` | 21st account with AI credits |
-| [`21st-ui-build`](21st-dev/skills/21st-ui-build/SKILL.md) | Build a full page/section in your project using 21st parts | `/ui build the landing page hero + features + pricing` | 21st CLI |
-| [`21st-ui-explore`](21st-dev/skills/21st-ui-explore/SKILL.md) | Show several design directions before building | `/ui show me 3 directions for the dashboard` | 21st CLI |
-| [`21st-ui-review`](21st-dev/skills/21st-ui-review/SKILL.md) | Review existing UI and suggest fixes | `/ui review the settings page` | — |
-| [`21st-registry`](21st-dev/skills/21st-registry/SKILL.md) | Publish your component/theme/template to 21st | `/ui publish our Button to 21st` | 21st API key (`API_KEY_21ST`) |
-| [`21st-design-sync`](21st-dev/skills/21st-design-sync/SKILL.md) | Sync your design tokens/theme with 21st | `/ui publish our theme to 21st` | 21st API key |
+| Saved components (`21st-dev/components/<name>/`) | 20 ready React/shadcn components. Each one has `prompt.md` (code + integration steps) and `preview.png`. | `/bato-ui add the kanban board component to the projects page` | A shadcn + Tailwind + TypeScript project |
+| [`21st-cli-use`](21st-dev/skills/21st-cli-use/SKILL.md) | Search, install and pull code from the 21st.dev catalog | `/bato-ui search 21st for a pricing table and install the best one` | `npx @21st-dev/cli` |
+| [`21st-ai`](21st-dev/skills/21st-ai/SKILL.md) | Generate a new component with 21st AI | `/bato-ui generate a glassmorphism login card with 21st AI` | 21st account with AI credits |
+| [`21st-ui-build`](21st-dev/skills/21st-ui-build/SKILL.md) | Build a full page/section in your project using 21st parts | `/bato-ui build the landing page hero + features + pricing` | 21st CLI |
+| [`21st-ui-explore`](21st-dev/skills/21st-ui-explore/SKILL.md) | Show several design directions before building | `/bato-ui show me 3 directions for the dashboard` | 21st CLI |
+| [`21st-ui-review`](21st-dev/skills/21st-ui-review/SKILL.md) | Review existing UI and suggest fixes | `/bato-ui review the settings page` | — |
+| [`21st-registry`](21st-dev/skills/21st-registry/SKILL.md) | Publish your component/theme/template to 21st | `/bato-ui publish our Button to 21st` | 21st API key (`API_KEY_21ST`) |
+| [`21st-design-sync`](21st-dev/skills/21st-design-sync/SKILL.md) | Sync your design tokens/theme with 21st | `/bato-ui publish our theme to 21st` | 21st API key |
 
-### Archify (`/arch`) — [`programming/core-and-devops/skills/archify/SKILL.md`](programming/core-and-devops/skills/archify/SKILL.md)
+### Archify (`/bato-arch`) — [`programming/core-and-devops/skills/archify/SKILL.md`](programming/core-and-devops/skills/archify/SKILL.md)
 
 Draws architecture, workflow, sequence, data-flow, lifecycle/state, ERD, class, tree, timeline and waterfall diagrams as a standalone interactive HTML file. It checks the diagram before delivering it.
-**Run:** `/arch draw a sequence diagram of the login flow from the code`. **Needs:** Node.js (it runs `node bin/archify.mjs` from the skill folder). Output goes to `.archify/<type>-<slug>-<time>/`.
+**Run:** `/bato-arch draw a sequence diagram of the login flow from the code`. **Needs:** Node.js (it runs `node bin/archify.mjs` from the skill folder). Output goes to `.archify/<type>-<slug>-<time>/`.
 
-### Delegate pack (`/delegate`) — [`ai-and-modern-tools/skills/delegate/`](ai-and-modern-tools/skills/delegate/README.md)
+### Delegate pack (`/bato-delegate`) — [`ai-and-modern-tools/skills/delegate/`](ai-and-modern-tools/skills/delegate/README.md)
 
 Your agent stays the orchestrator. Another CLI writes the code, and your agent reviews the diff and commits.
 
-1. Run once: `/delegate set up my fleet`. This loads [`delegate-setup`](ai-and-modern-tools/skills/delegate/delegate-setup/SKILL.md), which finds the CLIs you have installed and suggests lanes such as `feature`, `tests` and `ui`. It writes the config only after you approve.
-2. Then: `/delegate have Codex implement the refactor in services/billing` (or `--lane tests`).
+1. Run once: `/bato-delegate set up my fleet`. This loads [`delegate-setup`](ai-and-modern-tools/skills/delegate/delegate-setup/SKILL.md), which finds the CLIs you have installed and suggests lanes such as `feature`, `tests` and `ui`. It writes the config only after you approve.
+2. Then: `/bato-delegate have Codex implement the refactor in services/billing` (or `--lane tests`).
 
 One skill per CLI: `agy`, `aider`, `claude`, `cline`, `codex` (+ `codex-background`), `commandcode`, `copilot`, `cursor`, `grok`, `kimi`, `muse`, `omp`, `opencode`, `pi`, `qoder`, `vibe`, `warp`, `zcode` → `ai-and-modern-tools/skills/delegate/<cli>-delegate/SKILL.md`.
 **Needs:** Node 18+, plus the CLI you delegate to.
 
-### Guards (`/review`) — [`programming/review-and-security/`](programming/review-and-security/skill.md)
+### Guards (`/bato-review`) — [`programming/review-and-security/`](programming/review-and-security/skill.md)
 
 Instruction-only checklists. Nothing to install. Run them after writing code.
 
 | Skill | What it checks | Run it like |
 |---|---|---|
-| [`clean-code-guard`](programming/review-and-security/skills/clean-code-guard/SKILL.md) | Clean Code, SOLID, DRY/KISS/YAGNI, common LLM mistakes | `/review run clean-code-guard on my last change` |
-| [`test-guard`](programming/review-and-security/skills/test-guard/SKILL.md) | Test quality (Jest, PHPUnit, pytest, LLM apps) | `/review run test-guard on tests/Feature` |
-| [`docs-guard`](programming/review-and-security/skills/docs-guard/SKILL.md) | README, docstrings, API docs, changelog | `/review run docs-guard on README.md` |
-| [`wp-guard`](programming/review-and-security/skills/wp-guard/SKILL.md) | WordPress plugin/theme/block code | `/web run wp-guard on the plugin` |
-| [`woo-guard`](programming/review-and-security/skills/woo-guard/SKILL.md) | WooCommerce orders, checkout, HPOS, money | `/web run woo-guard on the checkout changes` |
+| [`clean-code-guard`](programming/review-and-security/skills/clean-code-guard/SKILL.md) | Clean Code, SOLID, DRY/KISS/YAGNI, common LLM mistakes | `/bato-review run clean-code-guard on my last change` |
+| [`test-guard`](programming/review-and-security/skills/test-guard/SKILL.md) | Test quality (Jest, PHPUnit, pytest, LLM apps) | `/bato-review run test-guard on tests/Feature` |
+| [`docs-guard`](programming/review-and-security/skills/docs-guard/SKILL.md) | README, docstrings, API docs, changelog | `/bato-review run docs-guard on README.md` |
+| [`wp-guard`](programming/review-and-security/skills/wp-guard/SKILL.md) | WordPress plugin/theme/block code | `/bato-web run wp-guard on the plugin` |
+| [`woo-guard`](programming/review-and-security/skills/woo-guard/SKILL.md) | WooCommerce orders, checkout, HPOS, money | `/bato-web run woo-guard on the checkout changes` |
 
-### PR review (`/review`)
+### PR review (`/bato-review`)
 
 | Skill | What it does | Run it like | Needs |
 |---|---|---|---|
-| [`debate-review`](programming/review-and-security/skills/debate-review/SKILL.md) | Two models review the PR and argue over findings, then post only the agreed ones | `/review debate-review PR #42` | Node 18+, `gh`/`glab`/`az` logged in, the delegate pack |
-| [`babysit-pr`](programming/review-and-security/skills/babysit-pr/SKILL.md) | Reads review threads, fixes, replies and re-checks CI until the PR can be merged | `/review babysit PR #42` | `gh` or `glab` logged in, `jq` |
+| [`debate-review`](programming/review-and-security/skills/debate-review/SKILL.md) | Two models review the PR and argue over findings, then post only the agreed ones | `/bato-review debate-review PR #42` | Node 18+, `gh`/`glab`/`az` logged in, the delegate pack |
+| [`babysit-pr`](programming/review-and-security/skills/babysit-pr/SKILL.md) | Reads review threads, fixes, replies and re-checks CI until the PR can be merged | `/bato-review babysit PR #42` | `gh` or `glab` logged in, `jq` |
 
-### Security audit (`/security`) — [`security-audit`](programming/review-and-security/skills/security-audit/SKILL.md)
+### Security audit (`/bato-security`) — [`security-audit`](programming/review-and-security/skills/security-audit/SKILL.md)
 
-Cloudflare's method: map the code, hunt by attack class, confirm each finding, then write a report. **Run:** `/security audit this repo` or `/security audit only the auth module`. **Needs:** nothing extra.
+Cloudflare's method: map the code, hunt by attack class, confirm each finding, then write a report. **Run:** `/bato-security audit this repo` or `/bato-security audit only the auth module`. **Needs:** nothing extra.
 
-### UI review loop (`/frontend`) — [`ui-review-loop`](programming/frontend/skills/ui-review-loop/SKILL.md)
+### UI review loop (`/bato-frontend`) — [`ui-review-loop`](programming/frontend/skills/ui-review-loop/SKILL.md)
 
 Records the agent testing your UI in a browser (video + DOM timeline + network). You review and annotate the recording on a local page, and the agent fixes from your notes.
-**Run:** `/frontend run ui-review-loop on the signup flow`. **Needs:** Node 22+ and the `agent-browser` CLI.
+**Run:** `/bato-frontend run ui-review-loop on the signup flow`. **Needs:** Node 22+ and the `agent-browser` CLI.
 
 ## Every other skill
 
@@ -452,7 +452,7 @@ Every area has the same layout:
 ## Repository layout
 
 ```
-commands/                    slash commands (/bato /md /backend ...)
+commands/                    slash commands (/bato /bato-md /bato-backend ...)
 21st-dev/                    components/<name>/{prompt.md,preview.png} + skills/ (from github.com/21st-dev/skill)
 programming/
   backend/ frontend/ mobile/ web/ core-and-devops/
@@ -476,9 +476,9 @@ node scripts/check-links.mjs                             # make sure every inter
 
 ## Adding things
 
-- **New skill:** put it in `<area>/skills/`, add one row to `<area>/skill.md` (and to the matching `commands/<name>.md` if people should reach it from a command), then run `node scripts/build-catalog.mjs`.
+- **New skill:** put it in `<area>/skills/`, add one row to `<area>/skill.md` (and to the matching `commands/bato-<name>.md` if people should reach it from a command), then run `node scripts/build-catalog.mjs`.
 - **New 21st.dev component:** follow "Adding a new component" in [`21st-dev/SKILL.md`](21st-dev/SKILL.md).
-- **New personal trap:** add a row to *My personal traps* in [`commands/md.md`](commands/md.md).
+- **New personal trap:** add a row to *My personal traps* in [`commands/bato-md.md`](commands/bato-md.md).
 
 ## Sources of imported skills
 

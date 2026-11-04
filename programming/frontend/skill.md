@@ -30,7 +30,7 @@ World-class frontend engineering standards for web client applications and user 
 ## UI Components & 21st.dev (moved to its own skill)
 
 All ready-made React/shadcn components and the 21st.dev CLI/AI skills now live in one top-level skill:
-[`../../21st-dev/SKILL.md`](../../21st-dev/SKILL.md) — slash command `/ui`.
+[`../../21st-dev/SKILL.md`](../../21st-dev/SKILL.md) — slash command `/bato-ui`.
 
 ## UI Review Loop
 

@@ -3,9 +3,9 @@ name: bato-rules
 description: >-
   BATO Rules Super — engineering skills router. Use at the start of any coding,
   design, review, documentation or AI-tooling task to find the exact skill file
-  to read. Slash commands: /bato (help), /md (warnings), /backend, /frontend,
-  /ui, /mobile, /web, /design, /arch, /devops, /review, /security, /delegate,
-  /office, /comms, /ai, /pro.
+  to read. Slash commands: /bato (help), /bato-md (warnings), /bato-backend, /bato-frontend,
+  /bato-ui, /bato-mobile, /bato-web, /bato-design, /bato-arch, /bato-devops, /bato-review, /bato-security, /bato-delegate,
+  /bato-office, /bato-comms, /bato-ai, /bato-pro.
 license: MIT
 metadata:
   author: Youssef Ashraf
@@ -18,29 +18,29 @@ One router, one command per area. You never need to browse folders.
 
 ## 1. Use a command
 
-Each command lives in [`commands/`](commands/) and is a short table: *what you want → which file to read*. Every command first reads [`commands/md.md`](commands/md.md) so the AI warns you before it repeats a known mistake.
+Each command lives in [`commands/`](commands/) and is a short table: *what you want → which file to read*. Every command first reads [`commands/bato-md.md`](commands/bato-md.md) so the AI warns you before it repeats a known mistake.
 
 | Command | Use it for |
 |---|---|
 | [`/bato`](commands/bato.md) | Help — list commands, or let BATO pick for you |
-| [`/md`](commands/md.md) | ⚠️ Warnings: check a plan, a file or the current diff against the known traps |
-| [`/backend`](commands/backend.md) | Laravel/PHP, APIs, auth, databases, SQL, queues, caching, webhooks, money |
-| [`/frontend`](commands/frontend.md) | React, state, CSS, performance, accessibility, frontend tests |
-| [`/ui`](commands/ui.md) | 21st.dev: 20 saved components + search/install/generate |
-| [`/mobile`](commands/mobile.md) | Flutter, BLoC/Cubit, offline sync, native, React Native |
-| [`/web`](commands/web.md) | Next.js, SEO/GEO, headless CMS, WordPress, WooCommerce |
-| [`/design`](commands/design.md) | UI/UX, design system, tokens, color, Figma, brand |
-| [`/arch`](commands/arch.md) | Architecture, system design, ADRs, Archify diagrams |
-| [`/devops`](commands/devops.md) | TDD, debugging, verification, plans, git, CI/CD |
-| [`/review`](commands/review.md) | Guards (clean-code/tests/docs), debate PR review, babysit PR |
-| [`/security`](commands/security.md) | Security audit, injection, auth/permissions |
-| [`/delegate`](commands/delegate.md) | Hand work to another AI CLI and review its diff |
-| [`/office`](commands/office.md) | docx, xlsx, pptx, pdf |
-| [`/comms`](commands/comms.md) | Specs, tickets, emails, technical writing |
-| [`/ai`](commands/ai.md) | Prompts, LLMs, MCP, automation, mentoring |
-| [`/pro`](commands/pro.md) | Planning, decisions, leadership, CV |
+| [`/bato-md`](commands/bato-md.md) | ⚠️ Warnings: check a plan, a file or the current diff against the known traps |
+| [`/bato-backend`](commands/bato-backend.md) | Laravel/PHP, APIs, auth, databases, SQL, queues, caching, webhooks, money |
+| [`/bato-frontend`](commands/bato-frontend.md) | React, state, CSS, performance, accessibility, frontend tests |
+| [`/bato-ui`](commands/bato-ui.md) | 21st.dev: 20 saved components + search/install/generate |
+| [`/bato-mobile`](commands/bato-mobile.md) | Flutter, BLoC/Cubit, offline sync, native, React Native |
+| [`/bato-web`](commands/bato-web.md) | Next.js, SEO/GEO, headless CMS, WordPress, WooCommerce |
+| [`/bato-design`](commands/bato-design.md) | UI/UX, design system, tokens, color, Figma, brand |
+| [`/bato-arch`](commands/bato-arch.md) | Architecture, system design, ADRs, Archify diagrams |
+| [`/bato-devops`](commands/bato-devops.md) | TDD, debugging, verification, plans, git, CI/CD |
+| [`/bato-review`](commands/bato-review.md) | Guards (clean-code/tests/docs), debate PR review, babysit PR |
+| [`/bato-security`](commands/bato-security.md) | Security audit, injection, auth/permissions |
+| [`/bato-delegate`](commands/bato-delegate.md) | Hand work to another AI CLI and review its diff |
+| [`/bato-office`](commands/bato-office.md) | docx, xlsx, pptx, pdf |
+| [`/bato-comms`](commands/bato-comms.md) | Specs, tickets, emails, technical writing |
+| [`/bato-ai`](commands/bato-ai.md) | Prompts, LLMs, MCP, automation, mentoring |
+| [`/bato-pro`](commands/bato-pro.md) | Planning, decisions, leadership, CV |
 
-No slash commands in your tool? Just say "use BATO /backend" (or any command name) and read `commands/<name>.md`.
+No slash commands in your tool? Just say "use bato-backend" (or any command name) and read `commands/bato-<name>.md`.
 
 ## 2. Folder map (same shape everywhere)
 
@@ -68,7 +68,7 @@ No slash commands in your tool? Just say "use BATO /backend" (or any command nam
 
 ## 3. Rules that always apply
 
-The full list with examples is [`commands/md.md`](commands/md.md). The short version:
+The full list with examples is [`commands/bato-md.md`](commands/bato-md.md). The short version:
 
 1. No guessing: ask when business rules or edge cases are unclear.
 2. Tests first, root-cause debugging, and real terminal output before saying "done".

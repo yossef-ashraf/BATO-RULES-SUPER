@@ -14,8 +14,8 @@
    node scripts/sync-to-ide.mjs /path/to/your/project
    ```
 2. **افتح الـ agent في المشروع واكتب** `/bato`، وهيعرض لك كل الأوامر.
-3. **اشتغل من خلال أمر**، مثلًا `/backend ضيف pagination للـ users API`.
-4. **قبل الـ commit اكتب** `/md`، وهو يراجع تعديلاتك على الأخطاء المعروفة.
+3. **اشتغل من خلال أمر**، مثلًا `/bato-backend ضيف pagination للـ users API`.
+4. **قبل الـ commit اكتب** `/bato-md`، وهو يراجع تعديلاتك على الأخطاء المعروفة.
 
 ## إزاي تشغّل مهارة
 
@@ -23,49 +23,49 @@
 
 | الطريقة | مثال | إمتى |
 |---|---|---|
-| **Slash command** | `/backend ضيف endpoint للاسترجاع` | لو الأداة بتدعم أوامر مخصصة (Claude Code، Cursor، Windsurf، Copilot prompts، Gemini CLI، Codex) |
-| **قول اسم الأمر** | `use BATO backend: ضيف endpoint للاسترجاع` | لو الأداة مافيهاش slash commands أو إنت في شات عادي |
+| **Slash command** | `/bato-backend ضيف endpoint للاسترجاع` | لو الأداة بتدعم أوامر مخصصة (Claude Code، Cursor، Windsurf، Copilot prompts، Gemini CLI، Codex) |
+| **قول اسم الأمر** | `use bato-backend: ضيف endpoint للاسترجاع` | لو الأداة مافيهاش slash commands أو إنت في شات عادي |
 | **قول اسم الملف** | `اقرا .bato/programming/backend/skills/safe-database-migrations.md وضيف العمود` | لو عارف المهارة بالظبط |
 
 اللي بيحصل لما تشغّل أمر:
 
-1. الـ agent بيقرا [`commands/md.md`](commands/md.md) (قايمة الأخطاء)، وبيحذرك بـ **`⚠️ BATO /md: #N`** قبل ما يكسر أي قاعدة.
+1. الـ agent بيقرا [`commands/bato-md.md`](commands/bato-md.md) (قايمة الأخطاء)، وبيحذرك بـ **`⚠️ /bato-md: #N`** قبل ما يكسر أي قاعدة.
 2. بيختار من جدول الأمر الصفوف اللي تخص مهمتك بس، ويقرا ملفاتها.
 3. قبل ما يقول "خلصت" بيشغّل الفحوصات اللي المهارات دي طالباها.
 
-لو كتبت الأمر من غير كلام بعده (زي `/backend` لوحده)، هيعرض لك جدول الأمر ويسألك عاوز إيه.
+لو كتبت الأمر من غير كلام بعده (زي `/bato-backend` لوحده)، هيعرض لك جدول الأمر ويسألك عاوز إيه.
 
 ## الأمرين المميزين
 
 ### `/bato`: المساعدة والاختيار التلقائي
 
 - `/bato` لوحده بيعرض كل الأوامر.
-- `/bato <المهمة>` بيختار لك الأمر المناسب، أو أكتر من أمر لو المهمة محتاجة. مثلًا `/bato صفحة الـ checkout بطيئة والـ SQL تقيل` هيشغّل `/frontend` و `/backend`.
+- `/bato <المهمة>` بيختار لك الأمر المناسب، أو أكتر من أمر لو المهمة محتاجة. مثلًا `/bato صفحة الـ checkout بطيئة والـ SQL تقيل` هيشغّل `/bato-frontend` و `/bato-backend`.
 - لو ملقاش أمر مناسب، بيدوّر في [`catalog.md`](catalog.md) ويقولك استخدم أنهي ملف.
 
-### `/md`: التحذيرات (الأخطاء اللي بنقع فيها)
+### `/bato-md`: التحذيرات (الأخطاء اللي بنقع فيها)
 
-[`commands/md.md`](commands/md.md) فيه 38 غلطة، متقسمين: **All tasks** و **Backend** و **Database** و **Frontend** و **Mobile** و **Security**.
+[`commands/bato-md.md`](commands/bato-md.md) فيه 38 غلطة، متقسمين: **All tasks** و **Backend** و **Database** و **Frontend** و **Mobile** و **Security**.
 
 ```text
-/md                          ← يفحص الـ git diff الحالي والخطة اللي في الشات
-/md plan: add wallet top-up  ← يفحص خطة قبل ما يتكتب أي كود
-/md app/Services/Order.php   ← يفحص ملف أو فولدر
+/bato-md                          ← يفحص الـ git diff الحالي والخطة اللي في الشات
+/bato-md plan: add wallet top-up  ← يفحص خطة قبل ما يتكتب أي كود
+/bato-md app/Services/Order.php   ← يفحص ملف أو فولدر
 ```
 
-النتيجة جدول (`# | الغلطة | ❌ اتكسرت / ⚠️ في خطر | فين | التصليح`)، وبعده أول حاجة لازم تتصلح والأمر اللي يتأكد منها. `/md` بيحذر بس، ومش بيصلح حاجة غير لما تطلب منه.
-**ضيف أخطاءك اللي بتتكرر** في جدول *My personal traps* في آخر الملف، و`/md` هيفحصها كل مرة.
+النتيجة جدول (`# | الغلطة | ❌ اتكسرت / ⚠️ في خطر | فين | التصليح`)، وبعده أول حاجة لازم تتصلح والأمر اللي يتأكد منها. `/bato-md` بيحذر بس، ومش بيصلح حاجة غير لما تطلب منه.
+**ضيف أخطاءك اللي بتتكرر** في جدول *My personal traps* في آخر الملف، و`/bato-md` هيفحصها كل مرة.
 
 ## الأوامر: كل أمر بيعمل إيه وبيتشغل إزاي
 
-### `/backend`
+### `/bato-backend`
 
 باك إند Laravel/PHP: APIs، الصلاحيات، تصميم قواعد البيانات، الـ migrations، أداء SQL، الـ transactions، الـ queues، الكاش، الـ webhooks، الـ multi-tenancy والفلوس.
 
 **التشغيل:**
 
 ```text
-/backend ضيف endpoint لاسترجاع الفلوس في الـ orders API
+/bato-backend ضيف endpoint لاسترجاع الفلوس في الـ orders API
 ```
 
 | عاوز | المهارة اللي بتتحمل |
@@ -87,19 +87,19 @@
 | تنضيف الكومنتات | [`programming/backend/skills/comment-cleanup.md`](programming/backend/skills/comment-cleanup.md) |
 | أي حاجة تانية في الباك | [`programming/backend/skill.md`](programming/backend/skill.md) |
 
-### `/frontend`
+### `/bato-frontend`
 
 فرونت إند React: معمارية الكومبوننتس، الـ state، CSS متجاوب، الأداء، الـ accessibility، التشطيب واختبارات المتصفح.
 
 **التشغيل:**
 
 ```text
-/frontend الداشبورد بيعمل re-render مع كل حرف، صلحه
+/bato-frontend الداشبورد بيعمل re-render مع كل حرف، صلحه
 ```
 
 | عاوز | المهارة اللي بتتحمل |
 |---|---|
-| كومبوننت جاهز أو 21st.dev | [`21st-dev/SKILL.md`](21st-dev/SKILL.md) (or use /ui) |
+| كومبوننت جاهز أو 21st.dev | [`21st-dev/SKILL.md`](21st-dev/SKILL.md) (or use /bato-ui) |
 | معمارية الكومبوننتس ومسار الداتا | [`programming/frontend/skills/frontend-development.md`](programming/frontend/skills/frontend-development.md) + [`programming/frontend/skills/react-component-patterns.md`](programming/frontend/skills/react-component-patterns.md) |
 | كود فرونت نضيف و custom hooks | [`programming/frontend/skills/clean-code-frontend.md`](programming/frontend/skills/clean-code-frontend.md) |
 | الـ State: Zustand، Redux، React Query | [`programming/frontend/skills/frontend-state-management.md`](programming/frontend/skills/frontend-state-management.md) |
@@ -112,14 +112,14 @@
 | React/Tailwind artifact من كذا ملف | [`programming/frontend/skills/web-artifacts-builder.md`](programming/frontend/skills/web-artifacts-builder.md) |
 | أي حاجة تانية في الفرونت | [`programming/frontend/skill.md`](programming/frontend/skill.md) |
 
-### `/ui`
+### `/bato-ui`
 
 هات كومبوننت جاهز: اختار من الـ 20 كومبوننت المحفوظين من 21st.dev، أو دوّر/ثبّت من كتالوج 21st.dev، أو ولّد واحد جديد.
 
 **التشغيل:**
 
 ```text
-/ui عاوز شاشة تأكيد OTP
+/bato-ui عاوز شاشة تأكيد OTP
 ```
 
 | عاوز | المهارة اللي بتتحمل |
@@ -132,14 +132,14 @@
 | راجع واجهة موجودة | [`21st-dev/skills/21st-ui-review/SKILL.md`](21st-dev/skills/21st-ui-review/SKILL.md) |
 | انشر كومبوننت / ثيم | [`21st-dev/skills/21st-registry/SKILL.md`](21st-dev/skills/21st-registry/SKILL.md) + [`21st-dev/skills/21st-design-sync/SKILL.md`](21st-dev/skills/21st-design-sync/SKILL.md) |
 
-### `/mobile`
+### `/bato-mobile`
 
 تطبيقات Flutter (BLoC/Cubit، كود نضيف، API pipeline، التنقل، offline sync) وكمان Native iOS/Android و React Native.
 
 **التشغيل:**
 
 ```text
-/mobile اعمل فيتشر الـ login بـ BLoC
+/bato-mobile اعمل فيتشر الـ login بـ BLoC
 ```
 
 | عاوز | المهارة اللي بتتحمل |
@@ -158,14 +158,14 @@
 | مراجعة بعد ما الفيتشر تخلص | [`programming/mobile/skills/post-feature-review.md`](programming/mobile/skills/post-feature-review.md) |
 | أي حاجة تانية في الموبايل | [`programming/mobile/skill.md`](programming/mobile/skill.md) |
 
-### `/web`
+### `/bato-web`
 
 ويب Fullstack: Next.js، الـ rendering والكاش، مراجعة SEO و GEO، headless CMS، WordPress و WooCommerce.
 
 **التشغيل:**
 
 ```text
-/web راجع الـ SEO بتاع موقع الماركتنج
+/bato-web راجع الـ SEO بتاع موقع الماركتنج
 ```
 
 | عاوز | المهارة اللي بتتحمل |
@@ -178,14 +178,14 @@
 | WooCommerce | [`programming/review-and-security/skills/woo-guard/SKILL.md`](programming/review-and-security/skills/woo-guard/SKILL.md) |
 | أي حاجة تانية في الويب | [`programming/web/skill.md`](programming/web/skill.md) |
 
-### `/design`
+### `/bato-design`
 
 شغل تصميم UI/UX: قواعد التصميم، النقد، الـ design system والـ tokens، الكومبوننتس الذرية، الألوان والخطوط، الـ wireframes، Figma، البراند.
 
 **التشغيل:**
 
 ```text
-/design اعمل palette ألوان و tokens للتطبيق
+/bato-design اعمل palette ألوان و tokens للتطبيق
 ```
 
 | عاوز | المهارة اللي بتتحمل |
@@ -201,14 +201,14 @@
 | العربي / RTL | [`design/skills/rtl-arabic.md`](design/skills/rtl-arabic.md) |
 | أي حاجة تانية في التصميم | [`design/skill.md`](design/skill.md) |
 
-### `/arch`
+### `/bato-arch`
 
 المعمارية وتصميم الأنظمة: الحدود والطبقات، الـ scaling، monolith ولا microservices، الـ patterns، الـ ADRs، ورسومات Archify كـ HTML.
 
 **التشغيل:**
 
 ```text
-/arch ارسم معمارية الـ payment flow
+/bato-arch ارسم معمارية الـ payment flow
 ```
 
 | عاوز | المهارة اللي بتتحمل |
@@ -221,14 +221,14 @@
 | سجّل قرار (ADR) | [`programming/core-and-devops/skills/architecture-decision-records.md`](programming/core-and-devops/skills/architecture-decision-records.md) |
 | حالات محلولة (case studies) | [`programming/core-and-devops/references/system-design-solutions/`](programming/core-and-devops/references/system-design-solutions/) |
 
-### `/devops`
+### `/bato-devops`
 
 خطوات الشغل الهندسي: TDD، الـ debugging المنظم، التأكد قبل ما تقول "خلصت"، الخطط، git و worktrees، CI/CD، اختبارات integration/load/E2E، الجاهزية للـ production.
 
 **التشغيل:**
 
 ```text
-/devops التست ده بيفشل على الـ CI بس، هات السبب
+/bato-devops التست ده بيفشل على الـ CI بس، هات السبب
 ```
 
 | عاوز | المهارة اللي بتتحمل |
@@ -244,14 +244,14 @@
 | كود نضيف | [`programming/core-and-devops/skills/clean-code.md`](programming/core-and-devops/skills/clean-code.md) |
 | أي حاجة تانية | [`programming/core-and-devops/skill.md`](programming/core-and-devops/skill.md) |
 
-### `/review`
+### `/bato-review`
 
 مراجعة الكود بعد ما يتكتب: guards للكود النضيف والتستات والدوكس، مراجعة PR بنقاش بين موديلين، متابعة الـ PR لحد الـ merge، مراجعة Laravel و Next.js.
 
 **التشغيل:**
 
 ```text
-/review شغّل الـ guards على آخر تعديل
+/bato-review شغّل الـ guards على آخر تعديل
 ```
 
 | عاوز | المهارة اللي بتتحمل |
@@ -267,14 +267,14 @@
 | استقبال كومنتات المراجعة | [`programming/core-and-devops/skills/receiving-code-review.md`](programming/core-and-devops/skills/receiving-code-review.md) |
 | كل حاجة في القسم ده | [`programming/review-and-security/skill.md`](programming/review-and-security/skill.md) |
 
-### `/security`
+### `/bato-security`
 
 الأمان: audit كامل للكود (طريقة Cloudflare)، فحص الـ injection، مراجعة أمان الباك و Next.js، الصلاحيات، WordPress/WooCommerce.
 
 **التشغيل:**
 
 ```text
-/security اعمل audit للريبو ده
+/bato-security اعمل audit للريبو ده
 ```
 
 | عاوز | المهارة اللي بتتحمل |
@@ -286,14 +286,14 @@
 | أمان Next.js | [`programming/web/references/review-nextjs-security.md`](programming/web/references/review-nextjs-security.md) |
 | أمان WordPress / WooCommerce | [`programming/review-and-security/skills/wp-guard/SKILL.md`](programming/review-and-security/skills/wp-guard/SKILL.md) + [`programming/review-and-security/skills/woo-guard/SKILL.md`](programming/review-and-security/skills/woo-guard/SKILL.md) |
 
-### `/delegate`
+### `/bato-delegate`
 
 سلّم التنفيذ لـ AI CLI تاني (Codex، Claude Code، Cursor، Aider، OpenCode، Copilot، ...) وبعدين راجع الـ diff بنفسك.
 
 **التشغيل:**
 
 ```text
-/delegate خلي Codex يكتب التستات بتاعة services/billing
+/bato-delegate خلي Codex يكتب التستات بتاعة services/billing
 ```
 
 | عاوز | المهارة اللي بتتحمل |
@@ -302,14 +302,14 @@
 | Codex / Claude Code / Cursor / Aider / OpenCode / Antigravity / Copilot / ... | `ai-and-modern-tools/skills/delegate/<cli>-delegate/SKILL.md` (list in ai-and-modern-tools/skills/delegate/README.md) |
 | قسّم الشغل على subagents بالتوازي | [`programming/core-and-devops/skills/subagent-driven-development.md`](programming/core-and-devops/skills/subagent-driven-development.md) |
 
-### `/office`
+### `/bato-office`
 
 اعمل أو عدّل ملفات Word و Excel و PowerPoint و PDF، ونظّم الفواتير والملفات.
 
 **التشغيل:**
 
 ```text
-/office حوّل التقرير ده لبريزنتيشن PowerPoint
+/bato-office حوّل التقرير ده لبريزنتيشن PowerPoint
 ```
 
 | عاوز | المهارة اللي بتتحمل |
@@ -320,14 +320,14 @@
 | PDF | [`documents-and-office/skills/pdf.md`](documents-and-office/skills/pdf.md) |
 | الفواتير / تنظيم الملفات | [`documents-and-office/skills/invoice-organizer.md`](documents-and-office/skills/invoice-organizer.md) + [`documents-and-office/skills/file-organizer.md`](documents-and-office/skills/file-organizer.md) |
 
-### `/comms`
+### `/bato-comms`
 
 الـ specs والتذاكر، أسئلة "grill me" قبل البدء، إيميلات الإدارة والحوادث، إيميلات العملاء، الكتابة التقنية والـ changelog.
 
 **التشغيل:**
 
 ```text
-/comms اكتب spec لفيتشر الإشعارات
+/bato-comms اكتب spec لفيتشر الإشعارات
 ```
 
 | عاوز | المهارة اللي بتتحمل |
@@ -340,14 +340,14 @@
 | الدوكس، الكتابة التقنية، الـ changelog | [`communication-and-emails/skills/technical-writing.md`](communication-and-emails/skills/technical-writing.md) + [`communication-and-emails/skills/changelog-generator.md`](communication-and-emails/skills/changelog-generator.md) |
 | أي حاجة تانية | [`communication-and-emails/skill.md`](communication-and-emails/skill.md) |
 
-### `/ai`
+### `/bato-ai`
 
 أدوات الـ AI: الـ prompts، دمج LLM في التطبيق، MCP servers، عمل skills جديدة، الأتمتة، التعليم والاختبارات، شرح diff.
 
 **التشغيل:**
 
 ```text
-/ai اعمل MCP server للـ Jira بتاعنا
+/bato-ai اعمل MCP server للـ Jira بتاعنا
 ```
 
 | عاوز | المهارة اللي بتتحمل |
@@ -361,14 +361,14 @@
 | اشرح diff | [`ai-and-modern-tools/skills/explain-the-diff.md`](ai-and-modern-tools/skills/explain-the-diff.md) |
 | أي حاجة تانية | [`ai-and-modern-tools/skill.md`](ai-and-modern-tools/skill.md) |
 
-### `/pro`
+### `/bato-pro`
 
 مهارات احترافية: تخطيط المشاريع، إدارة الوقت، القرارات، حل المشاكل، القيادة، العمل الجماعي، CV مخصص.
 
 **التشغيل:**
 
 ```text
-/pro ساعدني أخطط المشروع ده على مراحل كل أسبوعين
+/bato-pro ساعدني أخطط المشروع ده على مراحل كل أسبوعين
 ```
 
 | عاوز | المهارة اللي بتتحمل |
@@ -383,61 +383,61 @@
 
 الحزم دي منسوخة من مصدرها زي ما هي. أغلبها مش محتاج تسطب أي حاجة، والحزم اللي فيها سكربتات محتاجة الأدوات المكتوبة تحت.
 
-### 21st.dev (`/ui`): [`21st-dev/SKILL.md`](21st-dev/SKILL.md)
+### 21st.dev (`/bato-ui`): [`21st-dev/SKILL.md`](21st-dev/SKILL.md)
 
 | المهارة | بتعمل إيه | شغّلها كده | محتاجة |
 |---|---|---|---|
-| الكومبوننتس المحفوظة (`21st-dev/components/<name>/`) | 20 كومبوننت React/shadcn جاهزين. كل واحد ليه `prompt.md` (الكود وخطوات الدمج) و `preview.png` | `/ui ضيف كومبوننت الـ kanban board لصفحة المشاريع` | مشروع shadcn + Tailwind + TypeScript |
-| [`21st-cli-use`](21st-dev/skills/21st-cli-use/SKILL.md) | تدوّر وتثبّت وتسحب كود من كتالوج 21st.dev | `/ui دوّر في 21st على pricing table وثبّت أحسن واحد` | `npx @21st-dev/cli` |
-| [`21st-ai`](21st-dev/skills/21st-ai/SKILL.md) | تولّد كومبوننت جديد بـ 21st AI | `/ui ولّد login card بستايل glassmorphism بـ 21st AI` | حساب 21st فيه AI credits |
-| [`21st-ui-build`](21st-dev/skills/21st-ui-build/SKILL.md) | تبني صفحة/سكشن كامل في مشروعك من قطع 21st | `/ui ابني الـ hero والـ features والـ pricing في الـ landing` | 21st CLI |
-| [`21st-ui-explore`](21st-dev/skills/21st-ui-explore/SKILL.md) | تعرض كذا اتجاه تصميم قبل البناء | `/ui وريني 3 اتجاهات للداشبورد` | 21st CLI |
-| [`21st-ui-review`](21st-dev/skills/21st-ui-review/SKILL.md) | تراجع واجهة موجودة وتقترح تصليحات | `/ui راجع صفحة الإعدادات` | — |
-| [`21st-registry`](21st-dev/skills/21st-registry/SKILL.md) | تنشر الكومبوننت/الثيم/التمبلت بتاعك على 21st | `/ui انشر الـ Button بتاعنا على 21st` | API key من 21st (`API_KEY_21ST`) |
-| [`21st-design-sync`](21st-dev/skills/21st-design-sync/SKILL.md) | تزامن الـ design tokens والثيم مع 21st | `/ui انشر الثيم بتاعنا على 21st` | API key من 21st |
+| الكومبوننتس المحفوظة (`21st-dev/components/<name>/`) | 20 كومبوننت React/shadcn جاهزين. كل واحد ليه `prompt.md` (الكود وخطوات الدمج) و `preview.png` | `/bato-ui ضيف كومبوننت الـ kanban board لصفحة المشاريع` | مشروع shadcn + Tailwind + TypeScript |
+| [`21st-cli-use`](21st-dev/skills/21st-cli-use/SKILL.md) | تدوّر وتثبّت وتسحب كود من كتالوج 21st.dev | `/bato-ui دوّر في 21st على pricing table وثبّت أحسن واحد` | `npx @21st-dev/cli` |
+| [`21st-ai`](21st-dev/skills/21st-ai/SKILL.md) | تولّد كومبوننت جديد بـ 21st AI | `/bato-ui ولّد login card بستايل glassmorphism بـ 21st AI` | حساب 21st فيه AI credits |
+| [`21st-ui-build`](21st-dev/skills/21st-ui-build/SKILL.md) | تبني صفحة/سكشن كامل في مشروعك من قطع 21st | `/bato-ui ابني الـ hero والـ features والـ pricing في الـ landing` | 21st CLI |
+| [`21st-ui-explore`](21st-dev/skills/21st-ui-explore/SKILL.md) | تعرض كذا اتجاه تصميم قبل البناء | `/bato-ui وريني 3 اتجاهات للداشبورد` | 21st CLI |
+| [`21st-ui-review`](21st-dev/skills/21st-ui-review/SKILL.md) | تراجع واجهة موجودة وتقترح تصليحات | `/bato-ui راجع صفحة الإعدادات` | — |
+| [`21st-registry`](21st-dev/skills/21st-registry/SKILL.md) | تنشر الكومبوننت/الثيم/التمبلت بتاعك على 21st | `/bato-ui انشر الـ Button بتاعنا على 21st` | API key من 21st (`API_KEY_21ST`) |
+| [`21st-design-sync`](21st-dev/skills/21st-design-sync/SKILL.md) | تزامن الـ design tokens والثيم مع 21st | `/bato-ui انشر الثيم بتاعنا على 21st` | API key من 21st |
 
-### Archify (`/arch`): [`programming/core-and-devops/skills/archify/SKILL.md`](programming/core-and-devops/skills/archify/SKILL.md)
+### Archify (`/bato-arch`): [`programming/core-and-devops/skills/archify/SKILL.md`](programming/core-and-devops/skills/archify/SKILL.md)
 
 بيرسم diagrams لـ architecture و workflow و sequence و data-flow و lifecycle/state و ERD و class و tree و timeline و waterfall، كملف HTML تفاعلي مستقل، وبيراجع الرسمة قبل ما يسلّمها.
-**التشغيل:** `/arch ارسم sequence diagram للـ login flow من الكود`. **محتاج:** Node.js (بيشغّل `node bin/archify.mjs` من فولدر المهارة)، والناتج بيتحط في `.archify/<type>-<slug>-<time>/`.
+**التشغيل:** `/bato-arch ارسم sequence diagram للـ login flow من الكود`. **محتاج:** Node.js (بيشغّل `node bin/archify.mjs` من فولدر المهارة)، والناتج بيتحط في `.archify/<type>-<slug>-<time>/`.
 
-### حزمة الـ Delegate (`/delegate`): [`ai-and-modern-tools/skills/delegate/`](ai-and-modern-tools/skills/delegate/README.md)
+### حزمة الـ Delegate (`/bato-delegate`): [`ai-and-modern-tools/skills/delegate/`](ai-and-modern-tools/skills/delegate/README.md)
 
 الـ agent بتاعك بيفضل هو اللي بيدير الشغل: CLI تاني يكتب الكود، والـ agent بتاعك يراجع الـ diff ويعمل الـ commit.
 
-1. أول مرة بس: `/delegate set up my fleet`. ده بيشغّل [`delegate-setup`](ai-and-modern-tools/skills/delegate/delegate-setup/SKILL.md)، اللي بيلاقي الـ CLIs المتسطبة عندك ويقترح lanes زي `feature` و `tests` و `ui`، ومش بيكتب الـ config غير بعد موافقتك.
-2. بعد كده: `/delegate خلي Codex ينفذ الـ refactor في services/billing` (أو `--lane tests`).
+1. أول مرة بس: `/bato-delegate set up my fleet`. ده بيشغّل [`delegate-setup`](ai-and-modern-tools/skills/delegate/delegate-setup/SKILL.md)، اللي بيلاقي الـ CLIs المتسطبة عندك ويقترح lanes زي `feature` و `tests` و `ui`، ومش بيكتب الـ config غير بعد موافقتك.
+2. بعد كده: `/bato-delegate خلي Codex ينفذ الـ refactor في services/billing` (أو `--lane tests`).
 
 فيه مهارة لكل CLI: `agy`، `aider`، `claude`، `cline`، `codex` (و `codex-background`)، `commandcode`، `copilot`، `cursor`، `grok`، `kimi`، `muse`، `omp`، `opencode`، `pi`، `qoder`، `vibe`، `warp`، `zcode` ← `ai-and-modern-tools/skills/delegate/<cli>-delegate/SKILL.md`.
 **محتاج:** Node 18+ والـ CLI اللي هتسلّمه الشغل.
 
-### الـ Guards (`/review`): [`programming/review-and-security/`](programming/review-and-security/skill.md)
+### الـ Guards (`/bato-review`): [`programming/review-and-security/`](programming/review-and-security/skill.md)
 
 دي checklists تعليمات بس، فمفيش حاجة تتسطب. شغّلها بعد ما تكتب الكود.
 
 | المهارة | بتفحص إيه | شغّلها كده |
 |---|---|---|
-| [`clean-code-guard`](programming/review-and-security/skills/clean-code-guard/SKILL.md) | Clean Code، SOLID، DRY/KISS/YAGNI، وأخطاء الـ LLM المعروفة | `/review شغّل clean-code-guard على آخر تعديل` |
-| [`test-guard`](programming/review-and-security/skills/test-guard/SKILL.md) | جودة التستات (Jest، PHPUnit، pytest، تطبيقات LLM) | `/review شغّل test-guard على tests/Feature` |
-| [`docs-guard`](programming/review-and-security/skills/docs-guard/SKILL.md) | README، docstrings، API docs، changelog | `/review شغّل docs-guard على README.md` |
-| [`wp-guard`](programming/review-and-security/skills/wp-guard/SKILL.md) | كود بلجن/ثيم/بلوك WordPress | `/web شغّل wp-guard على البلجن` |
-| [`woo-guard`](programming/review-and-security/skills/woo-guard/SKILL.md) | أوردرات WooCommerce، الـ checkout، HPOS، الفلوس | `/web شغّل woo-guard على تعديلات الـ checkout` |
+| [`clean-code-guard`](programming/review-and-security/skills/clean-code-guard/SKILL.md) | Clean Code، SOLID، DRY/KISS/YAGNI، وأخطاء الـ LLM المعروفة | `/bato-review شغّل clean-code-guard على آخر تعديل` |
+| [`test-guard`](programming/review-and-security/skills/test-guard/SKILL.md) | جودة التستات (Jest، PHPUnit، pytest، تطبيقات LLM) | `/bato-review شغّل test-guard على tests/Feature` |
+| [`docs-guard`](programming/review-and-security/skills/docs-guard/SKILL.md) | README، docstrings، API docs، changelog | `/bato-review شغّل docs-guard على README.md` |
+| [`wp-guard`](programming/review-and-security/skills/wp-guard/SKILL.md) | كود بلجن/ثيم/بلوك WordPress | `/bato-web شغّل wp-guard على البلجن` |
+| [`woo-guard`](programming/review-and-security/skills/woo-guard/SKILL.md) | أوردرات WooCommerce، الـ checkout، HPOS، الفلوس | `/bato-web شغّل woo-guard على تعديلات الـ checkout` |
 
-### مراجعة الـ PR (`/review`)
+### مراجعة الـ PR (`/bato-review`)
 
 | المهارة | بتعمل إيه | شغّلها كده | محتاجة |
 |---|---|---|---|
-| [`debate-review`](programming/review-and-security/skills/debate-review/SKILL.md) | موديلين بيراجعوا الـ PR ويتناقشوا في الملاحظات، وبعدين ينزّلوا اللي اتفقوا عليه بس | `/review debate-review PR #42` | Node 18+، و `gh`/`glab`/`az` عامل login، وحزمة الـ delegate |
-| [`babysit-pr`](programming/review-and-security/skills/babysit-pr/SKILL.md) | بيقرا كومنتات المراجعة ويصلّح ويرد ويراجع الـ CI لحد ما الـ PR يبقى جاهز للـ merge | `/review تابع PR #42` | `gh` أو `glab` عامل login، و `jq` |
+| [`debate-review`](programming/review-and-security/skills/debate-review/SKILL.md) | موديلين بيراجعوا الـ PR ويتناقشوا في الملاحظات، وبعدين ينزّلوا اللي اتفقوا عليه بس | `/bato-review debate-review PR #42` | Node 18+، و `gh`/`glab`/`az` عامل login، وحزمة الـ delegate |
+| [`babysit-pr`](programming/review-and-security/skills/babysit-pr/SKILL.md) | بيقرا كومنتات المراجعة ويصلّح ويرد ويراجع الـ CI لحد ما الـ PR يبقى جاهز للـ merge | `/bato-review تابع PR #42` | `gh` أو `glab` عامل login، و `jq` |
 
-### الـ Security audit (`/security`): [`security-audit`](programming/review-and-security/skills/security-audit/SKILL.md)
+### الـ Security audit (`/bato-security`): [`security-audit`](programming/review-and-security/skills/security-audit/SKILL.md)
 
-طريقة Cloudflare: يفهم شكل الكود، يدوّر على الثغرات نوع نوع، يتأكد من كل ثغرة، وبعدين يكتب تقرير. **التشغيل:** `/security اعمل audit للريبو` أو `/security اعمل audit لموديول الـ auth بس`. **محتاج:** مفيش.
+طريقة Cloudflare: يفهم شكل الكود، يدوّر على الثغرات نوع نوع، يتأكد من كل ثغرة، وبعدين يكتب تقرير. **التشغيل:** `/bato-security اعمل audit للريبو` أو `/bato-security اعمل audit لموديول الـ auth بس`. **محتاج:** مفيش.
 
-### الـ UI review loop (`/frontend`): [`ui-review-loop`](programming/frontend/skills/ui-review-loop/SKILL.md)
+### الـ UI review loop (`/bato-frontend`): [`ui-review-loop`](programming/frontend/skills/ui-review-loop/SKILL.md)
 
 بيسجّل الـ agent وهو بيجرّب الواجهة في المتصفح (فيديو + DOM timeline + network). إنت تراجع التسجيل وتكتب ملاحظاتك عليه في صفحة محلية، والـ agent يصلّح من ملاحظاتك.
-**التشغيل:** `/frontend شغّل ui-review-loop على الـ signup flow`. **محتاج:** Node 22+ و `agent-browser` CLI.
+**التشغيل:** `/bato-frontend شغّل ui-review-loop على الـ signup flow`. **محتاج:** Node 22+ و `agent-browser` CLI.
 
 ## باقي المهارات
 
@@ -454,7 +454,7 @@
 ## شكل الريبو
 
 ```
-commands/                    الأوامر (/bato /md /backend ...)
+commands/                    الأوامر (/bato /bato-md /bato-backend ...)
 21st-dev/                    components/<name>/{prompt.md,preview.png} + skills/ (من github.com/21st-dev/skill)
 programming/
   backend/ frontend/ mobile/ web/ core-and-devops/
@@ -478,9 +478,9 @@ node scripts/check-links.mjs                             # التأكد إن ك�
 
 ## إزاي تضيف حاجة
 
-- **مهارة جديدة:** حطها في `<area>/skills/`، وضيف لها صف في `<area>/skill.md` (وفي `commands/<name>.md` لو عاوز توصلها من أمر)، وبعدين شغّل `node scripts/build-catalog.mjs`.
+- **مهارة جديدة:** حطها في `<area>/skills/`، وضيف لها صف في `<area>/skill.md` (وفي `commands/bato-<name>.md` لو عاوز توصلها من أمر)، وبعدين شغّل `node scripts/build-catalog.mjs`.
 - **كومبوننت 21st.dev جديد:** امشي على خطوات "Adding a new component" في [`21st-dev/SKILL.md`](21st-dev/SKILL.md).
-- **غلطة شخصية جديدة:** ضيف صف في *My personal traps* في [`commands/md.md`](commands/md.md).
+- **غلطة شخصية جديدة:** ضيف صف في *My personal traps* في [`commands/bato-md.md`](commands/bato-md.md).
 
 ## مصادر المهارات المستوردة
 

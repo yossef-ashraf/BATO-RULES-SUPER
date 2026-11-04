@@ -3,7 +3,7 @@ description: Mistakes-to-avoid checklist. Warns about the traps that keep happen
 argument-hint: [plan / task / file — empty = check the current diff]
 ---
 
-# /md — Traps & warnings (اللي بنقع فيه)
+# /bato-md — Traps & warnings (اللي بنقع فيه)
 
 **Input:** $ARGUMENTS
 
@@ -26,7 +26,7 @@ You are the **warning layer**. Your job is to stop mistakes *before* they land, 
 4. End with: the one thing to fix first, and the command to verify it (`node scripts/bato-lint.mjs`, tests, build).
 5. Do not silently fix. Warn first; fix only if the user says so (or if you were already asked to implement).
 
-Other commands read this file at step 1, so when you are inside `/backend`, `/frontend`, etc., say **"⚠️ BATO /md:"** and the rule number the moment you are about to break one.
+Other commands read this file at step 1, so when you are inside `/bato-backend`, `/bato-frontend`, etc., say **"⚠️ /bato-md:"** and the rule number the moment you are about to break one.
 
 ---
 
@@ -35,15 +35,15 @@ Other commands read this file at step 1, so when you are inside `/backend`, `/fr
 | # | Trap ❌ | Do instead ✅ |
 |---|---|---|
 | 1 | Guessing business rules or edge cases | Ask the user with concrete options. |
-| 2 | Starting code before reading the matching skill | Run the right command (`/backend`, `/frontend`, ...) or read the skill first. |
+| 2 | Starting code before reading the matching skill | Run the right command (`/bato-backend`, `/bato-frontend`, ...) or read the skill first. |
 | 3 | Narrating comments (`// increment i`) and empty docblocks | Self-explanatory names. Keep only comments that explain a non-obvious *why*, a contract or a hazard. |
-| 4 | Writing code first, tests later (or never) | TDD: failing test → make it pass → refactor (`/devops`). |
+| 4 | Writing code first, tests later (or never) | TDD: failing test → make it pass → refactor (`/bato-devops`). |
 | 5 | Guess-and-patch debugging | Hypothesis → isolate with logs → confirm root cause → then edit. |
 | 6 | Saying "done" without running anything | Run lint/tests/build in the terminal and show the real output. A check that scanned 0 files is not a pass. |
 | 7 | `git push` / opening a PR on a single "ok" | Ask, get **two** explicit yes answers, then push. |
 | 8 | Leaking secrets (keys in code, logs, commits, screenshots) | Env vars / secret manager; never print them. |
 | 9 | Big-bang rewrites, unrelated edits in the same change | Small, reversible, focused diffs. |
-| 10 | Approving a PR without checking security and performance | `/review` + `/security`. |
+| 10 | Approving a PR without checking security and performance | `/bato-review` + `/bato-security`. |
 
 ## Backend (Laravel / PHP / APIs)
 
@@ -73,7 +73,7 @@ Other commands read this file at step 1, so when you are inside `/backend`, `/fr
 
 | # | Trap ❌ | Do instead ✅ |
 |---|---|---|
-| 25 | Building a UI component from scratch when one exists | Check `21st-dev/SKILL.md` first (`/ui`). |
+| 25 | Building a UI component from scratch when one exists | Check `21st-dev/SKILL.md` first (`/bato-ui`). |
 | 26 | Hard-coded colors / spacing / font sizes | Design tokens / Tailwind theme. |
 | 27 | Clickable `div`s, missing labels, no keyboard or focus states | Semantic elements, labels, visible focus, WCAG AA contrast. |
 | 28 | Server data copied into global state | React Query (server state) vs Zustand (client state). |
@@ -102,7 +102,7 @@ Other commands read this file at step 1, so when you are inside `/backend`, `/fr
 
 ## My personal traps (add yours here)
 
-Add one row per mistake you keep repeating. `/md` will check these on every run.
+Add one row per mistake you keep repeating. `/bato-md` will check these on every run.
 
 | # | Trap ❌ | Do instead ✅ |
 |---|---|---|

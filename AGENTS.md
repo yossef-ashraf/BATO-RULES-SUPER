@@ -4,29 +4,29 @@ Every coding agent (Claude Code, Codex, Cursor, Copilot, Windsurf, Antigravity, 
 
 ## Step 0 — Route before you work
 
-1. Find the matching command in the table and read `commands/<name>.md`. It tells you exactly which skill files to load.
-2. Every command starts by reading [`commands/md.md`](commands/md.md) (the traps list). Warn the user with **"⚠️ BATO /md:"** before breaking any rule in it.
-3. If the user types `/<name>` (or "use BATO <name>"), run that command file.
+1. Find the matching command in the table and read `commands/bato-<name>.md`. It tells you exactly which skill files to load.
+2. Every command starts by reading [`commands/bato-md.md`](commands/bato-md.md) (the traps list). Warn the user with **"⚠️ /bato-md:"** before breaking any rule in it.
+3. If the user types `/bato-<name>` (or "use bato-<name>"), run that command file.
 
 | Command | Area |
 |---|---|
 | [`/bato`](commands/bato.md) | Help / auto-route |
-| [`/md`](commands/md.md) | Warnings and known traps |
-| [`/backend`](commands/backend.md) | Laravel/PHP, APIs, databases, SQL, queues, caching, webhooks, money |
-| [`/frontend`](commands/frontend.md) | React, state, CSS, performance, accessibility |
-| [`/ui`](commands/ui.md) | 21st.dev components and CLI ([`21st-dev/SKILL.md`](21st-dev/SKILL.md)) |
-| [`/mobile`](commands/mobile.md) | Flutter, BLoC, offline sync, native |
-| [`/web`](commands/web.md) | Next.js, SEO, CMS, WordPress/WooCommerce |
-| [`/design`](commands/design.md) | UI/UX, tokens, Figma, brand |
-| [`/arch`](commands/arch.md) | Architecture, system design, Archify diagrams |
-| [`/devops`](commands/devops.md) | TDD, debugging, verification, git, CI/CD |
-| [`/review`](commands/review.md) | Guards, PR review, babysit PR |
-| [`/security`](commands/security.md) | Security audit |
-| [`/delegate`](commands/delegate.md) | Delegate to another AI CLI |
-| [`/office`](commands/office.md) | docx, xlsx, pptx, pdf |
-| [`/comms`](commands/comms.md) | Specs, tickets, emails |
-| [`/ai`](commands/ai.md) | Prompts, LLMs, MCP |
-| [`/pro`](commands/pro.md) | Planning, leadership, CV |
+| [`/bato-md`](commands/bato-md.md) | Warnings and known traps |
+| [`/bato-backend`](commands/bato-backend.md) | Laravel/PHP, APIs, databases, SQL, queues, caching, webhooks, money |
+| [`/bato-frontend`](commands/bato-frontend.md) | React, state, CSS, performance, accessibility |
+| [`/bato-ui`](commands/bato-ui.md) | 21st.dev components and CLI ([`21st-dev/SKILL.md`](21st-dev/SKILL.md)) |
+| [`/bato-mobile`](commands/bato-mobile.md) | Flutter, BLoC, offline sync, native |
+| [`/bato-web`](commands/bato-web.md) | Next.js, SEO, CMS, WordPress/WooCommerce |
+| [`/bato-design`](commands/bato-design.md) | UI/UX, tokens, Figma, brand |
+| [`/bato-arch`](commands/bato-arch.md) | Architecture, system design, Archify diagrams |
+| [`/bato-devops`](commands/bato-devops.md) | TDD, debugging, verification, git, CI/CD |
+| [`/bato-review`](commands/bato-review.md) | Guards, PR review, babysit PR |
+| [`/bato-security`](commands/bato-security.md) | Security audit |
+| [`/bato-delegate`](commands/bato-delegate.md) | Delegate to another AI CLI |
+| [`/bato-office`](commands/bato-office.md) | docx, xlsx, pptx, pdf |
+| [`/bato-comms`](commands/bato-comms.md) | Specs, tickets, emails |
+| [`/bato-ai`](commands/bato-ai.md) | Prompts, LLMs, MCP |
+| [`/bato-pro`](commands/bato-pro.md) | Planning, leadership, CV |
 
 Full router and folder map: [`skill.md`](skill.md). Every file: [`catalog.md`](catalog.md).
 
@@ -40,7 +40,7 @@ Full router and folder map: [`skill.md`](skill.md). Every file: [`catalog.md`](c
 
 ## Working on this repository itself
 
-- Add a skill: put it in `<area>/skills/` (or `<area>/references/` for checklists), add one row to `<area>/skill.md`, and to the matching `commands/<name>.md` if users should reach it directly.
+- Add a skill: put it in `<area>/skills/` (or `<area>/references/` for checklists), add one row to `<area>/skill.md`, and to the matching `commands/bato-<name>.md` if users should reach it directly.
 - Add a 21st.dev component: follow "Adding a new component" in [`21st-dev/SKILL.md`](21st-dev/SKILL.md).
 - Imported skill packs (`21st-dev/skills/`, `programming/review-and-security/skills/`, `programming/core-and-devops/skills/archify/`, `ai-and-modern-tools/skills/delegate/`, `programming/frontend/skills/ui-review-loop/`) are upstream copies: update them from upstream instead of editing by hand.
 - Before committing: `node scripts/build-catalog.mjs && node scripts/check-links.mjs`.

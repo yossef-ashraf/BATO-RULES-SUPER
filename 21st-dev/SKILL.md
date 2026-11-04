@@ -4,7 +4,7 @@ description: >-
   Ready-made React/shadcn/Tailwind UI components from 21st.dev plus the official
   21st.dev agent skills (search, install, generate, publish, build, explore,
   review UI). Use whenever the user wants a UI component, a section, a page,
-  "something from 21st", or to install/generate/publish a component. Slash command: /ui.
+  "something from 21st", or to install/generate/publish a component. Slash command: /bato-ui.
 license: MIT
 metadata:
   author: Youssef Ashraf

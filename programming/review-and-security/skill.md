@@ -1,6 +1,6 @@
 ---
 name: bato-programming-review-and-security
-description: Review and security category of BATO Rules Super. Guard passes to run after writing code (clean-code, tests, docs, WordPress, WooCommerce), multi-model debate PR review, PR babysitting until merge, and the Cloudflare security audit. Slash commands /review and /security.
+description: Review and security category of BATO Rules Super. Guard passes to run after writing code (clean-code, tests, docs, WordPress, WooCommerce), multi-model debate PR review, PR babysitting until merge, and the Cloudflare security audit. Slash commands /bato-review and /bato-security.
 license: MIT
 metadata:
   author: Youssef Ashraf

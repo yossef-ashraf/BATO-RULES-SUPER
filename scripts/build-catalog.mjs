@@ -34,7 +34,7 @@ function isEntryFile(rel) {
   const name = path.basename(rel);
   if (rel.startsWith('commands/')) return true;
   if (rel.startsWith('21st-dev/components/')) return name === 'prompt.md';
-  if (/\/(skills|references)\/.+\/.+/.test(rel)) return name === 'SKILL.md' || name === 'README.md' && /\/skills\/delegate\/README\.md$/.test(rel);
+  if (/\/(skills|references)\/.+\/.+/.test(rel)) return name === 'SKILL.md' || name === 'README.md' && /\/skills\/bato-delegate\/README\.md$/.test(rel);
   return name !== 'LICENSE.md';
 }
 
