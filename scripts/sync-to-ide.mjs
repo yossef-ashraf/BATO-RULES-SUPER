@@ -1,179 +1,180 @@
 #!/usr/bin/env node
-
-/**
- * ============================================================================
- * BATO-RULES SYNC TOOL (sync-to-ide.mjs)
- * ============================================================================
- * Syncs the BATO-RULES governance bundle into your target project or global IDE
- * configurations across:
- *   - Claude Code CLI (~/.claude/skills/bato-rules or project .claude/)
- *   - Cursor AI (.cursorrules & .cursor/rules/)
- *   - GitHub Copilot (.github/copilot-instructions.md)
- *   - Windsurf / Codeium (.windsurfrules)
- *   - Antigravity / Gemini Workspace Rules
- * ============================================================================
- */
-
 import fs from 'node:fs';
 import path from 'node:path';
 import os from 'node:os';
+import { fileURLToPath } from 'node:url';
 
-const C = {
-  reset: '\x1b[0m',
-  bold: '\x1b[1m',
-  dim: '\x1b[2m',
-  red: '\x1b[31m',
-  green: '\x1b[32m',
-  yellow: '\x1b[33m',
-  blue: '\x1b[34m',
-  cyan: '\x1b[36m',
-  white: '\x1b[37m',
-};
-
+const MARK = 'managed by BATO sync-to-ide';
+const sourceDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const args = process.argv.slice(2);
 const isDryRun = args.includes('--dry-run');
 const isForce = args.includes('--force');
+const isGlobal = args.includes('--global');
 
 if (args.includes('--help') || args.includes('-h')) {
-  console.log(`
-${C.bold}${C.cyan}BATO Rules Multi-IDE / CLI Sync Tool${C.reset}
-${C.dim}Synchronizes BATO governance standards across your IDEs and AI tools.${C.reset}
+  console.log(`Usage: node scripts/sync-to-ide.mjs [target-project] [options]
 
-${C.yellow}Usage:${C.reset}
-  node sync-to-ide.mjs [target-project-dir] [options]
+Installs BATO into a project (default: current directory):
+  .bato/                         full skill bundle (every skill, reference, component)
+  .claude/commands/*.md          /bato /md /backend ... for Claude Code
+  .claude/skills/bato-rules/     router skill for Claude Code
+  .cursor/commands/*.md          slash commands for Cursor
+  .windsurf/workflows/*.md       slash workflows for Windsurf
+  .github/prompts/*.prompt.md    prompt files for GitHub Copilot
+  .gemini/commands/*.toml        slash commands for Gemini CLI
+  AGENTS.md block, .cursorrules, .windsurfrules, .github/copilot-instructions.md
 
-${C.yellow}Options:${C.reset}
-  --dry-run      Preview actions without writing files
-  --global       Also sync to the global Claude configuration
-  --force        Overwrite existing target files after creating a .bato-backup copy
-  --help, -h     Show this help manual
-`);
+Options:
+  --global     Install for your user instead: ~/.bato, ~/.claude, ~/.codex/prompts, ~/.gemini
+  --dry-run    Print what would change, write nothing
+  --force      Also overwrite files BATO did not create (a .bato-backup copy is kept)
+  -h, --help   Show this help`);
   process.exit(0);
 }
 
-const sourceDir = path.resolve(import.meta.dirname || process.cwd());
-const targetDir = path.resolve(args.find(a => !a.startsWith('--')) || process.cwd());
-const isGlobal = args.includes('--global');
+const targetDir = isGlobal ? os.homedir() : path.resolve(args.find((a) => !a.startsWith('--')) || process.cwd());
+const bundleDir = path.join(targetDir, '.bato');
+const bundleRef = isGlobal ? bundleDir.split(path.sep).join('/') : '.bato';
+const bundleEntries = ['AGENTS.md', 'skill.md', 'catalog.md', 'commands', '21st-dev', 'programming', 'design', 'ai-and-modern-tools', 'documents-and-office', 'communication-and-emails', 'professional-skills', 'scripts'];
+const rootDirs = bundleEntries.filter((e) => !e.includes('.'));
+const counts = { written: 0, skipped: 0 };
 
-console.log(`${C.bold}${C.blue}================================================================${C.reset}`);
-console.log(`${C.bold}${C.cyan}  BATO-RULES MULTI-IDE SYNCHRONIZER${C.reset}`);
-console.log(`  Source: ${sourceDir}`);
-console.log(`  Target: ${targetDir}`);
-if (isDryRun) console.log(`  ${C.yellow}[DRY RUN MODE ACTIVE - No changes will be written]${C.reset}`);
-console.log(`${C.bold}${C.blue}================================================================${C.reset}\n`);
-
-// Core rule digest extracted from skill.md
-const ROOT_SKILL_PATH = fs.existsSync(path.join(sourceDir, 'skill.md'))
-  ? path.join(sourceDir, 'skill.md')
-  : path.join(sourceDir, 'SKILL.md');
-let skillContent = '';
-if (fs.existsSync(ROOT_SKILL_PATH)) {
-  skillContent = fs.readFileSync(ROOT_SKILL_PATH, 'utf8');
-} else {
-  console.error(`${C.red}Error: Root skill.md not found in ${sourceDir}${C.reset}`);
-  process.exit(1);
+function log(msg) {
+  console.log(`  ${msg}`);
 }
 
-// Generate Compact Universal Prompt
-const compactRuleText = `
-# BATO Engineering Governance & Architectural Standards
-# Version: 3.3.0 Enterprise
-
-## 1. MANDATORY PROCESS GATES
-- **Gate 0: No Assumptions**: Ask directly if specs or edge-cases are ambiguous. Never invent business logic.
-- **Gate 1: TDD / Verification First**: Write failing test before production code. Verify with terminal command evidence.
-- **Gate 2: Systematic Debugging**: Formulate hypothesis, isolate with logs/reproduction, verify root cause before editing.
-- **Gate 3: Double-Yes Push Gate**: NEVER run \`git push\` or open PR without asking the user explicitly and receiving TWO affirmations ("yes", "y", "push", "نعم").
-
-## 2. CODE QUALITY STANDARDS
-- **Zero Comments**: Strictly NO inline comments (//) or docblocks (/** */) in application code. Code must be self-documenting through precise function/variable naming.
-- **Strict Layering (Laravel / Backend)**:
-  Controller -> FormRequest (validated() ONLY, never all()) -> Service (Business logic only, NO Model queries) -> Repository (Eloquent queries + DB::transaction()) -> Model.
-- **Strict State Management (Flutter / Mobile)**:
-  Bloc / Cubit ONLY. Absolutely NO \`setState()\`. No raw \`print()\` in production.
-- **Database Migrations**:
-  Modify the existing migration directly during active feature development. Do NOT create chained migrations for the same table.
-
-## 3. SKILL ROUTING PATH
-Full detailed skills are bundled under .claude/skills/bato-rules in the target project
-- programming/backend/skill.md
-- programming/frontend/skill.md
-- programming/mobile/skill.md
-- programming/web/skill.md
-- programming/core-and-devops/skill.md
-- communication-and-emails/skill.md
-- documents-and-office/skill.md
-- design/skill.md
-- ai-and-modern-tools/skill.md
-- professional-skills/skill.md
-`.trim();
-
-function ensureDirSync(dir) {
-  if (!fs.existsSync(dir)) {
-    if (!isDryRun) fs.mkdirSync(dir, { recursive: true });
-    console.log(`  ${C.green}+ Created directory:${C.reset} ${path.relative(targetDir, dir) || '.'}`);
-  }
+function rel(p) {
+  return path.relative(targetDir, p) || '.';
 }
 
-function writeTargetFile(filePath, content, label) {
-  const rel = path.relative(targetDir, filePath);
-  if (fs.existsSync(filePath) && !isForce) {
-    throw new Error(`Refusing to overwrite existing file ${rel}; rerun with --force after reviewing the dry run.`);
+function prefixPaths(text) {
+  const dirs = rootDirs.join('|');
+  return text
+    .replace(/the BATO root \(the folder that contains `AGENTS\.md`; in a project installed with `scripts\/sync-to-ide\.mjs` it is `\.bato\/`\)/g, `the BATO root (\`${bundleRef}/\`)`)
+    .replace(new RegExp(`(\`|\\]\\()(?:\\.\\./)?((?:${dirs})/)`, 'g'), `$1${bundleRef}/$2`)
+    .replace(/\]\(md\.md\)/g, `](${bundleRef}/commands/md.md)`)
+    .replace(/\]\(\.\.\/catalog\.md\)/g, `](${bundleRef}/catalog.md)`);
+}
+
+function write(file, content, { managed = true } = {}) {
+  const exists = fs.existsSync(file);
+  if (exists) {
+    const current = fs.readFileSync(file, 'utf8');
+    if (current === content) return;
+    if (managed && !current.includes(MARK) && !isForce) {
+      log(`skip  ${rel(file)} (exists and was not created by BATO; use --force)`);
+      counts.skipped++;
+      return;
+    }
   }
+  if (!isDryRun) {
+    fs.mkdirSync(path.dirname(file), { recursive: true });
+    if (exists && managed && isForce && !fs.readFileSync(file, 'utf8').includes(MARK)) fs.copyFileSync(file, `${file}.bato-backup`);
+    fs.writeFileSync(file, content);
+  }
+  log(`${isDryRun ? 'would write' : 'write'}  ${rel(file)}`);
+  counts.written++;
+}
+
+function copyBundle() {
+  const files = [];
+  const visit = (src) => {
+    const stat = fs.statSync(src);
+    if (stat.isDirectory()) {
+      for (const name of fs.readdirSync(src)) if (name !== '.git' && name !== 'node_modules') visit(path.join(src, name));
+    } else {
+      files.push(src);
+    }
+  };
+  for (const entry of bundleEntries) visit(path.join(sourceDir, entry));
   if (isDryRun) {
-    const action = fs.existsSync(filePath) ? 'overwrite with backup' : 'write';
-    console.log(`  ${C.cyan}[Dry Run] Would ${action}:${C.reset} ${label} -> ${rel}`);
+    log(`would copy  ${files.length} files -> ${rel(bundleDir)}/`);
     return;
   }
-  ensureDirSync(path.dirname(filePath));
-  if (fs.existsSync(filePath) && isForce) fs.copyFileSync(filePath, `${filePath}.bato-backup`);
-  fs.writeFileSync(filePath, content, 'utf8');
-  console.log(`  ${C.green}[Success] Wrote:${C.reset} ${label} -> ${rel}`);
+  fs.rmSync(bundleDir, { recursive: true, force: true });
+  for (const src of files) {
+    const dest = path.join(bundleDir, path.relative(sourceDir, src));
+    fs.mkdirSync(path.dirname(dest), { recursive: true });
+    fs.copyFileSync(src, dest);
+  }
+  fs.writeFileSync(path.join(bundleDir, '.bato-version'), `${MARK}\nsource: ${sourceDir}\n`);
+  log(`copy  ${files.length} files -> ${rel(bundleDir)}/`);
 }
 
-// 1. Sync Cursor (.cursorrules & .cursor/rules/)
-console.log(`${C.bold}1. Syncing Cursor Rules...${C.reset}`);
-writeTargetFile(path.join(targetDir, '.cursorrules'), compactRuleText, 'Cursor (.cursorrules)');
-writeTargetFile(path.join(targetDir, '.cursor', 'rules', 'bato-rules.mdc'), `---
-description: BATO Engineering Architecture and Governance Standards
-globs: *
-alwaysApply: true
----
+function readCommands() {
+  const dir = path.join(sourceDir, 'commands');
+  return fs.readdirSync(dir).filter((f) => f.endsWith('.md')).sort().map((f) => {
+    const raw = fs.readFileSync(path.join(dir, f), 'utf8');
+    const front = raw.match(/^---\n([\s\S]*?)\n---\n/);
+    const description = (front?.[1].match(/^description:\s*(.*)$/m) || [, ''])[1].trim();
+    const hint = (front?.[1].match(/^argument-hint:\s*(.*)$/m) || [, ''])[1].trim();
+    const body = prefixPaths(front ? raw.slice(front[0].length) : raw).trim();
+    return { name: f.replace(/\.md$/, ''), description, hint, body };
+  });
+}
 
-${compactRuleText}
-`, 'Cursor MDC (.cursor/rules/bato-rules.mdc)');
+const userArgsText = 'the text the user typed after the command (if any)';
 
-// 2. Sync GitHub Copilot Instructions
-console.log(`\n${C.bold}2. Syncing GitHub Copilot Instructions...${C.reset}`);
-writeTargetFile(
-  path.join(targetDir, '.github', 'copilot-instructions.md'),
-  compactRuleText,
-  'GitHub Copilot (.github/copilot-instructions.md)'
-);
-
-// 3. Sync Windsurf Rules
-console.log(`\n${C.bold}3. Syncing Windsurf Rules...${C.reset}`);
-writeTargetFile(path.join(targetDir, '.windsurfrules'), compactRuleText, 'Windsurf (.windsurfrules)');
-
-// 4. Sync Project Claude Code / Antigravity Skill
-console.log(`\n${C.bold}4. Syncing Project Skill Definition...${C.reset}`);
-const projectClaudeSkillDir = path.join(targetDir, '.claude', 'skills', 'bato-rules');
-writeTargetFile(path.join(projectClaudeSkillDir, 'SKILL.md'), skillContent, 'Claude Project Skill');
-
-// 5. Global sync if requested
-if (isGlobal) {
-  console.log(`\n${C.bold}5. Syncing Global User Configurations...${C.reset}`);
-  const homeDir = os.homedir();
-  const globalClaudeSkillDir = path.join(homeDir, '.claude', 'skills', 'bato-rules');
-  try {
-    ensureDirSync(globalClaudeSkillDir);
-    writeTargetFile(path.join(globalClaudeSkillDir, 'SKILL.md'), skillContent, 'Global Claude Skill');
-  } catch (err) {
-    console.error(`  ${C.red}[Warning] Could not write to global home directory: ${err.message}${C.reset}`);
+function installCommands(commands) {
+  const footer = `\n\n<!-- ${MARK} -->\n`;
+  for (const c of commands) {
+    const claude = `---\ndescription: ${c.description}\nargument-hint: ${c.hint}\n---\n\n${c.body}${footer}`;
+    write(path.join(targetDir, '.claude', 'commands', `${c.name}.md`), claude);
+    if (isGlobal) {
+      write(path.join(targetDir, '.codex', 'prompts', `${c.name}.md`), claude);
+    } else {
+      write(path.join(targetDir, '.cursor', 'commands', `${c.name}.md`), `${c.body.replace(/\$ARGUMENTS/g, userArgsText)}${footer}`);
+      write(path.join(targetDir, '.windsurf', 'workflows', `${c.name}.md`), `---\ndescription: ${c.description}\n---\n\n${c.body.replace(/\$ARGUMENTS/g, userArgsText)}${footer}`);
+      write(path.join(targetDir, '.github', 'prompts', `${c.name}.prompt.md`), `---\nmode: agent\ndescription: ${c.description}\n---\n\n${c.body.replace(/\$ARGUMENTS/g, '${input:task}')}${footer}`);
+    }
+    const toml = `# ${MARK}\ndescription = ${JSON.stringify(c.description)}\nprompt = '''\n${c.body.replace(/\$ARGUMENTS/g, '{{args}}').replace(/'''/g, "''\\'")}\n'''\n`;
+    write(path.join(targetDir, '.gemini', 'commands', `${c.name}.toml`), toml);
   }
 }
 
-console.log(`\n${C.bold}${C.green}================================================================${C.reset}`);
-console.log(`${C.bold}${C.green}  SYNC COMPLETED SUCCESSFULLY!${C.reset}`);
-console.log(`${C.dim}  Cursor, Copilot, Windsurf, and Claude project files were processed; verify each tool's local configuration before use.${C.reset}`);
-console.log(`${C.bold}${C.green}================================================================${C.reset}\n`);
+function rulesText(commands) {
+  const list = commands.map((c) => `- /${c.name} — ${c.description}`).join('\n');
+  return `# BATO Rules Super
+
+Skills are installed in \`${bundleRef}/\`. Before any task, pick the matching command, read \`${bundleRef}/commands/<name>.md\` and follow it. Every command starts with \`${bundleRef}/commands/md.md\` (known traps): warn the user with "⚠️ BATO /md:" before breaking one of them. If slash commands are not available, treat "/name" or "use BATO name" in the user's message the same way.
+
+${list}
+
+Always:
+- Ask instead of guessing business rules.
+- Tests first, root-cause debugging, real terminal output before saying done.
+- Never git push or open a PR without two explicit confirmations from the user.`;
+}
+
+function upsertBlock(file, block) {
+  const start = `<!-- BATO:START ${MARK} -->`;
+  const end = '<!-- BATO:END -->';
+  const wrapped = `${start}\n${block}\n${end}`;
+  const current = fs.existsSync(file) ? fs.readFileSync(file, 'utf8') : '';
+  const re = new RegExp(`${start.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}[\\s\\S]*?${end}`);
+  const next = re.test(current) ? current.replace(re, wrapped) : `${current}${current && !current.endsWith('\n') ? '\n' : ''}${current ? '\n' : ''}${wrapped}\n`;
+  write(file, next, { managed: false });
+}
+
+console.log(`BATO sync\n  source: ${sourceDir}\n  target: ${targetDir}${isDryRun ? '\n  (dry run)' : ''}\n`);
+
+const commands = readCommands();
+copyBundle();
+installCommands(commands);
+
+const router = prefixPaths(fs.readFileSync(path.join(sourceDir, 'skill.md'), 'utf8')).replace(/\]\(commands\//g, `](${bundleRef}/commands/`);
+write(path.join(targetDir, '.claude', 'skills', 'bato-rules', 'SKILL.md'), `${router}\n<!-- ${MARK} -->\n`);
+
+const rules = rulesText(commands);
+if (isGlobal) {
+  upsertBlock(path.join(targetDir, '.claude', 'CLAUDE.md'), rules);
+  upsertBlock(path.join(targetDir, '.codex', 'AGENTS.md'), rules);
+  upsertBlock(path.join(targetDir, '.gemini', 'GEMINI.md'), rules);
+} else {
+  upsertBlock(path.join(targetDir, 'AGENTS.md'), rules);
+  upsertBlock(path.join(targetDir, '.cursorrules'), rules);
+  upsertBlock(path.join(targetDir, '.windsurfrules'), rules);
+  upsertBlock(path.join(targetDir, '.github', 'copilot-instructions.md'), rules);
+}
+
+console.log(`\nDone: ${counts.written} file(s) ${isDryRun ? 'to write' : 'written'}, ${counts.skipped} skipped. Try /bato in your agent.`);

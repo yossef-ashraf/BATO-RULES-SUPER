@@ -37,4 +37,4 @@ Clean working tree note, or a commit that matches repo style. No push unless dou
 
 ## References
 
-- Read `../providers/GIT-VERSION-CONTROL-CHECKLIST.md` and fill it. Do not skip the checklist.
+- Read `../references/git-version-control-checklist.md` and fill it. Do not skip the checklist.

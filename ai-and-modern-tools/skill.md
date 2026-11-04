@@ -1,6 +1,6 @@
 ---
 name: bato-ai-tools
-description: AI category of BATO Rules Super Plus: prompt engineering, AI coding tools, AI-assisted review, automation, LLM integration, workflow automation, plus SKILLS-delegate. Load the sub-skill for the AI/tooling task.
+description: AI category of BATO Rules Super Plus: prompt engineering, AI coding tools, AI-assisted review, automation, LLM integration, workflow automation, plus a delegate pack for 20 CLI agents. Load the sub-skill for the AI/tooling task.
 license: MIT
 metadata:
   author: Youssef Ashraf
@@ -18,7 +18,7 @@ metadata:
 | AI Automation | `skills/ai-automation.md` |
 | LLM Integration | `skills/llm-integration.md` |
 | Workflow Automation | `skills/workflow-automation.md` |
-| Delegate to another CLI (existing) | `skills/task-delegation.md` |
+| Delegate implementation to another CLI agent (Codex, Claude, Cursor, Aider, OpenCode, Antigravity, ...) then review its diff | `skills/delegate/README.md` (pack of 20 skills, start with `skills/delegate/delegate-setup/SKILL.md`) |
 | AI Senior Mentor (Router) | `skills/mentor.md` |
 | Design Partner (Architecture Pairing) | `skills/design-partner.md` |
 | Explain The Diff (Anti-Dependency) | `skills/explain-the-diff.md` |
@@ -31,26 +31,26 @@ metadata:
 | Canonical Resources | `skills/resources.md` |
 | Skill Creator & Packaging | `skills/skill-creator.md` |
 
-## Providers & Frameworks
+## References & Frameworks
 
-- `providers/ai-automation-sop.md` — SOP for automated AI agent operations.
-- `providers/ai-coding-tools-matrix.md` — Comparative tooling evaluation matrix.
-- `providers/ai-review-self-audit.md` — Pre-commit agent self-audit.
-- `providers/llm-integration-checklist.md` — LLM boundary and resilience checklist.
-- `providers/prompt-template.md` — Modular prompt composition.
-- `providers/workflow-automation-map.md` — Multi-agent workflow mapping.
-- `providers/pedagogy.md` — Socratic dialogue, hint ladder, cognitive load management.
-- `providers/production-lens.md` — 8-point production readiness criteria.
-- `providers/levels.md` — L1 through L7 engineering capability rubric.
-- `providers/diagrams.md` — ASCII & Mermaid architectural diagram standards.
-- `providers/canon.md` — The definitive software engineering reading list.
-- `providers/formats.md` — ADR decision files and concept graph state schema.
-- `providers/curricula-system-design.md` — Prebuilt system design curriculum.
+- `references/ai-automation-sop.md` — SOP for automated AI agent operations.
+- `references/ai-coding-tools-matrix.md` — Comparative tooling evaluation matrix.
+- `references/ai-review-self-audit.md` — Pre-commit agent self-audit.
+- `references/llm-integration-checklist.md` — LLM boundary and resilience checklist.
+- `references/prompt-template.md` — Modular prompt composition.
+- `references/workflow-automation-map.md` — Multi-agent workflow mapping.
+- `references/pedagogy.md` — Socratic dialogue, hint ladder, cognitive load management.
+- `references/production-lens.md` — 8-point production readiness criteria.
+- `references/levels.md` — L1 through L7 engineering capability rubric.
+- `references/diagrams.md` — ASCII & Mermaid architectural diagram standards.
+- `references/canon.md` — The definitive software engineering reading list.
+- `references/formats.md` — ADR decision files and concept graph state schema.
+- `references/curricula-system-design.md` — Prebuilt system design curriculum.
 
-- `providers/html-lesson.md` — Interactive HTML lesson rendering standard.
-- `providers/mcq.md` — Calibrated multiple-choice assessment design.
-- `providers/mentor-guide.md` — Senior Mentor coaching & curriculum guide.
-- `providers/mcp-best-practices.md` — Model Context Protocol architecture & security best practices.
-- `providers/python-mcp-server.md` — Python FastMCP server implementation reference.
-- `providers/node-mcp-server.md` — Node/TypeScript MCP server implementation reference.
-- `providers/mcp-evaluation.md` — MCP server evaluation & verification harness.
+- `references/html-lesson.md` — Interactive HTML lesson rendering standard.
+- `references/mcq.md` — Calibrated multiple-choice assessment design.
+- `references/mentor-guide.md` — Senior Mentor coaching & curriculum guide.
+- `references/mcp-best-practices.md` — Model Context Protocol architecture & security best practices.
+- `references/python-mcp-server.md` — Python FastMCP server implementation reference.
+- `references/node-mcp-server.md` — Node/TypeScript MCP server implementation reference.
+- `references/mcp-evaluation.md` — MCP server evaluation & verification harness.

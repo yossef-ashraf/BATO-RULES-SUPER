@@ -38,6 +38,6 @@ A verified change. Note what the agent assumed vs what was confirmed.
 
 ## References
 
-- Read `../providers/AI-ASSISTED-DEVELOPMENT-CHECKLIST.md` and fill it. Do not skip the checklist.
+- Read `../references/ai-assisted-development-checklist.md` and fill it. Do not skip the checklist.
 
-- Related: `../../ai-and-modern-tools/skills/prompt-engineering.md`, `../../ai-and-modern-tools/skills/ai-coding-tools.md`
+- Related: `../../../ai-and-modern-tools/skills/prompt-engineering.md`, `../../../ai-and-modern-tools/skills/ai-coding-tools.md`

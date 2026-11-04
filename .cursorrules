@@ -1,11 +1,4 @@
-# BATO Rules Super — Cursor AI Rules
+# BATO Rules Super — Cursor
 
-Always adhere to the engineering standards and intent routing defined in BATO Rules Super:
-1. Entry Point: Consult `AGENTS.md` and `skill.md` to identify the required skill for your task.
-2. Architecture Boundaries:
-   - Backend (Laravel/PHP): Controllers only validate ($request->validated()). Services hold domain logic only. Repositories handle database queries and transactions.
-   - Frontend: Use shadcn and 21st.dev components in `programming/frontend/components/`.
-   - Mobile (Flutter): Strictly BLoC/Cubit. Never use setState() or raw print().
-   - Code Cleanliness: Zero inline comments in production code. Self-documenting naming.
-3. Verification: Always run `node scripts/bato-lint.mjs` to verify rule compliance.
-4. Push Gate: Never push to Git remote without two explicit confirmations from the user.
+Follow AGENTS.md. Route every task through a command in commands/ (`/bato` lists them) and read commands/md.md first so you warn the user before repeating a known mistake.
+Never push or open a PR without two explicit confirmations from the user.

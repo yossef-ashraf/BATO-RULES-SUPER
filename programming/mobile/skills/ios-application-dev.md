@@ -163,15 +163,15 @@ A practical guide for building iOS applications using UIKit, SnapKit, and SwiftU
 
 | Topic | Reference |
 |-------|-----------|
-| Touch Targets, Safe Area, CollectionView | [Layout System](../providers/references/layout-system.md) |
-| TabBar, NavigationController, Modal | [Navigation Patterns](../providers/references/navigation-patterns.md) |
-| StackView, Button, Alert, Search, ContextMenu | [UIKit Components](../providers/references/uikit-components.md) |
-| CAShapeLayer, CAGradientLayer, Core Animation | [Graphics & Animation](../providers/references/graphics-animation.md) |
-| Dynamic Type, Semantic Colors, VoiceOver | [Accessibility](../providers/references/accessibility.md) |
-| Permissions, Location, Share, Lifecycle, Haptics | [System Integration](../providers/references/system-integration.md) |
-| Metal Shaders & GPU | [Metal Shader Reference](../providers/references/metal-shader.md) |
-| SwiftUI HIG, Components, Patterns, Anti-Patterns | [SwiftUI Design Guidelines](../providers/references/swiftui-design-guidelines.md) |
-| Optionals, Protocols, async/await, ARC, Error Handling | [Swift Coding Standards](../providers/references/swift-coding-standards.md) |
+| Touch Targets, Safe Area, CollectionView | [Layout System](../references/platform/layout-system.md) |
+| TabBar, NavigationController, Modal | [Navigation Patterns](../references/platform/navigation-patterns.md) |
+| StackView, Button, Alert, Search, ContextMenu | [UIKit Components](../references/platform/uikit-components.md) |
+| CAShapeLayer, CAGradientLayer, Core Animation | [Graphics & Animation](../references/platform/graphics-animation.md) |
+| Dynamic Type, Semantic Colors, VoiceOver | [Accessibility](../references/platform/accessibility.md) |
+| Permissions, Location, Share, Lifecycle, Haptics | [System Integration](../references/platform/system-integration.md) |
+| Metal Shaders & GPU | [Metal Shader Reference](../references/platform/metal-shader.md) |
+| SwiftUI HIG, Components, Patterns, Anti-Patterns | [SwiftUI Design Guidelines](../references/platform/swiftui-design-guidelines.md) |
+| Optionals, Protocols, async/await, ARC, Error Handling | [Swift Coding Standards](../references/platform/swift-coding-standards.md) |
 
 ---
 

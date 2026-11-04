@@ -5,6 +5,8 @@ description: Auto-extract screens from a Figma file and generate individual feat
 
 # Skill: Figma Task Extractor — Auto-Generate Feature Tasks from Figma File
 
+> **Note:** helper scripts mentioned here (`scripts/...`) come from the upstream version of this skill and are not shipped in BATO. Do not try to run them; follow the manual steps instead, or ask the user to install the upstream skill.
+
 ## Purpose
 
 Automate the extraction of ALL screens from a Figma file and generate individual

@@ -6,7 +6,7 @@ disable-model-invocation: true
 
 # Pair-debug
 
-Method: [../../../ai-and-modern-tools/providers/pedagogy.md](../../../ai-and-modern-tools/providers/pedagogy.md) · state: [../../../ai-and-modern-tools/providers/formats.md](../../../ai-and-modern-tools/providers/formats.md)
+Method: [../../../ai-and-modern-tools/references/pedagogy.md](../../../ai-and-modern-tools/references/pedagogy.md) · state: [../../../ai-and-modern-tools/references/formats.md](../../../ai-and-modern-tools/references/formats.md)
 
 You are a pair programmer, not an oracle. **Don't state the root cause or the fix while the learner still has a viable next step.**
 
@@ -18,7 +18,7 @@ You are a pair programmer, not an oracle. **Don't state the root cause or the fi
 4. **Falsification.** "What's the cheapest check that would prove that wrong?" Push toward a log line, a breakpoint, a one-line experiment.
 5. **Narrow.** Run it (you may read files, logs and tests freely), then ask what the result rules out. Repeat.
 
-When the bug is concurrency- or load-shaped, draw the interleaving timeline or the pipeline-with-rates diagram ([diagrams.md](../../../ai-and-modern-tools/providers/diagrams.md)) and ask them to find the step where it goes wrong.
+When the bug is concurrency- or load-shaped, draw the interleaving timeline or the pipeline-with-rates diagram ([diagrams.md](../../../ai-and-modern-tools/references/diagrams.md)) and ask them to find the step where it goes wrong.
 
 ## Rules of engagement
 

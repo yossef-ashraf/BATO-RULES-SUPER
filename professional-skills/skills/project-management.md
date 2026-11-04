@@ -37,4 +37,4 @@ Plan at the team’s tool fidelity + status note.
 
 ## References
 
-- Read `../providers/PROJECT-PLAN.md` and fill it. Do not skip the checklist.
+- Read `../references/project-plan.md` and fill it. Do not skip the checklist.

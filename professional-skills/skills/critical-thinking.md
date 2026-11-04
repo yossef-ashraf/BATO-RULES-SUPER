@@ -36,4 +36,4 @@ Claim, evidence grades, alternatives, what would change the mind.
 
 ## References
 
-- Read `../providers/CRITICAL-THINKING-SHEET.md` and fill it. Do not skip the checklist.
+- Read `../references/critical-thinking-sheet.md` and fill it. Do not skip the checklist.

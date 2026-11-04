@@ -40,27 +40,23 @@ Never run `git push` or open a PR on your own initiative. Ask directly, get an e
 | Comment Cleanup | `skills/comment-cleanup.md` | Zero comments standard, docblock ordering |
 | Data Modeling & Enums | `skills/data-modeling.md` | Enterprise business schemas, domain terminology, status enums |
 | Code Review | `skills/code-review.md` | Self-review, PR review report, pre-push scorecard |
-| Enterprise Data Architect | `skills/enterprise-data-architect.md` | Enterprise schema topology, high-throughput modeling, retention |
 | Indexing Strategy | `skills/indexing-strategy.md` | B-tree, covering indexes, partial indexes, cardinality, EXPLAIN plans |
 | Safe DB Migrations | `skills/safe-database-migrations.md` | Zero-downtime migrations, lock avoidance, rollback safety |
-| Schema Design & Normalization | `skills/schema-design-normalization.md` | 3NF, denormalization tradeoffs, surrogate vs natural keys |
 | SQL Query Optimization | `skills/sql-query-optimization.md` | Eliminating N+1, index hints, temp table reduction, join pruning |
 | Transactions & Concurrency | `skills/transactions-and-concurrency.md` | Isolation levels, optimistic/pessimistic locking, deadlocks |
 | API Validation & Errors | `skills/api-validation-error-handling.md` | Strict RFC-7807 error responses, schema validation pipelines |
 | Authentication & Authz | `skills/authentication-authorization.md` | JWT/OAuth2 flows, RBAC/ABAC policies, token rotation |
 | Background Jobs & Queues | `skills/background-jobs-queues.md` | Distributed queues, worker scaling, dead-letter queues, backoff |
 | Caching Strategies | `skills/caching-strategies.md` | Cache-aside, write-through, TTL strategies, stampede protection |
-| REST API Design | `skills/rest-api-design.md` | Resource naming, HTTP verbs, status codes, pagination standards |
 
-## Providers & Checklists
+## References & Checklists
 
-- `providers/backend-development-checklist.md` — Verification checklist.
-- `providers/api-development-contract.md` — API payload and error specifications.
-- `providers/database-design-template.md` — Schema and migration checklist.
-- `providers/pr-review-report-template.md` — Enterprise PR review report markdown template.
-- `providers/review-security.md` — Backend security checks (SQLi, IDOR, Mass Assignment, CSRF).
-- `providers/review-performance.md` — Query optimization, N+1 prevention, caching.
-- `providers/review-clean-code.md` — PSR-12, cohesion, error handling.
-- `providers/review-scoring.md` — PASS/WARN/FAIL calculation rubric.
-- `providers/review-template-pr.md` — PR review markdown report template.
-- `providers/review-template-pre-push.md` — Pre-push review scorecard template.
+- `references/backend-development-checklist.md` — Verification checklist.
+- `references/api-development-contract.md` — API payload and error specifications.
+- `references/database-design-template.md` — Schema and migration checklist.
+- `references/review-template-pr.md` — Enterprise PR review report markdown template.
+- `references/review-security.md` — Backend security checks (SQLi, IDOR, Mass Assignment, CSRF).
+- `references/review-performance.md` — Query optimization, N+1 prevention, caching.
+- `references/review-clean-code.md` — PSR-12, cohesion, error handling.
+- `references/review-scoring.md` — PASS/WARN/FAIL calculation rubric.
+- `references/review-template-pre-push.md` — Pre-push review scorecard template.

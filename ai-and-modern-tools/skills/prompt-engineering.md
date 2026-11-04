@@ -36,4 +36,4 @@ Prompt + eval checks + known failure modes.
 
 ## References
 
-- Read `../providers/PROMPT-TEMPLATE.md` and fill it. Do not skip the checklist.
+- Read `../references/prompt-template.md` and fill it. Do not skip the checklist.

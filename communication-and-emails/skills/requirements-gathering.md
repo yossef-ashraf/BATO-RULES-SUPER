@@ -37,4 +37,4 @@ Requirements brief in the provider template, with a question list.
 
 ## References
 
-- Read `../providers/REQUIREMENTS-BRIEF.md` and fill it. Do not skip the checklist.
+- Read `../references/requirements-brief.md` and fill it. Do not skip the checklist.

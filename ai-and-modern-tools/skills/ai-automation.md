@@ -37,4 +37,4 @@ SOP, split of LLM vs code, schema, eval notes, human gates.
 
 ## References
 
-- Read `../providers/AI-AUTOMATION-SOP.md` and fill it. Do not skip the checklist.
+- Read `../references/ai-automation-sop.md` and fill it. Do not skip the checklist.

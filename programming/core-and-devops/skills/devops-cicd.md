@@ -38,4 +38,4 @@ What failed, the exact workflow change, secrets required, rollback.
 
 ## References
 
-- Read `../providers/DEVOPS-CICD-CHECKLIST.md` and fill it. Do not skip the checklist.
+- Read `../references/devops-cicd-checklist.md` and fill it. Do not skip the checklist.

@@ -44,4 +44,4 @@ Use when refactoring components, reviewing frontend pull requests, eliminating c
 
 ## Verification & Checklists
 
-- Read and apply `../providers/COMPONENT-DESIGN-GUIDELINES.md`.
+- Read and apply `../references/component-design-guidelines.md`.

@@ -36,4 +36,4 @@ Owner, alignment note, handoff bullets.
 
 ## References
 
-- Read `../providers/TEAM-HANDOFF.md` and fill it. Do not skip the checklist.
+- Read `../references/team-handoff.md` and fill it. Do not skip the checklist.

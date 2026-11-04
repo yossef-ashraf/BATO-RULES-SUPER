@@ -64,8 +64,8 @@ Comprehensive mobile engineering library for production-grade Flutter, native iO
 
 ---
 
-## Providers & Checklists
+## References & Checklists
 
-- `providers/flutter-feature-checklist.md` — Verification checklist before shipping.
-- `providers/bloc-state-management-template.md` — Clean Cubit/State implementation template.
-- `providers/mobile-performance-rubric.md` — 60fps, isolate, and memory checklists.
+- `references/flutter-feature-checklist.md` — Verification checklist before shipping.
+- `references/bloc-state-management-template.md` — Clean Cubit/State implementation template.
+- `references/mobile-performance-rubric.md` — 60fps, isolate, and memory checklists.

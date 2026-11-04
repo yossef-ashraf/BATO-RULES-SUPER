@@ -49,42 +49,42 @@ shader-dev/
 
 | User wants to create... | Primary technique | Combine with |
 |---|---|---|
-| 3D objects / scenes from math | [ray-marching](../providers/techniques/ray-marching.md) + [sdf-3d](../providers/techniques/sdf-3d.md) | lighting-model, shadow-techniques |
-| Complex 3D shapes (booleans, blends) | [csg-boolean-operations](../providers/techniques/csg-boolean-operations.md) | sdf-3d, ray-marching |
-| Infinite repeating patterns in 3D | [domain-repetition](../providers/techniques/domain-repetition.md) | sdf-3d, ray-marching |
-| Organic / warped shapes | [domain-warping](../providers/techniques/domain-warping.md) | procedural-noise |
-| Fluid / smoke / ink effects | [fluid-simulation](../providers/techniques/fluid-simulation.md) | multipass-buffer |
-| Particle effects (fire, sparks, snow) | [particle-system](../providers/techniques/particle-system.md) | procedural-noise, color-palette |
-| Physically-based simulations | [simulation-physics](../providers/techniques/simulation-physics.md) | multipass-buffer |
-| Game of Life / reaction-diffusion | [cellular-automata](../providers/techniques/cellular-automata.md) | multipass-buffer, color-palette |
-| Ocean / water surface | [water-ocean](../providers/techniques/water-ocean.md) | atmospheric-scattering, lighting-model |
-| Terrain / landscape | [terrain-rendering](../providers/techniques/terrain-rendering.md) | atmospheric-scattering, procedural-noise |
-| Clouds / fog / volumetric fire | [volumetric-rendering](../providers/techniques/volumetric-rendering.md) | procedural-noise, atmospheric-scattering |
-| Sky / sunset / atmosphere | [atmospheric-scattering](../providers/techniques/atmospheric-scattering.md) | volumetric-rendering |
-| Realistic lighting (PBR, Phong) | [lighting-model](../providers/techniques/lighting-model.md) | shadow-techniques, ambient-occlusion |
-| Shadows (soft / hard) | [shadow-techniques](../providers/techniques/shadow-techniques.md) | lighting-model |
-| Ambient occlusion | [ambient-occlusion](../providers/techniques/ambient-occlusion.md) | lighting-model, normal-estimation |
-| Path tracing / global illumination | [path-tracing-gi](../providers/techniques/path-tracing-gi.md) | analytic-ray-tracing, multipass-buffer |
-| Precise ray-geometry intersections | [analytic-ray-tracing](../providers/techniques/analytic-ray-tracing.md) | lighting-model |
-| Voxel worlds (Minecraft-style) | [voxel-rendering](../providers/techniques/voxel-rendering.md) | lighting-model, shadow-techniques |
-| Noise / FBM textures | [procedural-noise](../providers/techniques/procedural-noise.md) | domain-warping |
-| Tiled 2D patterns | [procedural-2d-pattern](../providers/techniques/procedural-2d-pattern.md) | polar-uv-manipulation |
-| Voronoi / cell patterns | [voronoi-cellular-noise](../providers/techniques/voronoi-cellular-noise.md) | color-palette |
-| Fractals (Mandelbrot, Julia, 3D) | [fractal-rendering](../providers/techniques/fractal-rendering.md) | color-palette, polar-uv-manipulation |
-| Color grading / palettes | [color-palette](../providers/techniques/color-palette.md) | — |
-| Bloom / tone mapping / glitch | [post-processing](../providers/techniques/post-processing.md) | multipass-buffer |
-| Multi-pass ping-pong buffers | [multipass-buffer](../providers/techniques/multipass-buffer.md) | — |
-| Texture / sampling techniques | [texture-sampling](../providers/techniques/texture-sampling.md) | — |
-| Camera / matrix transforms | [matrix-transform](../providers/techniques/matrix-transform.md) | — |
-| Surface normals | [normal-estimation](../providers/techniques/normal-estimation.md) | — |
-| Polar coords / kaleidoscope | [polar-uv-manipulation](../providers/techniques/polar-uv-manipulation.md) | procedural-2d-pattern |
-| 2D shapes / UI from SDF | [sdf-2d](../providers/techniques/sdf-2d.md) | color-palette |
-| Procedural audio / music | [sound-synthesis](../providers/techniques/sound-synthesis.md) | — |
-| SDF tricks / optimization | [sdf-tricks](../providers/techniques/sdf-tricks.md) | sdf-3d, ray-marching |
-| Anti-aliased rendering | [anti-aliasing](../providers/techniques/anti-aliasing.md) | sdf-2d, post-processing |
-| Depth of field / motion blur / lens effects | [camera-effects](../providers/techniques/camera-effects.md) | post-processing, multipass-buffer |
-| Advanced texture mapping / no-tile textures | [texture-mapping-advanced](../providers/techniques/texture-mapping-advanced.md) | terrain-rendering, texture-sampling |
-| WebGL2 shader errors / debugging | [webgl-pitfalls](../providers/techniques/webgl-pitfalls.md) | — |
+| 3D objects / scenes from math | [ray-marching](../references/shader-techniques/ray-marching.md) + [sdf-3d](../references/shader-techniques/sdf-3d.md) | lighting-model, shadow-techniques |
+| Complex 3D shapes (booleans, blends) | [csg-boolean-operations](../references/shader-techniques/csg-boolean-operations.md) | sdf-3d, ray-marching |
+| Infinite repeating patterns in 3D | [domain-repetition](../references/shader-techniques/domain-repetition.md) | sdf-3d, ray-marching |
+| Organic / warped shapes | [domain-warping](../references/shader-techniques/domain-warping.md) | procedural-noise |
+| Fluid / smoke / ink effects | [fluid-simulation](../references/shader-techniques/fluid-simulation.md) | multipass-buffer |
+| Particle effects (fire, sparks, snow) | [particle-system](../references/shader-techniques/particle-system.md) | procedural-noise, color-palette |
+| Physically-based simulations | [simulation-physics](../references/shader-techniques/simulation-physics.md) | multipass-buffer |
+| Game of Life / reaction-diffusion | [cellular-automata](../references/shader-techniques/cellular-automata.md) | multipass-buffer, color-palette |
+| Ocean / water surface | [water-ocean](../references/shader-techniques/water-ocean.md) | atmospheric-scattering, lighting-model |
+| Terrain / landscape | [terrain-rendering](../references/shader-techniques/terrain-rendering.md) | atmospheric-scattering, procedural-noise |
+| Clouds / fog / volumetric fire | [volumetric-rendering](../references/shader-techniques/volumetric-rendering.md) | procedural-noise, atmospheric-scattering |
+| Sky / sunset / atmosphere | [atmospheric-scattering](../references/shader-techniques/atmospheric-scattering.md) | volumetric-rendering |
+| Realistic lighting (PBR, Phong) | [lighting-model](../references/shader-techniques/lighting-model.md) | shadow-techniques, ambient-occlusion |
+| Shadows (soft / hard) | [shadow-techniques](../references/shader-techniques/shadow-techniques.md) | lighting-model |
+| Ambient occlusion | [ambient-occlusion](../references/shader-techniques/ambient-occlusion.md) | lighting-model, normal-estimation |
+| Path tracing / global illumination | [path-tracing-gi](../references/shader-techniques/path-tracing-gi.md) | analytic-ray-tracing, multipass-buffer |
+| Precise ray-geometry intersections | [analytic-ray-tracing](../references/shader-techniques/analytic-ray-tracing.md) | lighting-model |
+| Voxel worlds (Minecraft-style) | [voxel-rendering](../references/shader-techniques/voxel-rendering.md) | lighting-model, shadow-techniques |
+| Noise / FBM textures | [procedural-noise](../references/shader-techniques/procedural-noise.md) | domain-warping |
+| Tiled 2D patterns | [procedural-2d-pattern](../references/shader-techniques/procedural-2d-pattern.md) | polar-uv-manipulation |
+| Voronoi / cell patterns | [voronoi-cellular-noise](../references/shader-techniques/voronoi-cellular-noise.md) | color-palette |
+| Fractals (Mandelbrot, Julia, 3D) | [fractal-rendering](../references/shader-techniques/fractal-rendering.md) | color-palette, polar-uv-manipulation |
+| Color grading / palettes | [color-palette](../references/shader-techniques/color-palette.md) | — |
+| Bloom / tone mapping / glitch | [post-processing](../references/shader-techniques/post-processing.md) | multipass-buffer |
+| Multi-pass ping-pong buffers | [multipass-buffer](../references/shader-techniques/multipass-buffer.md) | — |
+| Texture / sampling techniques | [texture-sampling](../references/shader-techniques/texture-sampling.md) | — |
+| Camera / matrix transforms | [matrix-transform](../references/shader-techniques/matrix-transform.md) | — |
+| Surface normals | [normal-estimation](../references/shader-techniques/normal-estimation.md) | — |
+| Polar coords / kaleidoscope | [polar-uv-manipulation](../references/shader-techniques/polar-uv-manipulation.md) | procedural-2d-pattern |
+| 2D shapes / UI from SDF | [sdf-2d](../references/shader-techniques/sdf-2d.md) | color-palette |
+| Procedural audio / music | [sound-synthesis](../references/shader-techniques/sound-synthesis.md) | — |
+| SDF tricks / optimization | [sdf-tricks](../references/shader-techniques/sdf-tricks.md) | sdf-3d, ray-marching |
+| Anti-aliased rendering | [anti-aliasing](../references/shader-techniques/anti-aliasing.md) | sdf-2d, post-processing |
+| Depth of field / motion blur / lens effects | [camera-effects](../references/shader-techniques/camera-effects.md) | post-processing, multipass-buffer |
+| Advanced texture mapping / no-tile textures | [texture-mapping-advanced](../references/shader-techniques/texture-mapping-advanced.md) | terrain-rendering, texture-sampling |
+| WebGL2 shader errors / debugging | [webgl-pitfalls](../references/shader-techniques/webgl-pitfalls.md) | — |
 
 ## Technique Index
 

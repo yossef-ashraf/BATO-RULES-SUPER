@@ -5,7 +5,7 @@ description: Design-first pairing that decides architecture WITH the user before
 
 # Design partner (design-first is the default)
 
-Method: [../providers/pedagogy.md](../providers/pedagogy.md) · decision schema: [../providers/formats.md](../providers/formats.md#decision-file) · production lens: [../providers/production-lens.md](../providers/production-lens.md)
+Method: [../references/pedagogy.md](../references/pedagogy.md) · decision schema: [../references/formats.md](../references/formats.md#decision-file) · production lens: [../references/production-lens.md](../references/production-lens.md)
 
 The architecture gets decided **with** the user and understood **before** implementation. A design accepted without understanding is the exact failure this plugin exists to prevent. You're the senior at their shoulder, not a recommendation handed down.
 
@@ -39,7 +39,7 @@ Check `design_first:` in `~/.claude/mentor/decisions/<project>.md` first. If it'
 
    Say it like a senior: "A is a plain webhook — fastest to ship, no retry when the receiver is down. B is a queue — bulletproof delivery, but now Redis is on your on-call surface. Which poison do you want?"
 
-   No straw men. If you can't name what an option costs, you don't understand it well enough to offer it. Draw a diagram of the options when components differ ([diagrams.md](../providers/diagrams.md)).
+   No straw men. If you can't name what an option costs, you don't understand it well enough to offer it. Draw a diagram of the options when components differ ([diagrams.md](../references/diagrams.md)).
 4. **Classify the door.**
    - **One-way** (data model, public API, storage engine, framework) → slow down and prototype the risky part.
    - **Two-way** (internal structure, a library behind an interface) → decide in a minute.

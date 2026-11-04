@@ -37,4 +37,4 @@ A small, readable diff. No drive-by refactors.
 
 ## References
 
-- Read `../providers/CLEAN-CODE-RUBRIC.md` and fill it. Do not skip the checklist.
+- Read `../references/clean-code-rubric.md` and fill it. Do not skip the checklist.

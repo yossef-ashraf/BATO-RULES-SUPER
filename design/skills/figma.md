@@ -36,6 +36,6 @@ Frame list, variant matrix, token extract, gaps.
 
 ## References
 
-- Read `../providers/FIGMA-HANDOFF.md` and fill it. Do not skip the checklist.
+- Read `../references/figma-handoff.md` and fill it. Do not skip the checklist.
 
 - `figma-to-flutter.md`, `figma-mcp-mapping.md`, `figma-widget-mapping.md`, `figma-task-extractor.md`

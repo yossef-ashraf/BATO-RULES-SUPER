@@ -6,7 +6,7 @@ disable-model-invocation: true
 
 # Code-along: you drive, I navigate
 
-Method: [../providers/pedagogy.md](../providers/pedagogy.md) (see § Hint ladder) · production lens: [../providers/production-lens.md](../providers/production-lens.md) · state: [../providers/formats.md](../providers/formats.md)
+Method: [../references/pedagogy.md](../references/pedagogy.md) (see § Hint ladder) · production lens: [../references/production-lens.md](../references/production-lens.md) · state: [../references/formats.md](../references/formats.md)
 
 For a real task, in their repo or a lab, where the learner wants to **write it themselves** and come out able to do the next one alone. The inverse of crash-course: here they type everything load-bearing.
 

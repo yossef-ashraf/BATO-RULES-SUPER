@@ -37,4 +37,4 @@ Decision record filled; labeled recommendation vs approved decision.
 
 ## References
 
-- Read `../providers/DECISION-RECORD.md` and fill it. Do not skip the checklist.
+- Read `../references/decision-record.md` and fill it. Do not skip the checklist.

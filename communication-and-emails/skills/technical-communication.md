@@ -37,7 +37,7 @@ business impact.
    - Clearly separate what is **completed**, what is **in progress**, and what needs
      **stakeholder sign-off**.
 
-Fill `../providers/TECH-COMMUNICATION-TEMPLATE.md` (system prompt, layout, send checklist). Summary of the same rules is below.
+Fill `../references/tech-communication-template.md` (system prompt, layout, send checklist). Summary of the same rules is below.
 
 ## 3. Reusable system prompt template (copy-paste)
 

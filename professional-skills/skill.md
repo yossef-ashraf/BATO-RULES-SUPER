@@ -24,4 +24,4 @@ metadata:
 | Meeting Insights Analyzer | `skills/meeting-insights-analyzer.md` |
 | Tailored Resume Generator | `skills/tailored-resume-generator.md` |
 
-Templates: `providers/`.
+Templates: `references/`.

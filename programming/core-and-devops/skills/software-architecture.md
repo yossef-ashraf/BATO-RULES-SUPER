@@ -41,4 +41,4 @@ A feature needs a home, a module is being split or merged, coupling is rising, o
 
 ## References
 
-- Read `../providers/SOFTWARE-ARCHITECTURE-CHECKLIST.md` and fill it. Do not skip the checklist.
+- Read `../references/software-architecture-checklist.md` and fill it. Do not skip the checklist.

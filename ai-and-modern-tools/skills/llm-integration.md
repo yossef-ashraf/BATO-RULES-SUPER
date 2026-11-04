@@ -37,4 +37,4 @@ Integration plan + threat notes + reuse of existing client.
 
 ## References
 
-- Read `../providers/LLM-INTEGRATION-CHECKLIST.md` and fill it. Do not skip the checklist.
+- Read `../references/llm-integration-checklist.md` and fill it. Do not skip the checklist.
