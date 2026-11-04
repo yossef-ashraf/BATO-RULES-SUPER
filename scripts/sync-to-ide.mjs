@@ -136,7 +136,7 @@ function rulesText(commands) {
   const list = commands.map((c) => `- /${c.name} — ${c.description}`).join('\n');
   return `# BATO Rules Super
 
-Skills are installed in \`${bundleRef}/\`. Before any task, pick the matching command, read \`${bundleRef}/commands/bato-<name>.md\` and follow it. Every command starts with \`${bundleRef}/commands/bato-md.md\` (known traps): warn the user with "⚠️ /bato-md:" before breaking one of them. If slash commands are not available, treat "/name" or "use BATO name" in the user's message the same way.
+Skills are installed in \`${bundleRef}/\`. Before any task, pick the matching command, read \`${bundleRef}/commands/bato-<name>.md\` and follow it. Every command starts with \`${bundleRef}/commands/bato-md.md\` (known traps): warn the user with "⚠️ /bato-md:" before breaking one of them. If slash commands are not available, treat "/bato-<name>" or "use bato-<name>" in the user's message the same way.
 
 ${list}
 
