@@ -6,7 +6,7 @@ disable-model-invocation: true
 
 # Quiz
 
-Method: [../providers/pedagogy.md](../providers/pedagogy.md) · MCQ rules: [../providers/mcq.md](../providers/mcq.md) · tracing: [../providers/formats.md](../providers/formats.md#root-cause-tracing)
+Method: [../references/pedagogy.md](../references/pedagogy.md) · MCQ rules: [../references/mcq.md](../references/mcq.md) · tracing: [../references/formats.md](../references/formats.md#root-cause-tracing)
 
 1. **Select 3–5 concepts** from the topic's progress file, or across all topics if none is named, by spaced repetition:
    1. `weak` first

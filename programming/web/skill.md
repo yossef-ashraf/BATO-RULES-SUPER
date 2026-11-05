@@ -25,14 +25,19 @@ Standards for fullstack web applications, Next.js review, and technical SEO/GEO 
 | SEO Content Optimization | `skills/seo-content-optimization.md` | Keyword cannibalization prevention, internal linking, schema markup |
 | WordPress Theme & Plugin Dev | `skills/wordpress-theme-plugin-development.md` | Block themes, custom post types, Gutenberg blocks, WP REST API |
 
-## Providers & Checklists
+## WordPress / WooCommerce Guards
 
-- `providers/web-architecture-checklist.md` — Fullstack web standards verification.
-- `providers/review-nextjs-clean-code.md` — Next.js clean code guidelines.
-- `providers/review-nextjs-performance.md` — Next.js caching, dynamic imports, bundle size.
-- `providers/review-nextjs-security.md` — Server Actions, auth boundaries, CSRF.
-- `providers/review-nextjs-template.md` — Next.js PR review report format.
-- `providers/seo-checks.md` — Technical SEO check catalog.
-- `providers/geo-checks.md` — Generative Engine Optimization for AI bots (GPTBot, ClaudeBot, Perplexity).
-- `providers/seo-geo-audit-template.md` — SEO/GEO audit markdown template.
-- `providers/seo-severity-rubric.md` — Audit severity evaluation and scoring.
+- `../review-and-security/skills/wp-guard/SKILL.md` — review pass for any WordPress plugin/theme/block code.
+- `../review-and-security/skills/woo-guard/SKILL.md` — review pass for WooCommerce orders, checkout, HPOS, money.
+
+## References & Checklists
+
+- `references/web-architecture-checklist.md` — Fullstack web standards verification.
+- `references/review-nextjs-clean-code.md` — Next.js clean code guidelines.
+- `references/review-nextjs-performance.md` — Next.js caching, dynamic imports, bundle size.
+- `references/review-nextjs-security.md` — Server Actions, auth boundaries, CSRF.
+- `references/review-nextjs-template.md` — Next.js PR review report format.
+- `references/seo-checks.md` — Technical SEO check catalog.
+- `references/geo-checks.md` — Generative Engine Optimization for AI bots (GPTBot, ClaudeBot, Perplexity).
+- `references/seo-geo-audit-template.md` — SEO/GEO audit markdown template.
+- `references/seo-severity-rubric.md` — Audit severity evaluation and scoring.

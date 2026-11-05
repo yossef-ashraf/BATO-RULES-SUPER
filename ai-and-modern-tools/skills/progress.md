@@ -6,7 +6,7 @@ disable-model-invocation: true
 
 # Progress: status and map
 
-State schema: [../providers/formats.md](../providers/formats.md)
+State schema: [../references/formats.md](../references/formats.md)
 
 ## `/mentor status`
 

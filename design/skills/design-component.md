@@ -15,7 +15,7 @@ description: Design a UI component spec to the house quality bar — anatomy, va
 Produce a complete component specification matching the project format.
 
 ## Steps
-1. Read `.claude/rules/components.md` → "Component Quality Bar" (the 8-state table) and "Atomic Design"; the always-on 8-state table is in `CLAUDE.md` → Non-Negotiables.
+1. Read `../../programming/mobile/references/platform/components.md` → "Component Quality Bar" (the 8-state table) and "Atomic Design"; the always-on 8-state table is in `CLAUDE.md` → Non-Negotiables.
 2. Check if it already exists: `${CLAUDE_SKILL_DIR}/../../../components/atoms.md`, `molecules.md`, `organisms.md`, `templates.md`, `navigation.md`, `feedback.md`, `forms-advanced.md`, `overlays.md`. Match the existing spec format.
 3. Pull the ARIA pattern from `${CLAUDE_SKILL_DIR}/../../../accessibility/aria-patterns.md` and contrast/target rules from `${CLAUDE_SKILL_DIR}/../../../accessibility/wcag-checklist.md`.
 4. Map every value to tokens (`${CLAUDE_SKILL_DIR}/../../../tokens/*.json`) — sizes via `sizing.json`, states via `states.json`.

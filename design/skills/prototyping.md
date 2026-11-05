@@ -36,4 +36,4 @@ Question, prototype scope, test script, findings.
 
 ## References
 
-- Read `../providers/PROTOTYPE-PLAN.md` and fill it. Do not skip the checklist.
+- Read `../references/prototype-plan.md` and fill it. Do not skip the checklist.

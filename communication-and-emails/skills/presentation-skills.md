@@ -36,4 +36,4 @@ Talk track + slide headlines + demo script + ask.
 
 ## References
 
-- Read `../providers/PRESENTATION-OUTLINE.md` and fill it. Do not skip the checklist.
+- Read `../references/presentation-outline.md` and fill it. Do not skip the checklist.

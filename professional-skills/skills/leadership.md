@@ -37,4 +37,4 @@ Goal, decision rights, risk board, update cadence.
 
 ## References
 
-- Read `../providers/LEADERSHIP-CANVAS.md` and fill it. Do not skip the checklist.
+- Read `../references/leadership-canvas.md` and fill it. Do not skip the checklist.

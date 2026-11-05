@@ -28,15 +28,12 @@ metadata:
 | Web Design | `skills/web-design.md` |
 | Responsive Design | `skills/responsive-design.md` |
 | Design Systems | `skills/design-systems.md` |
-| Design Systems & Tokens | `skills/design-systems-tokens.md` |
 | Design Tokens (Flutter / Multi-platform) | `skills/design-tokens.md` |
-| Color & Typography Tokens | `skills/color-and-typography.md` |
+| Color & Typography Tokens | `skills/color-theory.md` |
 | Typography | `skills/typography.md` |
-| Color Theory | `skills/color-theory.md` |
 | Color Palette Tuning | `skills/color-palette-tuning.md` |
-| Brand Guidelines | `skills/brand-guidelines.md` |
+| Brand Guidelines | `skills/brand-theme-guidelines.md` |
 | Brand Identity & Voice | `skills/brand-identity.md` |
-| Brand & Theme Guidelines | `skills/brand-theme-guidelines.md` |
 | Theme Factory & Presets | `skills/theme-factory.md` |
 | Banner & Social Creative Design | `skills/banner-design.md` |
 | Slides & HTML Presentations | `skills/slides-presentation.md` |
@@ -44,7 +41,6 @@ metadata:
 | Poster & Canvas Design | `skills/poster-canvas-design.md` |
 | Canvas Design | `skills/canvas-design.md` |
 | Wireframing | `skills/wireframing.md` |
-| Wireframing & User Flows | `skills/wireframing-user-flows.md` |
 | Prototyping | `skills/prototyping.md` |
 | Design-to-Dev Handoff | `skills/design-to-dev-handoff.md` |
 | UX Heuristics Review | `skills/ux-heuristics-review.md` |
@@ -80,14 +76,14 @@ metadata:
 - `scripts/contrast.py` — WCAG contrast, auto-fix, 50-900 tint/shade generator (Python 3).
 - `scripts/contrast.mjs` — WCAG contrast and scale generator (Node.js ESM).
 
-## Providers & Templates
+## References & Templates
 
-- `providers/color-tokens.md`
-- `providers/design-system-mapping.md`
-- `providers/figma-handoff.md`
-- `providers/prototype-plan.md`
-- `providers/responsive-breakpoints.md`
-- `providers/typography-scale.md`
-- `providers/ui-ux-heuristics.md`
-- `providers/web-design-brief.md`
-- `providers/wireframe-annotation.md`
+- `references/color-tokens.md`
+- `references/design-system-mapping.md`
+- `references/figma-handoff.md`
+- `references/prototype-plan.md`
+- `references/responsive-breakpoints.md`
+- `references/typography-scale.md`
+- `references/ui-ux-heuristics.md`
+- `references/web-design-brief.md`
+- `references/wireframe-annotation.md`

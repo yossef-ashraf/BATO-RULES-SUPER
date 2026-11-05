@@ -6,7 +6,7 @@ disable-model-invocation: true
 
 # Crash course: learn by watching it get built, then building on it
 
-Method: [../providers/pedagogy.md](../providers/pedagogy.md) · diagrams: [../providers/diagrams.md](../providers/diagrams.md) · MCQs: [../providers/mcq.md](../providers/mcq.md) · production lens: [../providers/production-lens.md](../providers/production-lens.md) · state: [../providers/formats.md](../providers/formats.md)
+Method: [../references/pedagogy.md](../references/pedagogy.md) · diagrams: [../references/diagrams.md](../references/diagrams.md) · MCQs: [../references/mcq.md](../references/mcq.md) · production lens: [../references/production-lens.md](../references/production-lens.md) · state: [../references/formats.md](../references/formats.md)
 
 The feel is a great video crash course: a presenter who talks while building, explains every decision, runs the code, breaks it on purpose, and fixes it. It differs from a video in three ways: the learner can interrupt anytime, predicts before each reveal, and takes the keyboard at the end of each chapter.
 
@@ -76,7 +76,7 @@ Add the chapter concepts to the graph with their edges, and save `## Crash cours
 | They say | You do |
 |---|---|
 | `pause`, `explain that line`, `wait what` | Stop. Explain the line or step at the current depth, using a trace or diagram. Then continue from exactly where you were. |
-| `rewind` | Re-explain the last step in a **different modality**; never replay the same words ([pedagogy.md](../providers/pedagogy.md#modalities-used-in-rotation)). |
+| `rewind` | Re-explain the last step in a **different modality**; never replay the same words ([pedagogy.md](../references/pedagogy.md#modalities-used-in-rotation)). |
 | `simpler` / `another way` / `deeper` / `why` | Per the pedagogy controls. |
 | `skip`, `faster` | Speedrun mode: sprint gear for the rest of the course. |
 | `your turn` | Hand over now. They write the rest of this chapter, and you review. |
@@ -92,5 +92,5 @@ Add the chapter concepts to the graph with their edges, and save `## Crash cours
 - The concepts learned, and their statuses.
 - The 3 fundamentals named across the course.
 - `git log --oneline` in the lab repo, so they can check out any chapter.
-- Offer an HTML recap page for big systems ([html-lesson.md](../providers/html-lesson.md)).
+- Offer an HTML recap page for big systems ([html-lesson.md](../references/html-lesson.md)).
 - Name what's next: the next chapter, a quiz, or a level-up check.

@@ -145,7 +145,7 @@ inaccessible is broken; consistent but confusing is the wrong pattern.
 |---|---|
 | Tokens, palettes, theming, dark mode, any colour decision | `.claude/rules/tokens-and-color.md` |
 | Type scale, line length, the 4px spacing rhythm | `.claude/rules/typography-and-spacing.md` |
-| Building any screen or component, composition, empty states | `.claude/rules/components.md` |
+| Building any screen or component, composition, empty states | `../../programming/mobile/references/platform/components.md` |
 | Auditing, or finishing any interactive element | `.claude/rules/accessibility.md` |
 | Generating code for React, Next.js, SwiftUI, or any adapter | `.claude/rules/frameworks.md` |
 | Design review, prototyping, research, handoff | `.claude/rules/review-and-research.md` |

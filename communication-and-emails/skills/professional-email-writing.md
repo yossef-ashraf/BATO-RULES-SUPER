@@ -38,6 +38,6 @@ Subject + body ready to send, placeholders visible, ask highlighted.
 
 ## References
 
-- Read `../providers/PROFESSIONAL-EMAIL-TEMPLATE.md` and fill it. Do not skip the checklist.
+- Read `../references/professional-email-template.md` and fill it. Do not skip the checklist.
 
 - Engineering incident/release emails: `technical-communication.md`

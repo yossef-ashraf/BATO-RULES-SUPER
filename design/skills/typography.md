@@ -35,4 +35,4 @@ Style → token table + overflow notes.
 
 ## References
 
-- Read `../providers/TYPOGRAPHY-SCALE.md` and fill it. Do not skip the checklist.
+- Read `../references/typography-scale.md` and fill it. Do not skip the checklist.

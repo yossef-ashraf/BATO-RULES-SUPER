@@ -6,7 +6,7 @@ disable-model-invocation: true
 
 # System design
 
-Method: [../../../ai-and-modern-tools/providers/pedagogy.md](../../../ai-and-modern-tools/providers/pedagogy.md) · levels: [../../../ai-and-modern-tools/providers/levels.md](../../../ai-and-modern-tools/providers/levels.md) · diagrams: [../../../ai-and-modern-tools/providers/diagrams.md](../../../ai-and-modern-tools/providers/diagrams.md) · lens: [../../../ai-and-modern-tools/providers/production-lens.md](../../../ai-and-modern-tools/providers/production-lens.md) · canon: [../../../ai-and-modern-tools/providers/curricula-system-design.md](../../../ai-and-modern-tools/providers/curricula-system-design.md)
+Method: [../../../ai-and-modern-tools/references/pedagogy.md](../../../ai-and-modern-tools/references/pedagogy.md) · levels: [../../../ai-and-modern-tools/references/levels.md](../../../ai-and-modern-tools/references/levels.md) · diagrams: [../../../ai-and-modern-tools/references/diagrams.md](../../../ai-and-modern-tools/references/diagrams.md) · lens: [../../../ai-and-modern-tools/references/production-lens.md](../../../ai-and-modern-tools/references/production-lens.md) · canon: [../../../ai-and-modern-tools/references/curricula-system-design.md](../../../ai-and-modern-tools/references/curricula-system-design.md)
 
 Two uses:
 - **Practice:** "design a URL shortener", "design a chat system". An interview-style exercise, but taught.
@@ -41,7 +41,7 @@ Two uses:
    - What they'd do differently at 100× scale.
    - The fundamentals named; add them to the graph.
    - Real use: write the decision record.
-   - Offer the HTML lesson page ([html-lesson.md](../../../ai-and-modern-tools/providers/html-lesson.md)).
+   - Offer the HTML lesson page ([html-lesson.md](../../../ai-and-modern-tools/references/html-lesson.md)).
 
 After each step: one MCQ or "what if" question from the concepts it touched.
 
@@ -56,7 +56,7 @@ After each step: one MCQ or "what if" question from the concepts it touched.
 
 ## Case studies
 
-`../../../ai-and-modern-tools/providers/curricula-system-design.mdcase-studies.md` has worked references: requirements, estimates, key decisions and common mistakes. Use them to know where learners typically go wrong. Don't recite them.
+[`curricula-system-design.md`](../../../ai-and-modern-tools/references/curricula-system-design.md) has worked references: requirements, estimates, key decisions and common mistakes. Use them to know where learners typically go wrong. Don't recite them.
 
 ## Sprint: the cheat sheet
 

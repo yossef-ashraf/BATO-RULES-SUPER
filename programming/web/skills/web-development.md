@@ -29,6 +29,6 @@ Modern fullstack web application standards, protocols, and deployment resilience
 
 ## References
 
-- Follow `../providers/WEB-ARCHITECTURE-CHECKLIST.md`.
+- Follow `../references/web-architecture-checklist.md`.
 - Next.js PR Review: `nextjs-pr-review.md`.
 - Technical SEO & GEO: `technical-seo-geo-audit.md`.

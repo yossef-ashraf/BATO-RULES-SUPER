@@ -37,4 +37,4 @@ Updated docs + list of commands you actually ran.
 
 ## References
 
-- Read `../providers/DOCUMENTATION-CHECKLIST.md` and fill it. Do not skip the checklist.
+- Read `../references/documentation-checklist.md` and fill it. Do not skip the checklist.

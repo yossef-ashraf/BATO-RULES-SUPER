@@ -36,4 +36,4 @@ Client-ready message with confirmed vs proposed clearly split.
 
 ## References
 
-- Read `../providers/CLIENT-COMMUNICATION-TEMPLATE.md` and fill it. Do not skip the checklist.
+- Read `../references/client-communication-template.md` and fill it. Do not skip the checklist.

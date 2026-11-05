@@ -26,17 +26,17 @@ A practical guide for building production-ready React Native and Expo applicatio
 
 Consult these resources as needed:
 
-- [references/navigation.md](../providers/references/navigation.md) — Expo Router: Stack, Tabs, NativeTabs (`headerLargeTitle`, `headerBackButtonDisplayMode`), links, modals, sheets, context menus
-- [references/components.md](../providers/references/components.md) — FlashList patterns, `expo-image`, safe areas (`contentInsetAdjustmentBehavior`), native controls, blur/glass effects, storage
-- [references/styling.md](../providers/references/styling.md) — StyleSheet, NativeWind/Tailwind, platform styles, theming, dark mode
-- [references/animations.md](../providers/references/animations.md) — Reanimated 3: entering/exiting, shared values, gestures, scroll-driven
-- [references/state-management.md](../providers/references/state-management.md) — Zustand (selectors, persist), Jotai (atoms, derived), React Query, Context
-- [references/forms.md](../providers/references/forms.md) — React Hook Form + Zod: validation, multi-step, dynamic arrays
-- [references/networking.md](../providers/references/networking.md) — fetch wrapper, React Query (optimistic updates), auth tokens, offline, API routes, webhooks
-- [references/performance.md](../providers/references/performance.md) — Profiling workflow, FlashList + `memo`, bundle analysis, TTI, memory leaks, animation perf
-- [references/testing.md](../providers/references/testing.md) — Jest, React Native Testing Library, E2E with Maestro
-- [references/native-capabilities.md](../providers/references/native-capabilities.md) — Camera, location, permissions (`use*Permissions` hooks), haptics, notifications, biometrics
-- [references/engineering.md](../providers/references/engineering.md) — Project layout (`components/ui/`, `stores/`, `services/`), path aliases, SDK upgrades, EAS build/submit, CI/CD, DOM components
+- [references/navigation.md](../references/platform/navigation.md) — Expo Router: Stack, Tabs, NativeTabs (`headerLargeTitle`, `headerBackButtonDisplayMode`), links, modals, sheets, context menus
+- [references/components.md](../references/platform/components.md) — FlashList patterns, `expo-image`, safe areas (`contentInsetAdjustmentBehavior`), native controls, blur/glass effects, storage
+- [references/styling.md](../references/platform/styling.md) — StyleSheet, NativeWind/Tailwind, platform styles, theming, dark mode
+- [references/animations.md](../references/platform/animations.md) — Reanimated 3: entering/exiting, shared values, gestures, scroll-driven
+- [references/state-management.md](../references/platform/state-management.md) — Zustand (selectors, persist), Jotai (atoms, derived), React Query, Context
+- [references/forms.md](../references/platform/forms.md) — React Hook Form + Zod: validation, multi-step, dynamic arrays
+- [references/networking.md](../references/platform/networking.md) — fetch wrapper, React Query (optimistic updates), auth tokens, offline, API routes, webhooks
+- [references/performance.md](../references/platform/performance.md) — Profiling workflow, FlashList + `memo`, bundle analysis, TTI, memory leaks, animation perf
+- [references/testing.md](../references/platform/testing.md) — Jest, React Native Testing Library, E2E with Maestro
+- [references/native-capabilities.md](../references/platform/native-capabilities.md) — Camera, location, permissions (`use*Permissions` hooks), haptics, notifications, biometrics
+- [references/engineering.md](../references/platform/engineering.md) — Project layout (`components/ui/`, `stores/`, `services/`), path aliases, SDK upgrades, EAS build/submit, CI/CD, DOM components
 
 ## Quick Reference
 
@@ -105,7 +105,7 @@ Then configure:
 3. Delete `App.tsx` and `index.ts`
 4. Create `app/_layout.tsx` as root Stack layout
 5. Create `app/(tabs)/_layout.tsx` for tab navigation
-6. Create route files in `app/(tabs)/` (see [navigation.md](../providers/references/navigation.md))
+6. Create route files in `app/(tabs)/` (see [navigation.md](../references/platform/navigation.md))
 
 For web support, also install: `npx expo install react-native-web react-dom @expo/metro-runtime`
 

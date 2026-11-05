@@ -36,4 +36,4 @@ A stakeholder-ready note using the provider template.
 
 ## References
 
-- Read `../providers/BUSINESS-COMMUNICATION-TEMPLATE.md` and fill it. Do not skip the checklist.
+- Read `../references/business-communication-template.md` and fill it. Do not skip the checklist.

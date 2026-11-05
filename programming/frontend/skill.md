@@ -26,45 +26,18 @@ World-class frontend engineering standards for web client applications and user 
 | React Component Patterns | `skills/react-component-patterns.md` | Compound components, render props, slot patterns, headless hooks |
 | Responsive CSS & Layout | `skills/responsive-css-layout.md` | CSS Grid, Flexbox, container queries, subgrid, fluid typography |
 | Web Accessibility (a11y) | `skills/web-accessibility-a11y.md` | WCAG 2.1 AA/AAA compliance, ARIA attributes, keyboard navigation |
-| Core Web Vitals Optimization | `skills/web-performance-core-web-vitals.md` | Deep dive into LCP, INP, CLS, TTFB, resource hints, image decoding |
 
-## 21st.dev Component & UI Intelligence Skills
+## UI Components & 21st.dev (moved to its own skill)
 
-Located in `skills/21st-dev/`:
-- `21st-cli-use` ([`skills/21st-dev/21st-cli-use/SKILL.md`](skills/21st-dev/21st-cli-use/SKILL.md)) — Search, install and pull code from 21st.dev catalog via `21st` CLI.
-- `21st-ai` ([`skills/21st-dev/21st-ai/SKILL.md`](skills/21st-dev/21st-ai/SKILL.md)) — Generate, sketch, and iteratively edit UI components with 21st AI.
-- `21st-registry` ([`skills/21st-dev/21st-registry/SKILL.md`](skills/21st-dev/21st-registry/SKILL.md)) — Publish and manage components, themes, and templates on 21st registry.
-- `21st-design-sync` ([`skills/21st-dev/21st-design-sync/SKILL.md`](skills/21st-dev/21st-design-sync/SKILL.md)) — Extract project design tokens and publish them as custom themes.
-- `21st-ui-build` ([`skills/21st-dev/21st-ui-build/SKILL.md`](skills/21st-dev/21st-ui-build/SKILL.md)) — Build project-aware UI from existing components and 21st inspiration.
-- `21st-ui-explore` ([`skills/21st-dev/21st-ui-explore/SKILL.md`](skills/21st-dev/21st-ui-explore/SKILL.md)) — Explore and discover component patterns and design paradigms.
-- `21st-ui-review` ([`skills/21st-dev/21st-ui-review/SKILL.md`](skills/21st-dev/21st-ui-review/SKILL.md)) — Review UI implementations for design fidelity, accessibility, and clean Tailwind styling.
+All ready-made React/shadcn components and the 21st.dev CLI/AI skills now live in one top-level skill:
+[`../../21st-dev/SKILL.md`](../../21st-dev/SKILL.md) — slash command `/bato-ui`.
 
-## Component Gallery (Interactive Production UI)
+## UI Review Loop
 
-Located in `components/`:
-- `action-toolbar` — Floating command/action toolbar with shortcut keys.
-- `animated-card-status-list` — Dynamic card status updates with fluid animations.
-- `ascii-art-effect` — Interactive ASCII text / matrix canvas renderer.
-- `beams-background` — High-performance Tailwind/SVG animated beam background.
-- `bento-card` — Modern grid-based Bento card layouts.
-- `checkbox` — Accessible, custom-animated checkbox component.
-- `fraud-card` — Enterprise fintech risk/fraud indicator card.
-- `gradient-stop` — Dynamic CSS mesh and gradient stop transitions.
-- `macos-desktop-portfolio` — macOS desktop window manager interface.
-- `multi-step-form` — Validated multi-step wizard form with state preservation.
-- `project-detail-view` — Comprehensive project overview and telemetry panel.
-- `reorder-list` — Smooth drag-and-drop reorderable list with layout animations.
-- `timeline` — Interactive vertical/horizontal chronological event timeline.
-- `todo-card` — Production task/checklist card with completion states.
-- `trello-kanban-board` — Complete Kanban task board with swimlanes and drag-drop.
-- `changelog` — Product release timeline and version changelog view.
-- `codebase` — Interactive repository tree and code viewer component.
-- `contact-us` — Validated contact and support inquiry interface.
-- `input-modal` — Accessible command/input dialog modal.
-- `otp-verification` — One-time password (OTP) verification input flow.
+- [`skills/ui-review-loop/SKILL.md`](skills/ui-review-loop/SKILL.md) — record a browser session of the UI, let the user annotate it, then fix from the feedback (Node 22+, `agent-browser` CLI).
 
-## Providers & Checklists
+## References & Checklists
 
-- `providers/frontend-architecture-checklist.md` — Structural verification before PR.
-- `providers/frontend-performance-checklist.md` — Core Web Vitals and bundle audit.
-- `providers/component-design-guidelines.md` — Component sizing, composition, and styling standards.
+- `references/frontend-architecture-checklist.md` — Structural verification before PR.
+- `references/frontend-performance-checklist.md` — Core Web Vitals and bundle audit.
+- `references/component-design-guidelines.md` — Component sizing, composition, and styling standards.

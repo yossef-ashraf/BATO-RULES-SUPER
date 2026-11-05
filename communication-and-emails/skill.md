@@ -31,4 +31,4 @@ metadata:
 | PRD / Spec Builder (To-Spec) | `skills/to-spec.md` |
 | Ticket Breakdown (To-Tickets) | `skills/to-tickets.md` |
 
-Templates: `providers/`.
+Templates: `references/`.

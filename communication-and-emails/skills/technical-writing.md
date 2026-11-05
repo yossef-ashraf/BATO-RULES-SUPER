@@ -37,4 +37,4 @@ A complete note with title, audience, steps/examples, and open questions.
 
 ## References
 
-- Read `../providers/TECHNICAL-WRITING-TEMPLATE.md` and fill it. Do not skip the checklist.
+- Read `../references/technical-writing-template.md` and fill it. Do not skip the checklist.

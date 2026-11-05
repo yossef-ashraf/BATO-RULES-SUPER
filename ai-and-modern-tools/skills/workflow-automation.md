@@ -37,4 +37,4 @@ Trigger → steps → side effects → disable switch.
 
 ## References
 
-- Read `../providers/WORKFLOW-AUTOMATION-MAP.md` and fill it. Do not skip the checklist.
+- Read `../references/workflow-automation-map.md` and fill it. Do not skip the checklist.

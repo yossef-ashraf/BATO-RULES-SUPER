@@ -37,4 +37,4 @@ Problem statement, killed hypotheses, chosen option, verification.
 
 ## References
 
-- Read `../providers/PROBLEM-SOLVING-LOOP.md` and fill it. Do not skip the checklist.
+- Read `../references/problem-solving-loop.md` and fill it. Do not skip the checklist.

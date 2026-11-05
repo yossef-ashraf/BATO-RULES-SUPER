@@ -54,4 +54,4 @@ Before shipping any frontend task:
 - [ ] No memory leaks; all subscriptions, event listeners, and abort controllers are cleaned up on unmount.
 - [ ] Responsive across mobile, tablet, and desktop viewports.
 - [ ] Screen reader tested with proper aria labels, roles, and focus traps on modals.
-- [ ] Completed checklist: `../providers/FRONTEND-ARCHITECTURE-CHECKLIST.md`.
+- [ ] Completed checklist: `../references/frontend-architecture-checklist.md`.

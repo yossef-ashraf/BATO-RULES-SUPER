@@ -23,11 +23,11 @@ Comprehensive standards for creating, extracting, formatting, and calculating bu
 | **Invoice & Receipt Organizer** | `invoice-organizer` | `skills/invoice-organizer.md` |
 | **Intelligent File Organizer** | `file-organizer` | `skills/file-organizer.md` |
 
-## Providers & Technical References
+## References & Technical References
 
-- `providers/docx-style-guide.md` — Professional corporate document typography and tables.
-- `providers/docx-js.md` — Programmatic Word document generation with `docx-js`.
-- `providers/ooxml.md` — Office Open XML (OOXML) specification and manipulation reference.
-- `providers/spreadsheet-formulas-contract.md` — Excel formula integrity and sheet structure.
-- `providers/presentation-layout-template.md` — High-impact slide presentation flow.
-- `providers/html2pptx.md` — HTML-to-PowerPoint conversion and layout rules.
+- `references/docx-style-guide.md` — Professional corporate document typography and tables.
+- `references/docx-js.md` — Programmatic Word document generation with `docx-js`.
+- `references/ooxml.md` — Office Open XML (OOXML) specification and manipulation reference.
+- `references/spreadsheet-formulas-contract.md` — Excel formula integrity and sheet structure.
+- `references/presentation-layout-template.md` — High-impact slide presentation flow.
+- `references/html2pptx.md` — HTML-to-PowerPoint conversion and layout rules.

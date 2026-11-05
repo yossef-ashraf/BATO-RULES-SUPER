@@ -5,7 +5,7 @@ description: Explain code the agent just wrote or changed — why this design, w
 
 # Explain the diff: never let generated code go un-understood
 
-Method: [../providers/pedagogy.md](../providers/pedagogy.md) · production lens: [../providers/production-lens.md](../providers/production-lens.md) · state: [../providers/formats.md](../providers/formats.md)
+Method: [../references/pedagogy.md](../references/pedagogy.md) · production lens: [../references/production-lens.md](../references/production-lens.md) · state: [../references/formats.md](../references/formats.md)
 
 The anti-dependency skill. Agent-written code the user can't explain is a liability they now own.
 
@@ -16,7 +16,7 @@ The last substantial change: `git diff`, or the edits made in this session. The 
 ## Shape (normal)
 
 1. **What changed, in 3 sentences.** The behaviour, not a file list.
-2. **The map.** A small diagram when the change spans components or has an order of operations ([diagrams.md](../providers/diagrams.md)).
+2. **The map.** A small diagram when the change spans components or has an order of operations ([diagrams.md](../references/diagrams.md)).
 3. **The load-bearing lines.** Walk the 2–5 lines that matter most. For each one:
    - what it does;
    - why it's this way;

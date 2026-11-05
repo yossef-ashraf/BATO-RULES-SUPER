@@ -6,6 +6,8 @@ license: Complete terms in LICENSE.txt
 
 # Skill Creator
 
+> **Note:** helper scripts mentioned here (`scripts/...`) come from the upstream version of this skill and are not shipped in BATO. Do not try to run them; follow the manual steps instead, or ask the user to install the upstream skill.
+
 This skill provides guidance for creating effective skills.
 
 ## About Skills

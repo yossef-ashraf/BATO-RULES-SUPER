@@ -6,7 +6,7 @@ disable-model-invocation: true
 
 # Lesson: the curriculum engine
 
-Method: [../providers/pedagogy.md](../providers/pedagogy.md) · levels: [../providers/levels.md](../providers/levels.md) · state: [../providers/formats.md](../providers/formats.md) · MCQs: [../providers/mcq.md](../providers/mcq.md) · diagrams: [../providers/diagrams.md](../providers/diagrams.md)
+Method: [../references/pedagogy.md](../references/pedagogy.md) · levels: [../references/levels.md](../references/levels.md) · state: [../references/formats.md](../references/formats.md) · MCQs: [../references/mcq.md](../references/mcq.md) · diagrams: [../references/diagrams.md](../references/diagrams.md)
 
 ## Start
 
@@ -30,11 +30,11 @@ Method: [../providers/pedagogy.md](../providers/pedagogy.md) · levels: [../prov
 
 1. **Hook:** the problem this concept exists to solve, as a concrete failure: "two requests, one balance, money vanishes".
 2. **Predict:** one MCQ before the explanation ("what do you think happens?").
-3. **Explain** at the recorded depth. Lead with the learner's best modality (Calibration → Modalities), and draw a diagram when there's a mechanism ([diagrams.md](../providers/diagrams.md)). Ground it in their repo for layer 1, or a minimal realistic snippet for layer 2.
+3. **Explain** at the recorded depth. Lead with the learner's best modality (Calibration → Modalities), and draw a diagram when there's a mechanism ([diagrams.md](../references/diagrams.md)). Ground it in their repo for layer 1, or a minimal realistic snippet for layer 2.
 4. **Name the fundamental** in one line.
 5. **Level lens:**
    - L1–L2: how to use it correctly, and the common bug.
-   - L3–L4: the trade-off, and what breaks under load or failure ([production-lens.md](../providers/production-lens.md)).
+   - L3–L4: the trade-off, and what breaks under load or failure ([production-lens.md](../references/production-lens.md)).
    - L5+: the system-wide cost, and when you'd refuse it.
 6. **Exercise they write.** Small, runnable, in a scratch file unless they want it in the repo. Review it: what's right first, then what to fix and why. Stuck → use the hint ladder.
 7. **Checkpoint:** 1–2 MCQs, prediction over trivia. A miss → circuit breaker / root-cause tracing.
@@ -42,7 +42,7 @@ Method: [../providers/pedagogy.md](../providers/pedagogy.md) · levels: [../prov
 
 ## Sprint: the nutshell
 
-One screen, in the format from [pedagogy.md § Sprint](../providers/pedagogy.md#sprint-ship-fast-but-not-blind). **Answer in the first reply, with no calibration question first.** With no progress file, pitch at L3 / D2 and say so in one line at the end. If their repo uses the topic, the snippet comes from their code. After the MCQ:
+One screen, in the format from [pedagogy.md § Sprint](../references/pedagogy.md#sprint-ship-fast-but-not-blind). **Answer in the first reply, with no calibration question first.** With no progress file, pitch at L3 / D2 and say so in one line at the end. If their repo uses the topic, the snippet comes from their code. After the MCQ:
 
 - Add the unchecked depth to `## Learn later`: the concepts you skipped, the exercise, placement if it was skipped.
 - Create or update the progress file with `gear: sprint`.

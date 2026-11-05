@@ -6,7 +6,7 @@ disable-model-invocation: true
 
 # Assess: placement and level-up
 
-Method: [../providers/pedagogy.md](../providers/pedagogy.md) · rubric: [../providers/levels.md](../providers/levels.md) · MCQ rules: [../providers/mcq.md](../providers/mcq.md) · state: [../providers/formats.md](../providers/formats.md)
+Method: [../references/pedagogy.md](../references/pedagogy.md) · rubric: [../references/levels.md](../references/levels.md) · MCQ rules: [../references/mcq.md](../references/mcq.md) · state: [../references/formats.md](../references/formats.md)
 
 Frame it honestly and lightly: "a few quick questions so I pitch this right, not an exam". The result is a teaching setting, never a grade. Show it that way.
 

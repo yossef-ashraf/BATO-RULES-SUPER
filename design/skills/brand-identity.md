@@ -91,7 +91,7 @@ intentional, re-run with `--force`.
 | Script | Purpose |
 |--------|---------|
 | `scripts/inject-brand-context.cjs` | Extract brand context for prompt injection |
-| `scripts/sync-brand-to-tokens.cjs` | Sync brand-guidelines.md → design-tokens.json/css |
+| `scripts/sync-brand-to-tokens.cjs` | Sync brand-theme-guidelines.md → design-tokens.json/css |
 | `scripts/validate-asset.cjs` | Validate asset naming, size, format |
 | `scripts/extract-colors.cjs` | Extract and compare colors against palette |
 

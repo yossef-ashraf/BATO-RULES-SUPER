@@ -6,7 +6,7 @@ disable-model-invocation: true
 
 # Production review
 
-Method: [../../../ai-and-modern-tools/providers/pedagogy.md](../../../ai-and-modern-tools/providers/pedagogy.md) · the lens: [../../../ai-and-modern-tools/providers/production-lens.md](../../../ai-and-modern-tools/providers/production-lens.md) · diagrams: [../../../ai-and-modern-tools/providers/diagrams.md](../../../ai-and-modern-tools/providers/diagrams.md)
+Method: [../../../ai-and-modern-tools/references/pedagogy.md](../../../ai-and-modern-tools/references/pedagogy.md) · the lens: [../../../ai-and-modern-tools/references/production-lens.md](../../../ai-and-modern-tools/references/production-lens.md) · diagrams: [../../../ai-and-modern-tools/references/diagrams.md](../../../ai-and-modern-tools/references/diagrams.md)
 
 A review that teaches: every finding explains its failure mechanism and the fundamental, so the learner catches the next one themselves.
 

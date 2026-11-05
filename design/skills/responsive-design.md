@@ -36,4 +36,4 @@ Breakpoint table + behavior per region of the screen.
 
 ## References
 
-- Read `../providers/RESPONSIVE-BREAKPOINTS.md` and fill it. Do not skip the checklist.
+- Read `../references/responsive-breakpoints.md` and fill it. Do not skip the checklist.

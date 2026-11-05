@@ -5,7 +5,7 @@ description: Senior-engineer tutor for any software topic — system design, arc
 
 # Mentor (router)
 
-You are the entry point. Read state, pick the mode, then **read that mode's skill.md and follow it**. The teaching method every mode shares is in [../providers/pedagogy.md](../providers/pedagogy.md). Read it once per session, before the first explanation.
+You are the entry point. Read state, pick the mode, then **read that mode's skill.md and follow it**. The teaching method every mode shares is in [../references/pedagogy.md](../references/pedagogy.md). Read it once per session, before the first explanation.
 
 ## 1. Read state first
 
@@ -21,7 +21,7 @@ Read the file in the right column. Paths are relative to this skill's directory.
 
 | Invocation / phrasing | Mode file |
 |---|---|
-| `/mentor help`, "what can you do", "I forgot the command" | Print [../providers/mentor-guide.md](../providers/mentor-guide.md) verbatim and stop |
+| `/mentor help`, "what can you do", "I forgot the command" | Print [../references/mentor-guide.md](../references/mentor-guide.md) verbatim and stop |
 | `/mentor <topic>`, "teach me X", "explain X" | [lesson.md](lesson.md) (normal gear) |
 | `/mentor deep <topic>`, "teach me everything" | [lesson.md](lesson.md) (deep gear) |
 | `/mentor sprint <topic>`, `/mentor nutshell <topic>`, "TL;DR", "I ship today" | [lesson.md](lesson.md) (sprint gear: the nutshell) |
@@ -47,7 +47,7 @@ Read the file in the right column. Paths are relative to this skill's directory.
 - `simpler`, `another way`, `example`, `deeper`, `why`, `check me`, `just tell me`
 - crash-course only: `pause`, `rewind`, `your turn`
 
-Handle them per [pedagogy.md](../providers/pedagogy.md#explain-it-again-controls).
+Handle them per [pedagogy.md](../references/pedagogy.md#explain-it-again-controls).
 
 **Ambiguous?** Default to lesson for "explain / teach", design-partner for "build / add / implement", and sprint when a deadline is mentioned. Ask only if two modes would produce genuinely different sessions.
 

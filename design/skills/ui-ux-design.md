@@ -37,6 +37,6 @@ Flow + state matrix + critique + open questions.
 
 ## References
 
-- Read `../providers/UI-UX-HEURISTICS.md` and fill it. Do not skip the checklist.
+- Read `../references/ui-ux-heuristics.md` and fill it. Do not skip the checklist.
 
 - Flutter: `coding-standards`, `accessibility`, `rtl-arabic` in this bundle

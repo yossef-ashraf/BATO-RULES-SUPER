@@ -674,7 +674,7 @@ The latest evolution adds emotion-driven UX through:
 | Productivity | Clean & Focused | Minimal, high contrast |
 | E-commerce | Conversion-focused | Clear CTAs, scannable |
 
-See [Design Style Guide](../providers/references/design-style-guide.md) for detailed style profiles.
+See [Design Style Guide](../references/platform/design-style-guide.md) for detailed style profiles.
 
 ### Quick Reference: Key Specifications
 
@@ -772,14 +772,14 @@ See [Design Style Guide](../providers/references/design-style-guide.md) for deta
 
 | Topic | Reference |
 |-------|-----------|
-| Colors, Typography, Spacing, Shapes | [Visual Design](../providers/references/visual-design.md) |
-| Animation & Transitions | [Motion System](../providers/references/motion-system.md) |
-| Accessibility Guidelines | [Accessibility](../providers/references/accessibility.md) |
-| Large Screens & Foldables | [Adaptive Screens](../providers/references/adaptive-screens.md) |
-| Android Vitals & Performance | [Performance & Stability](../providers/references/performance-stability.md) |
-| Privacy & Security | [Privacy & Security](../providers/references/privacy-security.md) |
-| Audio, Video, Notifications | [Functional Requirements](../providers/references/functional-requirements.md) |
-| App Style by Category | [Design Style Guide](../providers/references/design-style-guide.md) |
+| Colors, Typography, Spacing, Shapes | [Visual Design](../references/platform/visual-design.md) |
+| Animation & Transitions | [Motion System](../references/platform/motion-system.md) |
+| Accessibility Guidelines | [Accessibility](../references/platform/accessibility.md) |
+| Large Screens & Foldables | [Adaptive Screens](../references/platform/adaptive-screens.md) |
+| Android Vitals & Performance | [Performance & Stability](../references/platform/performance-stability.md) |
+| Privacy & Security | [Privacy & Security](../references/platform/privacy-security.md) |
+| Audio, Video, Notifications | [Functional Requirements](../references/platform/functional-requirements.md) |
+| App Style by Category | [Design Style Guide](../references/platform/design-style-guide.md) |
 
 ---
 
@@ -859,7 +859,7 @@ android {
 | UI Automator       | `src/androidTest/` | Device/Emulator         | ~seconds             | System dialogs, notifications, multi-app         |
 | Managed Device     | `src/androidTest/` | Gradle-managed AVD      | ~minutes (first run) | CI, matrix testing across API levels             |
 
-See [Testing](../providers/references/testing.md) for detailed examples, code patterns, and Gradle Managed Device configuration.
+See [Testing](../references/platform/testing.md) for detailed examples, code patterns, and Gradle Managed Device configuration.
 
 ### 8.3 Testing Commands
 

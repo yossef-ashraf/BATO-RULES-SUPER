@@ -21,8 +21,8 @@ performance / clean-code depth. One skill, three targets:
 | **Pre-push** — local uncommitted / unpushed changes | one Markdown report + PASS/WARN/FAIL scorecard + push recommendation | `PRE_PUSH_REVIEW.md` |
 
 Reference material (read when the diff touches the area):
-`../providers/REVIEW-SECURITY.md`, `../providers/REVIEW-PERFORMANCE.md`, `../providers/REVIEW-CLEAN-CODE.md`,
-`../providers/REVIEW-SCORING.md`, and the two report templates, all in `../providers/`.
+`../references/review-security.md`, `../references/review-performance.md`, `../references/review-clean-code.md`,
+`../references/review-scoring.md`, and the two report templates, all in `../references/`.
 
 ---
 
@@ -199,7 +199,7 @@ usually **Blocker**.
 
 Apply on top of Phase 4 when the diff touches these areas.
 
-**Security** — read `../providers/REVIEW-SECURITY.md`. At minimum: authz on every privileged entry
+**Security** — read `../references/review-security.md`. At minimum: authz on every privileged entry
 point (Policies/Gates/`authorize`/`can`/FormRequest `authorize()`); mass assignment
 (`$fillable`/`$guarded`, `$request->all()` into `create`/`update`); SQL injection (`DB::raw`,
 `whereRaw`, `orderByRaw`, dynamic columns); XSS (`{!! !!}`, `Js::from`, `HtmlString`); CSRF /
@@ -209,13 +209,13 @@ rate limiting on login/reset/OTP/upload/webhook + webhook signature checks; file
 validation; data leakage from over-broad resources or missing tenant/user scoping. Every
 security finding must describe a reachable attack or failure path.
 
-**Performance** — read `../providers/REVIEW-PERFORMANCE.md`. N+1; queries in loops; `SELECT *` on
+**Performance** — read `../references/review-performance.md`. N+1; queries in loops; `SELECT *` on
 wide tables; unbounded result sets that need `chunk`/`cursor`/pagination; missing indexes for
 new filter/sort/FK columns; redundant queries; expensive synchronous work that should be
 queued; caching correctness (per-user/tenant keys, invalidation on writes); over- and
 under-eager-loading; Octane static/singleton state leakage.
 
-**Clean code** — read `../providers/REVIEW-CLEAN-CODE.md`. Names/intent/cohesion per PSR-12; correct
+**Clean code** — read `../references/review-clean-code.md`. Names/intent/cohesion per PSR-12; correct
 separation of concerns without inventing layers; risky duplication vs premature abstraction;
 type safety (param/return/property types, enums, readonly, DTOs); predictable error handling
 and transactions around multi-step writes; Eloquent idioms; dead code / magic values / stale
@@ -252,7 +252,7 @@ categories — file it under primary impact, cross-reference the rest.
 - **Approve** — no substantiated issues in scope.
 
 ### Pre-push → scorecard + push recommendation
-Read `../providers/REVIEW-SCORING.md` and apply mechanically. Per measurement (Security, Performance,
+Read `../references/review-scoring.md` and apply mechanically. Per measurement (Security, Performance,
 Clean Code — and Standards), count confirmed (High/Medium confidence) findings by severity:
 - **FAIL** if any Critical or High · **WARN** if a Medium, or 3+ Low · else **PASS**.
 
@@ -270,8 +270,8 @@ The verdict/recommendation follows the evidence, not the comment count.
 
 - **Self-review:** no file. In chat: findings grouped Blocker → Should fix → Nit (file:line,
   what's wrong, the fix), then the verdict line.
-- **PR:** fill `../providers/REVIEW-TEMPLATE-PR.md`. H1 `# Laravel PR Code Review`.
-- **Pre-push:** fill `../providers/REVIEW-TEMPLATE-PRE-PUSH.md`, including the Scorecard
+- **PR:** fill `../references/review-template-pr.md`. H1 `# Laravel PR Code Review`.
+- **Pre-push:** fill `../references/review-template-pre-push.md`, including the Scorecard
   and push recommendation.
 
 One report only — never split security/performance/clean-code into separate files. Include all

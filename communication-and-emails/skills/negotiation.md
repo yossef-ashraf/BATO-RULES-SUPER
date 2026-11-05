@@ -37,4 +37,4 @@ Prep note + proposed packages + recap draft.
 
 ## References
 
-- Read `../providers/NEGOTIATION-PREP.md` and fill it. Do not skip the checklist.
+- Read `../references/negotiation-prep.md` and fill it. Do not skip the checklist.

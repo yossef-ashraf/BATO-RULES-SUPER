@@ -37,4 +37,4 @@ Ordered list with timeboxes and a cut line.
 
 ## References
 
-- Read `../providers/TIMEBOX-PLAN.md` and fill it. Do not skip the checklist.
+- Read `../references/timebox-plan.md` and fill it. Do not skip the checklist.
