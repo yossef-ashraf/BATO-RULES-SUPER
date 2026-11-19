@@ -1,3 +1,3 @@
-# BATO Rules Super — Claude Code
+# BATO Rules Super — Claude Code Adapter
 
-Follow [`AGENTS.md`](./AGENTS.md). Slash commands live in [`commands/`](./commands/) (`/bato` lists them, `/bato-md` is the warnings checklist).
+Claude Code entry point for the shared BATO rules. Follow [`AGENTS.md`](./AGENTS.md); do not maintain a separate Claude-only policy. Slash commands live in [`commands/`](./commands/) (`/bato` lists them, `/bato-md` is the warnings checklist).

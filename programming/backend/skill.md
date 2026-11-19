@@ -28,26 +28,50 @@ Never run `git push` or open a PR on your own initiative. Ask directly, get an e
 - **Repository / Queries:** Exclusively for DB access (CRUD). `DB::transaction` belongs here.
 - **Model:** Schema definitions, relations, casts, and scopes.
 
-## Skills
+## Specialties & Skills
+
+Load every skill that directly covers the task; combine specialties when a change crosses their boundaries.
+
+### Service Architecture & APIs
 
 | Skill | Path | Focus |
 |-------|------|-------|
 | Backend Development | `skills/backend-development.md` | Global server engineering, boundaries, authz, logging |
-| API Development | `skills/api-development.md` | REST, versioning, rate limiting, idempotency keys, error schemas |
-| Database Design | `skills/database-design.md` | Normalization, indexing, ACID transactions, migrations |
-| Ticket & Bug Analysis | `skills/ticket-analysis.md` | Pre-flight check, file list bounding, scoping, reproducing bugs |
 | Coding Standards | `skills/coding-standards.md` | Layered architecture, enums, performance, recurring mistakes guardrail |
-| Comment Cleanup | `skills/comment-cleanup.md` | Zero comments standard, docblock ordering |
+| API Development | `skills/api-development.md` | REST, versioning, rate limiting, idempotency keys, error schemas |
+| API Validation & Errors | `skills/api-validation-error-handling.md` | Strict RFC-7807 error responses, schema validation pipelines |
+
+### Identity & Access
+
+| Skill | Path | Focus |
+|-------|------|-------|
+| Authentication & Authz | `skills/authentication-authorization.md` | JWT/OAuth2 flows, RBAC/ABAC policies, token rotation |
+
+### Data & Persistence
+
+| Skill | Path | Focus |
+|-------|------|-------|
 | Data Modeling & Enums | `skills/data-modeling.md` | Enterprise business schemas, domain terminology, status enums |
-| Code Review | `skills/code-review.md` | Self-review, PR review report, pre-push scorecard |
+| Database Design | `skills/database-design.md` | Normalization, indexing, ACID transactions, migrations |
 | Indexing Strategy | `skills/indexing-strategy.md` | B-tree, covering indexes, partial indexes, cardinality, EXPLAIN plans |
 | Safe DB Migrations | `skills/safe-database-migrations.md` | Zero-downtime migrations, lock avoidance, rollback safety |
 | SQL Query Optimization | `skills/sql-query-optimization.md` | Eliminating N+1, index hints, temp table reduction, join pruning |
 | Transactions & Concurrency | `skills/transactions-and-concurrency.md` | Isolation levels, optimistic/pessimistic locking, deadlocks |
-| API Validation & Errors | `skills/api-validation-error-handling.md` | Strict RFC-7807 error responses, schema validation pipelines |
-| Authentication & Authz | `skills/authentication-authorization.md` | JWT/OAuth2 flows, RBAC/ABAC policies, token rotation |
+
+### Reliability & Runtime Performance
+
+| Skill | Path | Focus |
+|-------|------|-------|
 | Background Jobs & Queues | `skills/background-jobs-queues.md` | Distributed queues, worker scaling, dead-letter queues, backoff |
 | Caching Strategies | `skills/caching-strategies.md` | Cache-aside, write-through, TTL strategies, stampede protection |
+
+### Analysis & Quality
+
+| Skill | Path | Focus |
+|-------|------|-------|
+| Ticket & Bug Analysis | `skills/ticket-analysis.md` | Pre-flight check, file list bounding, scoping, reproducing bugs |
+| Comment Cleanup | `skills/comment-cleanup.md` | Zero comments standard, docblock ordering |
+| Code Review | `skills/code-review.md` | Self-review, PR review report, pre-push scorecard |
 
 ## References & Checklists
 

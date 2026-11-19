@@ -5,15 +5,17 @@
 مهارات وقواعد هندسية لوكلاء الذكاء الاصطناعي (Claude Code، Codex، Cursor، Copilot، Windsurf، Gemini، Antigravity).
 **كل قسم ليه أمر واحد**، ومش هتحتاج تلف في الفولدرات عشان تلاقي مهارة.
 
+القواعد محايدة للأداة ومصدرها الموحد هو [`AGENTS.md`](AGENTS.md). سكربت `sync-to-ide.mjs` بيضيف نقطة الدخول الأصلية للوكلاء المدعومين، وكلها بتستخدم نفس الحزمة والسياسة. أي وكيل تاني يقدر يقرا `AGENTS.md` مباشرة أو يستخدم أمر `bato-<name>`.
+
 > English version: [`README.md`](README.md). النسخة دي ترجمة احتياطي، ولو فيه اختلاف بين النسختين فالإنجليزي هو المرجع.
 
 ## البداية السريعة
 
-1. **ثبّت BATO في مشروعك** (أو استخدم `--global` عشان يشتغل في كل مشاريعك):
+1. **ثبّت BATO في مشروعك** (أو استخدم `--global` للأدوات المدعومة على مستوى المستخدم):
    ```bash
    node scripts/sync-to-ide.mjs /path/to/your/project
    ```
-2. **افتح الـ agent في المشروع واكتب** `/bato`، وهيعرض لك كل الأوامر.
+2. **افتح الـ agent في المشروع واكتب** `/bato`، هيسألك عن المجال؛ ولو اخترت Web هيسألك الشغل Back-end ولا Front-end ولا Full-stack أو مش متأكد.
 3. **اشتغل من خلال أمر**، مثلًا `/bato-backend ضيف pagination للـ users API`.
 4. **قبل الـ commit اكتب** `/bato-md`، وهو يراجع تعديلاتك على الأخطاء المعروفة.
 
@@ -27,20 +29,22 @@
 | **قول اسم الأمر** | `use bato-backend: ضيف endpoint للاسترجاع` | لو الأداة مافيهاش slash commands أو إنت في شات عادي |
 | **قول اسم الملف** | `اقرا .bato/programming/backend/skills/safe-database-migrations.md وضيف العمود` | لو عارف المهارة بالظبط |
 
-اللي بيحصل لما تشغّل أمر:
+اللي بيحصل لما تستخدم `/bato`:
 
-1. الـ agent بيقرا [`commands/bato-md.md`](commands/bato-md.md) (قايمة الأخطاء)، وبيحذرك بـ **`⚠️ /bato-md: #N`** قبل ما يكسر أي قاعدة.
-2. بيختار من جدول الأمر الصفوف اللي تخص مهمتك بس، ويقرا ملفاتها.
-3. قبل ما يقول "خلصت" بيشغّل الفحوصات اللي المهارات دي طالباها.
+1. `/bato` بيسأل عن مجال التاسك. لو اخترت Web، بيسأل عن الطبقة. ولو الطلب واسع، ممكن يعرض التخصصات المناسبة من التصنيف؛ واختيار «مش متأكد» يخلي الـ agent يستنتجها من التاسك والمشروع. الأسئلة بتكون واحدة واحدة.
+2. قبل تنفيذ التاسك المختار، الـ agent بيقرا [`commands/bato-md.md`](commands/bato-md.md) وبيحذرك بـ **`⚠️ /bato-md: #N`** قبل ما يكسر قاعدة مناسبة.
+3. بيقرا فهرس التصنيف، ويحدد التخصصات المناسبة، وبعدها يحمّل كل ملفات المهارات المطلوبة للتاسك من غير مهارات ملهاش علاقة. بيجمع أكتر من تخصص لما التاسك يحتاج ده.
+4. قبل ما يقول "خلصت" بيشغّل الفحوصات اللي المهارات دي طالباها.
 
-لو كتبت الأمر من غير كلام بعده (زي `/bato-backend` لوحده)، هيعرض لك جدول الأمر ويسألك عاوز إيه.
+لو كتبت `/bato` من غير تفاصيل، هيبدأ بسؤال المجال وبعدها يسألك عن التاسك. استخدم `/bato list commands` لعرض كل الأوامر. الأمر المتخصص من غير تاسك بيعرض جدوله ويسألك عاوز إيه.
 
 ## الأمرين المميزين
 
-### `/bato`: المساعدة والاختيار التلقائي
+### `/bato`: الأسئلة التفاعلية واختيار المهارات تلقائيًا
 
-- `/bato` لوحده بيعرض كل الأوامر.
-- `/bato <المهمة>` بيختار لك الأمر المناسب، أو أكتر من أمر لو المهمة محتاجة. مثلًا `/bato صفحة الـ checkout بطيئة والـ SQL تقيل` هيشغّل `/bato-frontend` و `/bato-backend`.
+- `/bato` بيبدأ أسئلة اختيار المجال. `/bato list commands` بيعرض كل الأوامر.
+- `/bato <المهمة>` بيسأل عن المجال، ولو اخترت Web بيسأل عن الطبقة. بيسأل عن التخصص بس لو وصف التاسك سايب أكتر من اختيار منطقي.
+- BATO بيقرا فهرس التصنيف وبيحمّل كل المهارات اللازمة للتخصصات اللي التاسك محتاجها، من غير تحميل التصنيف كله.
 - لو ملقاش أمر مناسب، بيدوّر في [`catalog.md`](catalog.md) ويقولك استخدم أنهي ملف.
 
 ### `/bato-md`: التحذيرات (الأخطاء اللي بنقع فيها)
@@ -342,7 +346,7 @@
 
 ### `/bato-ai`
 
-أدوات الـ AI: الـ prompts، دمج LLM في التطبيق، MCP servers، عمل skills جديدة، الأتمتة، التعليم والاختبارات، شرح diff.
+أدوات الـ AI: الـ prompts، دمج LLM في التطبيق، MCP servers، إنشاء أو مراجعة أو تحسين الـ skills ومسارات الوصول ليها، الأتمتة، التعليم والاختبارات، شرح diff.
 
 **التشغيل:**
 
@@ -355,7 +359,7 @@
 | كتابة الـ Prompts | [`ai-and-modern-tools/skills/prompt-engineering.md`](ai-and-modern-tools/skills/prompt-engineering.md) |
 | دمج LLM في تطبيق | [`ai-and-modern-tools/skills/llm-integration.md`](ai-and-modern-tools/skills/llm-integration.md) |
 | اعمل MCP server | [`ai-and-modern-tools/skills/mcp-builder.md`](ai-and-modern-tools/skills/mcp-builder.md) |
-| اعمل skill جديدة | [`ai-and-modern-tools/skills/skill-creator.md`](ai-and-modern-tools/skills/skill-creator.md) |
+| أنشئ أو راجع أو حسّن skill ومسار الوصول ليها | [`ai-and-modern-tools/skills/skill-creator.md`](ai-and-modern-tools/skills/skill-creator.md) |
 | الأتمتة / الـ workflows | [`ai-and-modern-tools/skills/ai-automation.md`](ai-and-modern-tools/skills/ai-automation.md) + [`ai-and-modern-tools/skills/workflow-automation.md`](ai-and-modern-tools/skills/workflow-automation.md) |
 | علّمني / امتحني | [`ai-and-modern-tools/skills/mentor.md`](ai-and-modern-tools/skills/mentor.md) |
 | اشرح diff | [`ai-and-modern-tools/skills/explain-the-diff.md`](ai-and-modern-tools/skills/explain-the-diff.md) |
@@ -474,7 +478,7 @@ node scripts/build-catalog.mjs                           # إعادة بناء c
 node scripts/check-links.mjs                             # التأكد إن كل اللينكات الداخلية شغالة
 ```
 
-`sync-to-ide.mjs` بينسخ كل حاجة في `.bato/` ويحط الأوامر في `.claude/commands` و `.cursor/commands` و `.windsurf/workflows` و `.github/prompts` و `.gemini/commands`، ومع `--global` بيحطها كمان في `~/.codex/prompts`. ومش بيكتب فوق أي ملف إنت عامله إلا مع `--force`، وساعتها بيحتفظ بنسخة `.bato-backup`.
+في تثبيت المشروع، `sync-to-ide.mjs` بينسخ الحزمة إلى `.bato/` ويثبت الأوامر لـClaude Code وCursor وWindsurf وCopilot وGemini CLI، ويضيف نقاط دخول للقواعد المشتركة: `CLAUDE.md` لـClaude Code، و`AGENTS.md` لـCodex/Copilot، و`.cursorrules` لـCursor، و`.windsurfrules` لـWindsurf، و`.github/copilot-instructions.md` لـCopilot، و`GEMINI.md` لـGemini CLI. ومع `--global` يضيف القواعد المشتركة لـClaude Code وCodex وGemini CLI. كل نقاط الدخول بتستخدم نفس السياسة، ومفيش قواعد خاصة بـClaude وحده. الملفات الموجودة بتفضل زي ما هي إلا مع `--force`، وساعتها بيتحفظ منها backup باسم `.bato-backup`.
 
 ## إزاي تضيف حاجة
 

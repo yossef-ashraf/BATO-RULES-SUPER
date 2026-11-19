@@ -21,38 +21,62 @@ Foundational engineering disciplines, distributed systems architectures, and man
 
 ---
 
-## Skills
+## Specialties & Skills
+
+Load the skills needed for the deliverable; combine specialties when the task crosses them.
+
+### Planning, Debugging & Code Quality
+
+| Skill | Path | Focus |
+|-------|------|-------|
+| Writing Plans | `skills/writing-plans.md` | صياغة خطط تنفيذية محكمة قبل كتابة الكود |
+| Executing Plans | `skills/executing-plans.md` | تنفيذ الخطط خطوة بخطوة مع تدقيق المربعات |
+| **Systematic Debugging** | `skills/systematic-debugging.md` | **إلزامي:** التشخيص الجذري قبل اقتراح أي إصلاح |
+| Pair-Debugging (Socratic) | `skills/pair-debugging.md` | التشخيص السقراطي الثنائي وتوجيه المطور لاكتشاف السبب الجذري |
+| Clean Code | `skills/clean-code.md` | كود نظيف، دوال مركزة، أسماء معبرة، وصفر كومنتات |
+| **Receiving Code Review** | `skills/receiving-code-review.md` | **إلزامي:** التدقيق التقني في الملاحظات بدون موافقة عمياء |
+| **Requesting Code Review** | `skills/requesting-code-review.md` | الفحص الذاتي وطلب المراجعة المنظمة قبل الدمج |
+
+### Software & System Architecture
+
+| Skill | Path | Focus |
+|-------|------|-------|
+| Software Architecture | `skills/software-architecture.md` | فصل الاهتمامات، التماسك، والحدود المعمارية |
+| System Design | `skills/system-design.md` | النظم الموزعة، موازنة الحمل، الكاش، والتقسيم |
+| Design Patterns | `skills/design-patterns.md` | أنماط GoF والتطبيق العملي دون تعقيد زائد |
+| Architecture Decision Records | `skills/architecture-decision-records.md` | توثيق القرارات المعمارية بنظام ADRs (Context, Decision, Consequences) |
+| Monolith vs Microservices | `skills/monolith-vs-microservices.md` | تقييم حدود الخدمات، شبكات الاتصال، وتكاليف التعقيد التشغيلي |
+| SOLID & Clean Architecture | `skills/solid-clean-architecture.md` | مبادئ SOLID الخمسة، عزل النطاق، وانعكاس التبعيات Dependency Inversion |
+| Socratic System Design | `skills/socratic-system-design.md` | تصميم النظم التفاعلي وحسابات السعة والتدرج ونقاط الانهيار |
+| **Archify Diagrams** | `skills/archify/SKILL.md` | توليد مخططات معمارية / Sequence / ERD / Workflow كـ HTML تفاعلي (يحتاج Node 18+) |
+
+### Testing, Verification & Readiness
 
 | Skill | Path | Focus |
 |-------|------|-------|
 | **Test-Driven Development (TDD)** | `skills/test-driven-development.md` | **إلزامي:** كتابة التيست أولاً، دورة Red-Green-Refactor |
-| **Systematic Debugging** | `skills/systematic-debugging.md` | **إلزامي:** التشخيص الجذري قبل اقتراح أي إصلاح |
-| **Verification Before Completion** | `skills/verification-before-completion.md` | **إلزامي:** الأدلة القاطعة قبل ادعاء إنجاز المهمة |
-| **Receiving Code Review** | `skills/receiving-code-review.md` | **إلزامي:** التدقيق التقني في الملاحظات بدون موافقة عمياء |
-| **Requesting Code Review** | `skills/requesting-code-review.md` | الفحص الذاتي وطلب المراجعة المنظمة قبل الدمج |
-| **Using Git Worktrees** | `skills/using-git-worktrees.md` | عزل مساحات العمل للفيتشرز لمنع تضارب الفروع |
-| Writing Plans | `skills/writing-plans.md` | صياغة خطط تنفيذية محكمة قبل كتابة الكود |
-| Executing Plans | `skills/executing-plans.md` | تنفيذ الخطط خطوة بخطوة مع تدقيق المربعات |
-| Subagent-Driven Development | `skills/subagent-driven-development.md` | تفويض المهام المستقلة للوكلاء المتوازيين |
-| Software Architecture | `skills/software-architecture.md` | فصل الاهتمامات، التماسك، والحدود المعمارية |
-| System Design | `skills/system-design.md` | النظم الموزعة، موازنة الحمل، الكاش، والتقسيم |
-| Clean Code | `skills/clean-code.md` | كود نظيف، دوال مركزة، أسماء معبرة، وصفر كومنتات |
-| Design Patterns | `skills/design-patterns.md` | أنماط GoF والتطبيق العملي دون تعقيد زائد |
-| Git & Version Control | `skills/git-version-control.md` | بروتوكول الـ Commits وبوابة الـ Double-Yes |
 | Testing | `skills/testing.md` | تغطية Unit / Integration واختبارات الـ Regression |
-| DevOps & CI/CD | `skills/devops-cicd.md` | خطوط الأنابيب، التخزين المؤقت للـ Builds، والأمان |
-| AI-Assisted Development | `skills/ai-assisted-development.md` | ضوابط البرمجة بالـ AI ومنع الهلوسة |
-| Architecture Decision Records | `skills/architecture-decision-records.md` | توثيق القرارات المعمارية بنظام ADRs (Context, Decision, Consequences) |
-| Monolith vs Microservices | `skills/monolith-vs-microservices.md` | تقييم حدود الخدمات، شبكات الاتصال، وتكاليف التعقيد التشغيلي |
-| SOLID & Clean Architecture | `skills/solid-clean-architecture.md` | مبادئ SOLID الخمسة، عزل النطاق، وانعكاس التبعيات Dependency Inversion |
 | E2E Testing with Playwright | `skills/e2e-testing-playwright.md` | اختبارات المتصفح الشاملة، معالجة الـ Flakiness والانتظار التلقائي |
 | Integration & API Testing | `skills/integration-api-testing.md` | اختبار تكامل الخدمات والـ Endpoints وعقود الـ APIs والشبكات |
 | Mocking & Test Data | `skills/mocking-test-data.md` | صناعة الفيكستشرز، الـ Stubs، الـ Spies، ومنع تسريب بيانات الإنتاج |
 | Performance & Load Testing | `skills/performance-load-testing.md` | اختبارات التحمل (k6/JMeter)، قياس Latency وThroughput وBottlenecks |
-| Pair-Debugging (Socratic) | `skills/pair-debugging.md` | التشخيص السقراطي الثنائي وتوجيه المطور لاكتشاف السبب الجذري |
+| **Verification Before Completion** | `skills/verification-before-completion.md` | **إلزامي:** الأدلة القاطعة قبل ادعاء إنجاز المهمة |
 | Production Readiness Review | `skills/production-readiness-review.md` | تدقيق معايير الإنتاج الثمانية (Throughput, Concurrency, Bounds, Idempotency) |
-| **Archify Diagrams** | `skills/archify/SKILL.md` | توليد مخططات معمارية / Sequence / ERD / Workflow كـ HTML تفاعلي (يحتاج Node 18+) |
-| Socratic System Design | `skills/socratic-system-design.md` | تصميم النظم التفاعلي وحسابات السعة والتدرج ونقاط الانهيار |
+
+### Git, DevOps & Delivery
+
+| Skill | Path | Focus |
+|-------|------|-------|
+| **Using Git Worktrees** | `skills/using-git-worktrees.md` | عزل مساحات العمل للفيتشرز لمنع تضارب الفروع |
+| Git & Version Control | `skills/git-version-control.md` | بروتوكول الـ Commits وبوابة الـ Double-Yes |
+| DevOps & CI/CD | `skills/devops-cicd.md` | خطوط الأنابيب، التخزين المؤقت للـ Builds، والأمان |
+| Subagent-Driven Development | `skills/subagent-driven-development.md` | تفويض المهام المستقلة للوكلاء المتوازيين |
+
+### AI-Assisted Engineering
+
+| Skill | Path | Focus |
+|-------|------|-------|
+| AI-Assisted Development | `skills/ai-assisted-development.md` | ضوابط البرمجة بالـ AI ومنع الهلوسة |
 
 ---
 

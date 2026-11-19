@@ -1,6 +1,6 @@
 ---
 name: bato-ai-tools
-description: AI category of BATO Rules Super Plus: prompt engineering, AI coding tools, AI-assisted review, automation, LLM integration, workflow automation, plus a delegate pack for 20 CLI agents. Load the sub-skill for the AI/tooling task.
+description: AI category of BATO Rules Super Plus: prompt engineering, AI coding tools, AI-assisted review, skill authoring and routing, automation, LLM integration, workflow automation, plus a delegate pack for 20 CLI agents. Load the sub-skill for the AI/tooling task.
 license: MIT
 metadata:
   author: Youssef Ashraf
@@ -10,18 +10,51 @@ metadata:
 
 # ai-and-modern-tools
 
+## Specialties & Skills
+
+### Prompts & LLM Applications
+
 | Skill | Path |
 |-------|------|
 | Prompt Engineering | `skills/prompt-engineering.md` |
+| LLM Integration | `skills/llm-integration.md` |
+
+### AI-Assisted Development & Review
+
+| Skill | Path |
+|-------|------|
 | AI Coding Tools | `skills/ai-coding-tools.md` |
 | AI-Assisted Code Review | `skills/ai-assisted-code-review.md` |
-| AI Automation | `skills/ai-automation.md` |
-| LLM Integration | `skills/llm-integration.md` |
-| Workflow Automation | `skills/workflow-automation.md` |
+| Explain The Diff (Anti-Dependency) | `skills/explain-the-diff.md` |
+
+### Agent Integrations & Observability
+
+| Skill | Path |
+|-------|------|
+| MCP Server Builder | `skills/mcp-builder.md` |
+| Composio App Integrations | `skills/composio-automation.md` |
+| LangSmith Trace Debugging | `skills/langsmith-fetch.md` |
+
+### Agents, Skills & Delegation
+
+| Skill | Path |
+|-------|------|
+| Skill Authoring & Routing | `skills/skill-creator.md` |
 | Delegate implementation to another CLI agent (Codex, Claude, Cursor, Aider, OpenCode, Antigravity, ...) then review its diff | `skills/delegate/README.md` (pack of 20 skills, start with `skills/delegate/delegate-setup/SKILL.md`) |
+
+### Automation & Workflows
+
+| Skill | Path |
+|-------|------|
+| AI Automation | `skills/ai-automation.md` |
+| Workflow Automation | `skills/workflow-automation.md` |
+
+### Learning, Coaching & Architecture Pairing
+
+| Skill | Path |
+|-------|------|
 | AI Senior Mentor (Router) | `skills/mentor.md` |
 | Design Partner (Architecture Pairing) | `skills/design-partner.md` |
-| Explain The Diff (Anti-Dependency) | `skills/explain-the-diff.md` |
 | Code-Along (Hint Ladder) | `skills/code-along.md` |
 | Crash Course (Live Build-Along) | `skills/crash-course.md` |
 | Micro-Lesson Curriculum | `skills/lesson.md` |
@@ -29,7 +62,6 @@ metadata:
 | Concept Quiz & Recall | `skills/quiz.md` |
 | Progress & Concept Map | `skills/progress.md` |
 | Canonical Resources | `skills/resources.md` |
-| Skill Creator & Packaging | `skills/skill-creator.md` |
 
 ## References & Frameworks
 

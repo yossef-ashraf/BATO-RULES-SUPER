@@ -36,6 +36,7 @@ Comprehensive mobile engineering library for production-grade Flutter, native iO
 - `skills/feature-prompt.md` — Structured prompt template for feature creation.
 - `skills/post-feature-review.md` — Automated review of completed mobile features.
 - `skills/coding-standards.md` — Master design tokens, naming conventions, and architecture.
+- `skills/flutter-patterns.md` — Flutter_Base widget, file-structure, and screen/body patterns.
 
 ### State Management & Architecture
 - `skills/bloc-patterns.md` — AsyncCubit, local CRUD updates, PaginatedCubit.

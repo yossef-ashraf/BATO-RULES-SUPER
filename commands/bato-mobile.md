@@ -19,6 +19,7 @@ All paths are relative to the BATO root (the folder that contains `AGENTS.md`; i
 | New Flutter feature (end to end) | `programming/mobile/skills/feature-development.md` + `programming/mobile/skills/feature-prompt.md` |
 | BLoC / Cubit, providers scoping | `programming/mobile/skills/bloc-patterns.md` + `programming/mobile/skills/bloc-provider-scoping.md` |
 | Clean code, Strict Six rules | `programming/mobile/skills/clean-code-and-refactoring.md` + `programming/mobile/skills/coding-standards.md` |
+| Flutter_Base widget or screen patterns | `programming/mobile/skills/flutter-patterns.md` + `programming/mobile/skills/widget-efficiency.md` |
 | API calls, forms → API | `programming/mobile/skills/api-pipeline.md` + `programming/mobile/skills/form-api-pipeline.md` |
 | Navigation, multi-screen flows | `programming/mobile/skills/navigation-patterns.md` + `programming/mobile/skills/multi-screen-flow.md` |
 | Offline-first / sync | `programming/mobile/references/offline-sync-architecture.md` |

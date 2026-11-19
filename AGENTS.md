@@ -1,16 +1,26 @@
-# BATO Rules Super — Agent Instructions
+# BATO Rules Super — Shared Agent Instructions
 
-Every coding agent (Claude Code, Codex, Cursor, Copilot, Windsurf, Antigravity, Gemini, Aider) working here follows this file.
+This is the canonical, tool-neutral rules file. Every supported coding agent should use these rules through its native instructions entry point; tool-specific files should point here rather than define separate BATO policies.
+
+| Agent | Project instructions entry point |
+|---|---|
+| Claude Code | `CLAUDE.md` |
+| OpenAI Codex | `AGENTS.md` |
+| Cursor | `.cursorrules` |
+| GitHub Copilot | `.github/copilot-instructions.md` |
+| Windsurf | `.windsurfrules` |
+| Gemini CLI | `GEMINI.md` |
+| Other agents | Load `AGENTS.md` when supported; otherwise use `use bato-<name>` and read the matching command. |
 
 ## Step 0 — Route before you work
 
 1. Find the matching command in the table and read `commands/bato-<name>.md`. It tells you exactly which skill files to load.
-2. Every command starts by reading [`commands/bato-md.md`](commands/bato-md.md) (the traps list). Warn the user with **"⚠️ /bato-md:"** before breaking any rule in it.
+2. Before acting on a task, read [`commands/bato-md.md`](commands/bato-md.md) (the traps list). Warn the user with **"⚠️ /bato-md:"** before breaking any rule in it. `/bato` intake questions and help-only command listing do not scan the diff.
 3. If the user types `/bato-<name>` (or "use bato-<name>"), run that command file.
 
 | Command | Area |
 |---|---|
-| [`/bato`](commands/bato.md) | Help / auto-route |
+| [`/bato`](commands/bato.md) | Interactive area intake and skill routing |
 | [`/bato-md`](commands/bato-md.md) | Warnings and known traps |
 | [`/bato-backend`](commands/bato-backend.md) | Laravel/PHP, APIs, databases, SQL, queues, caching, webhooks, money |
 | [`/bato-frontend`](commands/bato-frontend.md) | React, state, CSS, performance, accessibility |
@@ -25,7 +35,7 @@ Every coding agent (Claude Code, Codex, Cursor, Copilot, Windsurf, Antigravity, 
 | [`/bato-delegate`](commands/bato-delegate.md) | Delegate to another AI CLI |
 | [`/bato-office`](commands/bato-office.md) | docx, xlsx, pptx, pdf |
 | [`/bato-comms`](commands/bato-comms.md) | Specs, tickets, emails |
-| [`/bato-ai`](commands/bato-ai.md) | Prompts, LLMs, MCP |
+| [`/bato-ai`](commands/bato-ai.md) | Prompts, LLMs, MCP, skill authoring and routing |
 | [`/bato-pro`](commands/bato-pro.md) | Planning, leadership, CV |
 
 Full router and folder map: [`skill.md`](skill.md). Every file: [`catalog.md`](catalog.md).

@@ -17,7 +17,11 @@ All paths are relative to the BATO root (the folder that contains `AGENTS.md`; i
 | If the task is about... | Read |
 |---|---|
 | House rules for any design work | `design/skills/design-doctrine.md` |
-| UI/UX design, heuristics, critique | `design/skills/ui-ux-design.md` + `design/skills/design-critique.md` |
+| Turn a product requirement into user flows, interactions, and states | `design/skills/ui-ux-design.md` |
+| Review usability, onboarding, forms, or conversion issues | `design/skills/ux-heuristics-review.md` + `design/skills/ui-ux-design.md` |
+| Create a product screen or flow (design, not code) | `design/skills/ui-ux-design.md` + `design/skills/design-screen.md` |
+| Build, redesign, or polish a coded frontend interface | `/bato-frontend` → `programming/frontend/skills/senior-frontend-design.md` |
+| Critique a rendered interface | `21st-dev/skills/21st-ui-review/SKILL.md` |
 | Design system & tokens | `design/skills/design-systems.md` + `design/skills/design-tokens.md` |
 | Atomic components (atoms → templates) | `design/skills/ux-ui-atoms.md` … `design/skills/ux-ui-templates.md` |
 | Color, contrast, typography | `design/skills/color-palette-tuning.md` + `design/skills/color-theory.md` + `design/skills/typography.md` |
@@ -25,4 +29,5 @@ All paths are relative to the BATO root (the folder that contains `AGENTS.md`; i
 | Figma | `design/skills/figma.md` + `design/skills/figma-mcp-mapping.md` |
 | Brand, logo, banners, posters | `design/skills/brand-theme-guidelines.md` + `design/skills/logo-creation.md` + `design/skills/poster-canvas-design.md` |
 | Arabic / RTL | `design/skills/rtl-arabic.md` |
+| Implement the designed web interface | `/bato-frontend` (or `/bato-web` when its framework/platform guidance applies) |
 | Anything else design | `design/skill.md` |

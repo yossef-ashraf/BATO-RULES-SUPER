@@ -16,7 +16,7 @@ All paths are relative to the BATO root (the folder that contains `AGENTS.md`; i
 
 | If the task is about... | Read |
 |---|---|
-| Ready-made UI component or 21st.dev | `21st-dev/SKILL.md` (or use `/bato-ui`)` |
+| Ready-made UI component or 21st.dev | `21st-dev/SKILL.md` (or use `/bato-ui`) |
 | Component architecture, data flow | `programming/frontend/skills/frontend-development.md` + `programming/frontend/skills/react-component-patterns.md` |
 | Clean frontend code, custom hooks | `programming/frontend/skills/clean-code-frontend.md` |
 | State: Zustand, Redux, React Query | `programming/frontend/skills/frontend-state-management.md` |

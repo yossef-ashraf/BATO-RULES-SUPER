@@ -10,15 +10,34 @@ metadata:
 
 # professional-skills
 
+## Specialties & Skills
+
+### Thinking & Decision-Making
+
 | Skill | Path |
 |-------|------|
 | Problem Solving | `skills/problem-solving.md` |
 | Critical Thinking | `skills/critical-thinking.md` |
+| Decision Making | `skills/decision-making.md` |
+
+### Personal Productivity & Project Delivery
+
+| Skill | Path |
+|-------|------|
 | Time Management | `skills/time-management.md` |
+| Project Management | `skills/project-management.md` |
+
+### Leadership & Collaboration
+
+| Skill | Path |
+|-------|------|
 | Teamwork | `skills/teamwork.md` |
 | Leadership | `skills/leadership.md` |
-| Project Management | `skills/project-management.md` |
-| Decision Making | `skills/decision-making.md` |
+
+### Career, Growth & Research
+
+| Skill | Path |
+|-------|------|
 | Developer Growth Analysis | `skills/developer-growth-analysis.md` |
 | Lead Research Assistant | `skills/lead-research-assistant.md` |
 | Meeting Insights Analyzer | `skills/meeting-insights-analyzer.md` |

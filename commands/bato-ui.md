@@ -16,7 +16,7 @@ All paths are relative to the BATO root (the folder that contains `AGENTS.md`; i
 
 | If the task is about... | Read |
 |---|---|
-| Pick a saved component (20 ready components with preview) | `21st-dev/SKILL.md` (table "Saved components")` |
+| Pick a saved component (20 ready components with preview) | `21st-dev/SKILL.md` (table "Saved components") |
 | Search / install from the live 21st.dev catalog | `21st-dev/skills/21st-cli-use/SKILL.md` |
 | Generate a new component with 21st AI | `21st-dev/skills/21st-ai/SKILL.md` |
 | Build a full page/section in this project | `21st-dev/skills/21st-ui-build/SKILL.md` |

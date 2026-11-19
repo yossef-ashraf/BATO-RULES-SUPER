@@ -10,23 +10,40 @@ metadata:
 
 # design
 
-## UI/UX & Product Design Skills
+## Specialties & Skills
+
+Load every skill that directly covers the design deliverable; combine specialties for end-to-end work.
+
+### Product UX, Flows & Evaluation
 
 | Skill | Path |
 |-------|------|
 | UI/UX Design | `skills/ui-ux-design.md` |
 | UI/UX Pro Max (Design Intelligence) | `skills/ui-ux-pro-max.md` |
+| Design Screen (End-to-End Flow) | `skills/design-screen.md` |
+| UX Writing & Microcopy | `skills/ux-writing.md` |
+| Wireframing | `skills/wireframing.md` |
+| Prototyping | `skills/prototyping.md` |
+| UX Heuristics Review | `skills/ux-heuristics-review.md` |
+| Adversarial Design Critique | `skills/design-critique.md` |
+| UI Redesign & Polish | `skills/redesign.md` |
+
+### Interface, Components & Responsive Design
+
+| Skill | Path |
+|-------|------|
 | Design Doctrine (House Rules & 8 States) | `skills/design-doctrine.md` |
 | Design Component Specification | `skills/design-component.md` |
-| Design Screen (End-to-End Flow) | `skills/design-screen.md` |
-| Data Dashboard & Charts | `skills/data-dashboard.md` |
-| Adversarial Design Critique | `skills/design-critique.md` |
 | UI Styling (Tailwind & Primitives) | `skills/ui-styling.md` |
-| UX Writing & Microcopy | `skills/ux-writing.md` |
-| UI Redesign & Polish | `skills/redesign.md` |
-| Image / Mockup to Code | `skills/image-to-code.md` |
 | Web Design | `skills/web-design.md` |
 | Responsive Design | `skills/responsive-design.md` |
+| Accessibility (WCAG / Mobile / Web) | `skills/accessibility.md` |
+| RTL & Arabic Design Standards | `skills/rtl-arabic.md` |
+
+### Design Systems, Tokens & Brand
+
+| Skill | Path |
+|-------|------|
 | Design Systems | `skills/design-systems.md` |
 | Design Tokens (Flutter / Multi-platform) | `skills/design-tokens.md` |
 | Color & Typography Tokens | `skills/color-theory.md` |
@@ -35,26 +52,37 @@ metadata:
 | Brand Guidelines | `skills/brand-theme-guidelines.md` |
 | Brand Identity & Voice | `skills/brand-identity.md` |
 | Theme Factory & Presets | `skills/theme-factory.md` |
+
+### Data Visualization & Creative Assets
+
+| Skill | Path |
+|-------|------|
+| Data Dashboard & Charts | `skills/data-dashboard.md` |
 | Banner & Social Creative Design | `skills/banner-design.md` |
 | Slides & HTML Presentations | `skills/slides-presentation.md` |
 | Logo Creation (SVG/Bilingual) | `skills/logo-creation.md` |
 | Poster & Canvas Design | `skills/poster-canvas-design.md` |
 | Canvas Design | `skills/canvas-design.md` |
-| Wireframing | `skills/wireframing.md` |
-| Prototyping | `skills/prototyping.md` |
-| Design-to-Dev Handoff | `skills/design-to-dev-handoff.md` |
-| UX Heuristics Review | `skills/ux-heuristics-review.md` |
-| Accessibility (WCAG / Mobile / Web) | `skills/accessibility.md` |
-| RTL & Arabic Design Standards | `skills/rtl-arabic.md` |
+| Image Enhancer & Prompting | `skills/image-enhancer.md` |
+| Slack Animated GIFs | `skills/slack-gif-creator.md` |
+
+### Figma, Prototyping & Developer Handoff
+
+| Skill | Path |
+|-------|------|
 | Figma Integration | `skills/figma.md` |
 | Figma to Flutter | `skills/figma-to-flutter.md` |
 | Figma Widget Mapping | `skills/figma-widget-mapping.md` |
 | Figma MCP Mapping | `skills/figma-mcp-mapping.md` |
 | Figma Task Extractor | `skills/figma-task-extractor.md` |
-| Image Enhancer & Prompting | `skills/image-enhancer.md` |
-| Slack Animated GIFs | `skills/slack-gif-creator.md` |
+| Design-to-Dev Handoff | `skills/design-to-dev-handoff.md` |
+| Image / Mockup to Code | `skills/image-to-code.md` |
 
 ## Atomic UX/UI Design Architecture
+
+These are component-level specialties; load only the layers needed for the requested interface.
+
+### Design Doctrine & Component Structure
 
 | Skill | Path |
 |-------|------|
@@ -63,6 +91,11 @@ metadata:
 | Component Primitives (Molecules) | `skills/ux-ui-molecules.md` |
 | Complex Components (Organisms) | `skills/ux-ui-organisms.md` |
 | Page Layouts & Archetypes (Templates) | `skills/ux-ui-templates.md` |
+
+### Interaction, Forms & Information Display
+
+| Skill | Path |
+|-------|------|
 | Data Display & Badges | `skills/ux-ui-data-display.md` |
 | Data Visualization & Charts | `skills/ux-ui-data-viz.md` |
 | Feedback, States & Toasts | `skills/ux-ui-feedback.md` |
