@@ -1,0 +1,3 @@
+# BATO Rules — Windsurf Adapter
+
+Use the shared rules in `AGENTS.md` as the source of truth. Before each task, read the matching file in `commands/` and follow it; every task command starts with `commands/bato-md.md`.

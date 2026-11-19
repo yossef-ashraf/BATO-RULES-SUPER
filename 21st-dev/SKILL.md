@@ -33,6 +33,19 @@ Everything that comes from [21st.dev](https://21st.dev) lives here, in one place
 
 Every component expects a shadcn project (Tailwind + TypeScript, `@/lib/utils`, `components/ui`). If the project is not set up, follow the setup part of the component's `prompt.md` first.
 
+## Specialties & Skills
+
+Load the skill for each distinct deliverable; use more than one for explore → build → review workflows.
+
+| Specialty | Skill |
+|---|---|
+| Search, install, and reuse catalog components | [`21st-cli-use`](skills/21st-cli-use/SKILL.md) |
+| Generate a new component with 21st AI | [`21st-ai`](skills/21st-ai/SKILL.md) |
+| Explore multiple UI directions | [`21st-ui-explore`](skills/21st-ui-explore/SKILL.md) |
+| Build a production page or section | [`21st-ui-build`](skills/21st-ui-build/SKILL.md) |
+| Review and improve an existing interface | [`21st-ui-review`](skills/21st-ui-review/SKILL.md) |
+| Publish components or synchronize design themes | [`21st-registry`](skills/21st-registry/SKILL.md), [`21st-design-sync`](skills/21st-design-sync/SKILL.md) |
+
 ## Saved components
 
 | Component | Use for |

@@ -12,7 +12,9 @@ metadata:
 
 Comprehensive standards for creating, extracting, formatting, and calculating business and engineering documents.
 
-## Skills
+## Specialties & Skills
+
+### Office Documents
 
 | Document Type | Skill | Path |
 |---------------|-------|------|
@@ -20,8 +22,13 @@ Comprehensive standards for creating, extracting, formatting, and calculating bu
 | **Excel Spreadsheet (XLSX)** | `xlsx` | `skills/xlsx.md` |
 | **PowerPoint Deck (PPTX)** | `pptx` | `skills/pptx.md` |
 | **PDF Document Engine** | `pdf` | `skills/pdf.md` |
-| **Invoice & Receipt Organizer** | `invoice-organizer` | `skills/invoice-organizer.md` |
-| **Intelligent File Organizer** | `file-organizer` | `skills/file-organizer.md` |
+
+### File & Financial Document Operations
+
+| Specialty | Skill | Path |
+|-----------|-------|------|
+| Invoice & Receipt Organizer | `invoice-organizer` | `skills/invoice-organizer.md` |
+| Intelligent File Organizer | `file-organizer` | `skills/file-organizer.md` |
 
 ## References & Technical References
 

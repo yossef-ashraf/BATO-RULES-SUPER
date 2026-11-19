@@ -1,11 +1,14 @@
 ---
 name: bato-rules
 description: >-
-  BATO Rules Super — engineering skills router. Use at the start of any coding,
-  design, review, documentation or AI-tooling task to find the exact skill file
-  to read. Slash commands: /bato (help), /bato-md (warnings), /bato-backend, /bato-frontend,
-  /bato-ui, /bato-mobile, /bato-web, /bato-design, /bato-arch, /bato-devops, /bato-review, /bato-security, /bato-delegate,
-  /bato-office, /bato-comms, /bato-ai, /bato-pro.
+  BATO Rules Super — engineering skills router. Use at the start of coding,
+  design, review, documentation, or AI-tooling tasks to map the category and
+  specialty to every exact skill the task needs.
+  `/bato` starts an interactive area intake and asks for the web layer when
+  relevant. Slash commands: /bato, /bato-md, /bato-backend, /bato-frontend,
+  /bato-ui, /bato-mobile, /bato-web, /bato-design, /bato-arch, /bato-devops,
+  /bato-review, /bato-security, /bato-delegate, /bato-office, /bato-comms,
+  /bato-ai, /bato-pro.
 license: MIT
 metadata:
   author: Youssef Ashraf
@@ -18,11 +21,13 @@ One router, one command per area. You never need to browse folders.
 
 ## 1. Use a command
 
-Each command lives in [`commands/`](commands/) and is a short table: *what you want → which file to read*. Every command first reads [`commands/bato-md.md`](commands/bato-md.md) so the AI warns you before it repeats a known mistake.
+Each task command lives in [`commands/`](commands/) and maps *what you want → which file to read*. `/bato` starts with an area question, then asks for the web layer when the user selects Web. Before acting on the selected task, read [`commands/bato-md.md`](commands/bato-md.md) and warn the user before breaking a matching rule. Intake and help-only command listing do not scan the diff.
+
+For automatic routing, classify the request by **category → specialty → exact skill files**. Read the category index, then load every task-specific skill that directly covers a distinct requirement; combine specialties when needed without loading unrelated files. When commands overlap, use the primary deliverable and the tie-breakers in [`commands/bato.md`](commands/bato.md). If no command fits, search [`catalog.md`](catalog.md) and inspect enough entries to cover the task (usually 1–3).
 
 | Command | Use it for |
 |---|---|
-| [`/bato`](commands/bato.md) | Help — list commands, or let BATO pick for you |
+| [`/bato`](commands/bato.md) | Interactive area intake and skill routing; list commands on request |
 | [`/bato-md`](commands/bato-md.md) | ⚠️ Warnings: check a plan, a file or the current diff against the known traps |
 | [`/bato-backend`](commands/bato-backend.md) | Laravel/PHP, APIs, auth, databases, SQL, queues, caching, webhooks, money |
 | [`/bato-frontend`](commands/bato-frontend.md) | React, state, CSS, performance, accessibility, frontend tests |
@@ -37,7 +42,7 @@ Each command lives in [`commands/`](commands/) and is a short table: *what you w
 | [`/bato-delegate`](commands/bato-delegate.md) | Hand work to another AI CLI and review its diff |
 | [`/bato-office`](commands/bato-office.md) | docx, xlsx, pptx, pdf |
 | [`/bato-comms`](commands/bato-comms.md) | Specs, tickets, emails, technical writing |
-| [`/bato-ai`](commands/bato-ai.md) | Prompts, LLMs, MCP, automation, mentoring |
+| [`/bato-ai`](commands/bato-ai.md) | Prompts, LLMs, MCP, skill authoring and routing, automation, mentoring |
 | [`/bato-pro`](commands/bato-pro.md) | Planning, decisions, leadership, CV |
 
 No slash commands in your tool? Just say "use bato-backend" (or any command name) and read `commands/bato-<name>.md`.

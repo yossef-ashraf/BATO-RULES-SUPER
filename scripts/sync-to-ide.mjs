@@ -22,10 +22,11 @@ Installs BATO into a project (default: current directory):
   .windsurf/workflows/*.md       slash workflows for Windsurf
   .github/prompts/*.prompt.md    prompt files for GitHub Copilot
   .gemini/commands/*.toml        slash commands for Gemini CLI
-  AGENTS.md block, .cursorrules, .windsurfrules, .github/copilot-instructions.md
+  AGENTS.md, CLAUDE.md, GEMINI.md, .cursorrules, .windsurfrules,
+  .github/copilot-instructions.md shared instruction blocks
 
 Options:
-  --global     Install for your user instead: ~/.bato, ~/.claude, ~/.codex/prompts, ~/.gemini
+  --global     Install for supported user-level targets: ~/.bato, ~/.claude, ~/.codex/prompts, ~/.gemini
   --dry-run    Print what would change, write nothing
   --force      Also overwrite files BATO did not create (a .bato-backup copy is kept)
   -h, --help   Show this help`);
@@ -118,10 +119,10 @@ const userArgsText = 'the text the user typed after the command (if any)';
 function installCommands(commands) {
   const footer = `\n\n<!-- ${MARK} -->\n`;
   for (const c of commands) {
-    const claude = `---\ndescription: ${c.description}\nargument-hint: ${c.hint}\n---\n\n${c.body}${footer}`;
-    write(path.join(targetDir, '.claude', 'commands', `${c.name}.md`), claude);
+    const commandContent = `---\ndescription: ${c.description}\nargument-hint: ${c.hint}\n---\n\n${c.body}${footer}`;
+    write(path.join(targetDir, '.claude', 'commands', `${c.name}.md`), commandContent);
     if (isGlobal) {
-      write(path.join(targetDir, '.codex', 'prompts', `${c.name}.md`), claude);
+      write(path.join(targetDir, '.codex', 'prompts', `${c.name}.md`), commandContent);
     } else {
       write(path.join(targetDir, '.cursor', 'commands', `${c.name}.md`), `${c.body.replace(/\$ARGUMENTS/g, userArgsText)}${footer}`);
       write(path.join(targetDir, '.windsurf', 'workflows', `${c.name}.md`), `---\ndescription: ${c.description}\n---\n\n${c.body.replace(/\$ARGUMENTS/g, userArgsText)}${footer}`);
@@ -172,6 +173,8 @@ if (isGlobal) {
   upsertBlock(path.join(targetDir, '.gemini', 'GEMINI.md'), rules);
 } else {
   upsertBlock(path.join(targetDir, 'AGENTS.md'), rules);
+  upsertBlock(path.join(targetDir, 'CLAUDE.md'), rules);
+  upsertBlock(path.join(targetDir, 'GEMINI.md'), rules);
   upsertBlock(path.join(targetDir, '.cursorrules'), rules);
   upsertBlock(path.join(targetDir, '.windsurfrules'), rules);
   upsertBlock(path.join(targetDir, '.github', 'copilot-instructions.md'), rules);

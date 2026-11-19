@@ -3,15 +3,17 @@
 Engineering skills and rules for AI coding agents (Claude Code, Codex, Cursor, Copilot, Windsurf, Gemini, Antigravity).
 **One command per area.** You never have to browse folders to find a skill.
 
+The rules are tool-neutral and maintained in [`AGENTS.md`](AGENTS.md). `sync-to-ide.mjs` adds native instruction entry points for the supported agents; every adapter uses the same BATO bundle and policy. Other agents can read `AGENTS.md` directly or use a `bato-<name>` command.
+
 > النسخة العربية: [`README.ar.md`](README.ar.md)
 
 ## Quick start
 
-1. **Install into your project** (or `--global` for every project):
+1. **Install into your project** (or use `--global` for the supported user-level targets):
    ```bash
    node scripts/sync-to-ide.mjs /path/to/your/project
    ```
-2. **Open your agent in that project and type** `/bato`. It lists every command.
+2. **Open your agent in that project and type** `/bato`. It asks for the task area; for Web, it then asks whether the work is backend, frontend, full-stack, or uncertain.
 3. **Work through a command**, for example `/bato-backend add pagination to the users API`.
 4. **Before you commit, type** `/bato-md`. It checks your changes against the known mistakes.
 
@@ -25,20 +27,22 @@ There are three ways to run a skill, and they all end up reading the same files:
 | **Say the command name** | `use bato-backend: add a refund endpoint` | Your tool has no slash commands, or you are in a chat window. |
 | **Name the file** | `read .bato/programming/backend/skills/safe-database-migrations.md and add the column` | You already know the exact skill. |
 
-What happens when you run a command:
+What happens when you use `/bato`:
 
-1. The agent reads [`commands/bato-md.md`](commands/bato-md.md) (the traps list) and warns you with **`⚠️ /bato-md: #N`** before it breaks a rule.
-2. It picks only the rows that match your task from the command's table and reads those skill files.
-3. It runs the checks those skills ask for before it says "done".
+1. `/bato` asks which area the task belongs to. If you choose Web, it asks which layer. For a broad request, it can then offer relevant specialties from that category; “Not sure” lets the agent inspect the task and repository. It asks one question at a time.
+2. Before acting on the selected task, the agent reads [`commands/bato-md.md`](commands/bato-md.md) and warns you with **`⚠️ /bato-md: #N`** before it breaks a matching rule.
+3. It reads the category index, maps the request to its specialties, and loads all directly relevant skill files—without loading unrelated skills. It combines specialties when the task needs them.
+4. It runs the checks those skills ask for before it says "done".
 
-If you run a command with no text after it (e.g. just `/bato-backend`), the agent shows the command's table and asks what you want.
+If you run `/bato` with no task, it starts with the area question and then asks for the task description. Use `/bato list commands` to print the command table. A specialist command with no task text shows its table and asks what you want.
 
 ## The two special commands
 
-### `/bato` — help and auto-route
+### `/bato` — interactive intake and auto-route
 
-- `/bato` on its own lists all commands.
-- `/bato <task>` picks the right command(s) for you. Example: `/bato the checkout page is slow and the SQL is heavy` loads `/bato-frontend` and `/bato-backend`.
+- `/bato` starts the interactive area intake. `/bato list commands` lists all commands.
+- `/bato <task>` asks for the area and, for Web, the layer. It asks about specialty only when the task leaves multiple plausible routes.
+- BATO reads the selected category index and loads all skills needed for the task's specialties; it does not load the whole category.
 - If nothing matches, it searches [`catalog.md`](catalog.md) and tells you which file it used.
 
 ### `/bato-md` — warnings (mistakes we keep making)
@@ -340,7 +344,7 @@ Specs, tickets, "grill me" interviews, executive/incident emails, client emails,
 
 ### `/bato-ai`
 
-AI tooling: prompt engineering, LLM integration, MCP servers, creating skills, automation, mentoring/quizzes, explaining a diff.
+AI tooling: prompt engineering, LLM integration, MCP servers, creating or improving skills and their routes, automation, mentoring/quizzes, explaining a diff.
 
 **Run:**
 
@@ -472,7 +476,7 @@ node scripts/build-catalog.mjs                           # rebuild catalog.md af
 node scripts/check-links.mjs                             # make sure every internal link works
 ```
 
-`sync-to-ide.mjs` copies everything to `.bato/` and installs the commands into `.claude/commands`, `.cursor/commands`, `.windsurf/workflows`, `.github/prompts` and `.gemini/commands`. With `--global`, the commands also go to `~/.codex/prompts`. It never overwrites a file you created unless you pass `--force`, and then it keeps a `.bato-backup` copy.
+For a project install, `sync-to-ide.mjs` copies the bundle to `.bato/`, installs commands for Claude Code, Cursor, Windsurf, Copilot and Gemini CLI, and adds shared instruction entry points for Claude Code (`CLAUDE.md`), Codex/Copilot (`AGENTS.md`), Cursor (`.cursorrules`), Windsurf (`.windsurfrules`), Copilot (`.github/copilot-instructions.md`) and Gemini CLI (`GEMINI.md`). With `--global`, it installs the shared rules for Claude Code, Codex and Gemini CLI. All entry points use the same policy; none defines Claude-only rules. Existing user files are preserved unless `--force` is passed, in which case a `.bato-backup` copy is kept.
 
 ## Adding things
 
