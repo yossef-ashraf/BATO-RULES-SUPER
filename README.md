@@ -1,11 +1,13 @@
 # BATO Rules Super
 
-Engineering skills and rules for AI coding agents (Claude Code, Codex, Cursor, Copilot, Windsurf, Gemini, Antigravity).
+A tool-neutral library of engineering skills, workflows, and guardrails for AI coding agents (**Claude Code**, **Codex**, **Cursor**, **Copilot**, **Windsurf**, **Gemini**, **Antigravity**).
 **One command per area.** You never have to browse folders to find a skill.
 
-The rules are tool-neutral and maintained in [`AGENTS.md`](AGENTS.md). `sync-to-ide.mjs` adds native instruction entry points for the supported agents; every adapter uses the same BATO bundle and policy. Other agents can read `AGENTS.md` directly or use a `bato-<name>` command.
+> النسخة العربية: [`README.ar.md`](README.ar.md) · خريطة المشروع: [`floorplan.md`](floorplan.md) · الفهرس الكامل: [`catalog.md`](catalog.md)
 
-> النسخة العربية: [`README.ar.md`](README.ar.md)
+## Overview
+
+BATO Rules Super is a structured knowledge and instruction bundle—**not a standalone runtime application**. The core rules are maintained in [`AGENTS.md`](AGENTS.md), and [`scripts/sync-to-ide.mjs`](scripts/sync-to-ide.mjs) generates native entry points for supported AI coding assistants so every tool follows the exact same engineering standards and verification gates.
 
 ## Quick start
 
