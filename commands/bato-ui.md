@@ -16,10 +16,10 @@ All paths are relative to the BATO root (the folder that contains `AGENTS.md`; i
 
 | If the task is about... | Read |
 |---|---|
-| Pick a saved component (20 ready components with preview) | `21st-dev/SKILL.md` (table "Saved components") |
-| Search / install from the live 21st.dev catalog | `21st-dev/skills/21st-cli-use/SKILL.md` |
-| Generate a new component with 21st AI | `21st-dev/skills/21st-ai/SKILL.md` |
-| Build a full page/section in this project | `21st-dev/skills/21st-ui-build/SKILL.md` |
-| Show me several design directions | `21st-dev/skills/21st-ui-explore/SKILL.md` |
-| Review existing UI | `21st-dev/skills/21st-ui-review/SKILL.md` |
-| Publish a component / theme | `21st-dev/skills/21st-registry/SKILL.md` + `21st-dev/skills/21st-design-sync/SKILL.md` |
+| Pick a saved component (20 ready components with preview) | `domains/software/ui-21st-dev/SKILL.md` (table "Saved components") |
+| Search / install from the live 21st.dev catalog | `domains/software/ui-21st-dev/skills/21st-cli-use/SKILL.md` |
+| Generate a new component with 21st AI | `domains/software/ui-21st-dev/skills/21st-ai/SKILL.md` |
+| Build a full page/section in this project | `domains/software/ui-21st-dev/skills/21st-ui-build/SKILL.md` |
+| Show me several design directions | `domains/software/ui-21st-dev/skills/21st-ui-explore/SKILL.md` |
+| Review existing UI | `domains/software/ui-21st-dev/skills/21st-ui-review/SKILL.md` |
+| Publish a component / theme | `domains/software/ui-21st-dev/skills/21st-registry/SKILL.md` + `domains/software/ui-21st-dev/skills/21st-design-sync/SKILL.md` |

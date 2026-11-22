@@ -16,17 +16,17 @@ All paths are relative to the BATO root (the folder that contains `AGENTS.md`; i
 
 | If the task is about... | Read |
 |---|---|
-| New Flutter feature (end to end) | `programming/mobile/skills/feature-development.md` + `programming/mobile/skills/feature-prompt.md` |
-| BLoC / Cubit, providers scoping | `programming/mobile/skills/bloc-patterns.md` + `programming/mobile/skills/bloc-provider-scoping.md` |
-| Clean code, Strict Six rules | `programming/mobile/skills/clean-code-and-refactoring.md` + `programming/mobile/skills/coding-standards.md` |
-| Flutter_Base widget or screen patterns | `programming/mobile/skills/flutter-patterns.md` + `programming/mobile/skills/widget-efficiency.md` |
-| API calls, forms → API | `programming/mobile/skills/api-pipeline.md` + `programming/mobile/skills/form-api-pipeline.md` |
-| Navigation, multi-screen flows | `programming/mobile/skills/navigation-patterns.md` + `programming/mobile/skills/multi-screen-flow.md` |
-| Offline-first / sync | `programming/mobile/references/offline-sync-architecture.md` |
-| Errors, logging, debugging | `programming/mobile/skills/error-handling-and-resilience.md` + `programming/mobile/skills/logging-and-debugging.md` |
-| Performance, widget rebuilds | `programming/mobile/skills/performance-and-memory.md` + `programming/mobile/skills/widget-efficiency.md` |
-| Arabic / RTL | `design/skills/rtl-arabic.md` |
-| Figma → Flutter | `design/skills/figma-to-flutter.md` + `design/skills/figma-widget-mapping.md` |
-| Native iOS / Android / React Native | `programming/mobile/skills/ios-application-dev.md` / `programming/mobile/skills/android-native-dev.md` / `programming/mobile/skills/react-native-dev.md` |
-| Review after finishing a feature | `programming/mobile/skills/post-feature-review.md` |
-| Anything else mobile | `programming/mobile/skill.md` |
+| New Flutter feature (end to end) | `domains/software/mobile/skills/feature-development.md` + `domains/software/mobile/skills/feature-prompt.md` |
+| BLoC / Cubit, providers scoping | `domains/software/mobile/skills/bloc-patterns.md` + `domains/software/mobile/skills/bloc-provider-scoping.md` |
+| Clean code, Strict Six rules | `domains/software/mobile/skills/clean-code-and-refactoring.md` + `domains/software/mobile/skills/coding-standards.md` |
+| Flutter_Base widget or screen patterns | `domains/software/mobile/skills/flutter-patterns.md` + `domains/software/mobile/skills/widget-efficiency.md` |
+| API calls, forms → API | `domains/software/mobile/skills/api-pipeline.md` + `domains/software/mobile/skills/form-api-pipeline.md` |
+| Navigation, multi-screen flows | `domains/software/mobile/skills/navigation-patterns.md` + `domains/software/mobile/skills/multi-screen-flow.md` |
+| Offline-first / sync | `domains/software/mobile/references/offline-sync-architecture.md` |
+| Errors, logging, debugging | `domains/software/mobile/skills/error-handling-and-resilience.md` + `domains/software/mobile/skills/logging-and-debugging.md` |
+| Performance, widget rebuilds | `domains/software/mobile/skills/performance-and-memory.md` + `domains/software/mobile/skills/widget-efficiency.md` |
+| Arabic / RTL | `domains/design/skills/rtl-arabic.md` |
+| Figma → Flutter | `domains/design/skills/figma-to-flutter.md` + `domains/design/skills/figma-widget-mapping.md` |
+| Native iOS / Android / React Native | `domains/software/mobile/skills/ios-application-dev.md` / `domains/software/mobile/skills/android-native-dev.md` / `domains/software/mobile/skills/react-native-dev.md` |
+| Review after finishing a feature | `domains/software/mobile/skills/post-feature-review.md` |
+| Anything else mobile | `domains/software/mobile/skill.md` |

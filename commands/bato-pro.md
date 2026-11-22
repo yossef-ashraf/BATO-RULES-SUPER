@@ -16,8 +16,8 @@ All paths are relative to the BATO root (the folder that contains `AGENTS.md`; i
 
 | If the task is about... | Read |
 |---|---|
-| Project plan, time management | `professional-skills/skills/project-management.md` + `professional-skills/skills/time-management.md` |
-| Decision making, critical thinking, problem solving | `professional-skills/skills/decision-making.md` + `professional-skills/skills/problem-solving.md` |
-| Leadership, teamwork | `professional-skills/skills/leadership.md` + `professional-skills/skills/teamwork.md` |
-| CV / resume | `professional-skills/skills/tailored-resume-generator.md` |
-| Anything else | `professional-skills/skill.md` |
+| Project plan, time management | `domains/content-and-review/professional-skills/skills/project-management.md` + `domains/content-and-review/professional-skills/skills/time-management.md` |
+| Decision making, critical thinking, problem solving | `domains/content-and-review/professional-skills/skills/decision-making.md` + `domains/content-and-review/professional-skills/skills/problem-solving.md` |
+| Leadership, teamwork | `domains/content-and-review/professional-skills/skills/leadership.md` + `domains/content-and-review/professional-skills/skills/teamwork.md` |
+| CV / resume | `domains/content-and-review/professional-skills/skills/tailored-resume-generator.md` |
+| Anything else | `domains/content-and-review/professional-skills/skill.md` |

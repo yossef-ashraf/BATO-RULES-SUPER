@@ -16,11 +16,13 @@ All paths are relative to the BATO root (the folder that contains `AGENTS.md`; i
 
 | If the task is about... | Read |
 |---|---|
-| Map or explain an existing codebase with an interactive architecture map | `programming/core-and-devops/skills/floorplan/SKILL.md` |
-| Draw a diagram (architecture, sequence, ERD, workflow, lifecycle, timeline) as HTML | `programming/core-and-devops/skills/archify/SKILL.md` |
-| Software or module design before coding; architecture boundaries and layering | `programming/core-and-devops/skills/software-architecture.md` + `programming/core-and-devops/skills/solid-clean-architecture.md` |
-| System design, scaling, capacity | `programming/core-and-devops/skills/system-design.md` |
-| Monolith vs microservices | `programming/core-and-devops/skills/monolith-vs-microservices.md` |
-| Design patterns | `programming/core-and-devops/skills/design-patterns.md` |
-| Record a decision (ADR) | `programming/core-and-devops/skills/architecture-decision-records.md` |
-| Worked case studies | `programming/core-and-devops/references/system-design-solutions/` |
+| Feature-based folder architecture, simplicity gate, scalable API & defensive coding | `domains/software/core-and-devops/skills/feature-architecture-and-simplicity.md` |
+| UML diagrams (Use Case, Activity, Component, Class), ERD, API Floorplan, or Playbooks | `domains/software/core-and-devops/skills/uml-and-system-diagrams.md` + `domains/software/core-and-devops/references/diagram-examples-and-patterns.md` |
+| Map or explain an existing codebase with an interactive architecture map | `domains/software/core-and-devops/skills/floorplan/SKILL.md` |
+| Draw a diagram (architecture, sequence, ERD, workflow, lifecycle, timeline) as HTML | `domains/software/core-and-devops/skills/archify/SKILL.md` |
+| Software or module design before coding; architecture boundaries and layering | `domains/software/core-and-devops/skills/software-architecture.md` + `domains/software/core-and-devops/skills/solid-clean-architecture.md` |
+| System design, scaling, capacity | `domains/software/core-and-devops/skills/system-design.md` |
+| Monolith vs microservices | `domains/software/core-and-devops/skills/monolith-vs-microservices.md` |
+| Design patterns | `domains/software/core-and-devops/skills/design-patterns.md` |
+| Record a decision (ADR) | `domains/software/core-and-devops/skills/architecture-decision-records.md` |
+| Worked case studies | `domains/software/core-and-devops/references/system-design-solutions/` |

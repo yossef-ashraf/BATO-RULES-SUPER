@@ -16,6 +16,6 @@ All paths are relative to the BATO root (the folder that contains `AGENTS.md`; i
 
 | If the task is about... | Read |
 |---|---|
-| First time: choose which CLI handles which work | `ai-and-modern-tools/skills/delegate/delegate-setup/SKILL.md` |
-| Codex / Claude Code / Cursor / Aider / OpenCode / Antigravity / Copilot / ... | `ai-and-modern-tools/skills/delegate/<cli>-delegate/SKILL.md` (list in `ai-and-modern-tools/skills/delegate/README.md`)` |
-| Split work across parallel subagents | `programming/core-and-devops/skills/subagent-driven-development.md` |
+| First time: choose which CLI handles which work | `domains/ai-and-automation/skills/delegate/delegate-setup/SKILL.md` |
+| Codex / Claude Code / Cursor / Aider / OpenCode / Antigravity / Copilot / ... | `domains/ai-and-automation/skills/delegate/<cli>-delegate/SKILL.md` (list in `domains/ai-and-automation/skills/delegate/README.md`)` |
+| Split work across parallel subagents | `domains/software/core-and-devops/skills/subagent-driven-development.md` |

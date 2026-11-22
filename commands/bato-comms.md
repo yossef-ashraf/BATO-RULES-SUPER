@@ -16,10 +16,10 @@ All paths are relative to the BATO root (the folder that contains `AGENTS.md`; i
 
 | If the task is about... | Read |
 |---|---|
-| Write a spec / PRD | `communication-and-emails/skills/to-spec.md` |
-| Spec → tickets | `communication-and-emails/skills/to-tickets.md` |
-| Interview me before building (grill me) | `communication-and-emails/skills/grill-me.md` |
-| Executive / incident email | `communication-and-emails/skills/executive-tech-email.md` |
-| Client or professional email | `communication-and-emails/skills/client-communication.md` + `communication-and-emails/skills/professional-email-writing.md` |
-| Docs, technical writing, changelog | `communication-and-emails/skills/technical-writing.md` + `communication-and-emails/skills/changelog-generator.md` |
-| Anything else | `communication-and-emails/skill.md` |
+| Write a spec / PRD | `domains/content-and-review/communication-and-emails/skills/to-spec.md` |
+| Spec → tickets | `domains/content-and-review/communication-and-emails/skills/to-tickets.md` |
+| Interview me before building (grill me) | `domains/content-and-review/communication-and-emails/skills/grill-me.md` |
+| Executive / incident email | `domains/content-and-review/communication-and-emails/skills/executive-tech-email.md` |
+| Client or professional email | `domains/content-and-review/communication-and-emails/skills/client-communication.md` + `domains/content-and-review/communication-and-emails/skills/professional-email-writing.md` |
+| Docs, technical writing, changelog | `domains/content-and-review/communication-and-emails/skills/technical-writing.md` + `domains/content-and-review/communication-and-emails/skills/changelog-generator.md` |
+| Anything else | `domains/content-and-review/communication-and-emails/skill.md` |
