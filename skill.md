@@ -35,7 +35,7 @@ For automatic routing, classify the request by **category → specialty → exac
 | [`/bato-mobile`](commands/bato-mobile.md) | Flutter, BLoC/Cubit, offline sync, native, React Native |
 | [`/bato-web`](commands/bato-web.md) | Next.js, SEO/GEO, headless CMS, WordPress, WooCommerce |
 | [`/bato-design`](commands/bato-design.md) | UI/UX, design system, tokens, color, Figma, brand |
-| [`/bato-arch`](commands/bato-arch.md) | Architecture, system design, ADRs, Archify diagrams |
+| [`/bato-arch`](commands/bato-arch.md) | Architecture, system design, ADRs, Floorplan codebase maps, Archify diagrams |
 | [`/bato-devops`](commands/bato-devops.md) | TDD, debugging, verification, plans, git, CI/CD |
 | [`/bato-review`](commands/bato-review.md) | Guards (clean-code/tests/docs), debate PR review, babysit PR |
 | [`/bato-security`](commands/bato-security.md) | Security audit, injection, auth/permissions |

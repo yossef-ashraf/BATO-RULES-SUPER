@@ -1,5 +1,5 @@
 ---
-description: Architecture, system design and diagrams (Archify)
+description: Architecture, system design, interactive codebase maps (Floorplan), and diagrams (Archify)
 argument-hint: [what you want to do]
 ---
 
@@ -16,6 +16,7 @@ All paths are relative to the BATO root (the folder that contains `AGENTS.md`; i
 
 | If the task is about... | Read |
 |---|---|
+| Map or explain an existing codebase with an interactive architecture map | `programming/core-and-devops/skills/floorplan/SKILL.md` |
 | Draw a diagram (architecture, sequence, ERD, workflow, lifecycle, timeline) as HTML | `programming/core-and-devops/skills/archify/SKILL.md` |
 | Software or module design before coding; architecture boundaries and layering | `programming/core-and-devops/skills/software-architecture.md` + `programming/core-and-devops/skills/solid-clean-architecture.md` |
 | System design, scaling, capacity | `programming/core-and-devops/skills/system-design.md` |

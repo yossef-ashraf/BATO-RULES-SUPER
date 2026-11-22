@@ -205,7 +205,7 @@ UI/UX design work: doctrine, critique, design systems and tokens, atomic compone
 
 ### `/bato-arch`
 
-Architecture and system design: boundaries, layering, scaling, monolith vs microservices, patterns, ADRs, and Archify HTML diagrams.
+Architecture and system design: boundaries, layering, scaling, monolith vs microservices, patterns, ADRs, interactive Floorplan codebase maps, and Archify HTML diagrams.
 
 **Run:**
 
@@ -215,6 +215,7 @@ Architecture and system design: boundaries, layering, scaling, monolith vs micro
 
 | You want | Skill it loads |
 |---|---|
+| Map a codebase as an interactive architecture graph | [`programming/core-and-devops/skills/floorplan/SKILL.md`](programming/core-and-devops/skills/floorplan/SKILL.md) |
 | Draw a diagram (architecture, sequence, ERD, workflow, lifecycle, timeline) as HTML | [`programming/core-and-devops/skills/archify/SKILL.md`](programming/core-and-devops/skills/archify/SKILL.md) |
 | Software architecture, boundaries, layering | [`programming/core-and-devops/skills/software-architecture.md`](programming/core-and-devops/skills/software-architecture.md) + [`programming/core-and-devops/skills/solid-clean-architecture.md`](programming/core-and-devops/skills/solid-clean-architecture.md) |
 | System design, scaling, capacity | [`programming/core-and-devops/skills/system-design.md`](programming/core-and-devops/skills/system-design.md) |
@@ -402,6 +403,10 @@ These packs are copied unchanged from upstream. Most of them need nothing instal
 
 Draws architecture, workflow, sequence, data-flow, lifecycle/state, ERD, class, tree, timeline and waterfall diagrams as a standalone interactive HTML file. It checks the diagram before delivering it.
 **Run:** `/bato-arch draw a sequence diagram of the login flow from the code`. **Needs:** Node.js (it runs `node bin/archify.mjs` from the skill folder). Output goes to `.archify/<type>-<slug>-<time>/`.
+
+### Floorplan (`/bato-arch`) — [`programming/core-and-devops/skills/floorplan/SKILL.md`](programming/core-and-devops/skills/floorplan/SKILL.md)
+
+Maps a codebase into an interactive graph of its parts, files, routes, and connections. **Run:** `/bato-arch map this codebase`. **Needs:** Node.js 18+.
 
 ### Delegate pack (`/bato-delegate`) — [`ai-and-modern-tools/skills/delegate/`](ai-and-modern-tools/skills/delegate/README.md)
 
