@@ -16,13 +16,13 @@ All paths are relative to the BATO root (the folder that contains `AGENTS.md`; i
 
 | If the task is about... | Read |
 |---|---|
-| Prompt engineering | `ai-and-modern-tools/skills/prompt-engineering.md` |
-| Integrate an LLM in an app | `ai-and-modern-tools/skills/llm-integration.md` |
-| Build an MCP server | `ai-and-modern-tools/skills/mcp-builder.md` |
-| Connect apps or automate actions through Composio | `ai-and-modern-tools/skills/composio-automation.md` |
-| Debug LangChain/LangGraph runs or inspect LangSmith traces | `ai-and-modern-tools/skills/langsmith-fetch.md` |
-| Create, audit, or improve a skill and its routing | `ai-and-modern-tools/skills/skill-creator.md` |
-| Automation / workflows | `ai-and-modern-tools/skills/ai-automation.md` + `ai-and-modern-tools/skills/workflow-automation.md` |
-| Learn / mentor me / quiz me | `ai-and-modern-tools/skills/mentor.md` |
-| Explain a diff | `ai-and-modern-tools/skills/explain-the-diff.md` |
-| Anything else | `ai-and-modern-tools/skill.md` |
+| Prompt engineering | `domains/ai-and-automation/skills/prompt-engineering.md` |
+| Integrate an LLM in an app | `domains/ai-and-automation/skills/llm-integration.md` |
+| Build an MCP server | `domains/ai-and-automation/skills/mcp-builder.md` |
+| Connect apps or automate actions through Composio | `domains/ai-and-automation/skills/composio-automation.md` |
+| Debug LangChain/LangGraph runs or inspect LangSmith traces | `domains/ai-and-automation/skills/langsmith-fetch.md` |
+| Create, audit, or improve a skill and its routing | `domains/ai-and-automation/skills/skill-creator.md` |
+| Automation / workflows | `domains/ai-and-automation/skills/ai-automation.md` + `domains/ai-and-automation/skills/workflow-automation.md` |
+| Learn / mentor me / quiz me | `domains/ai-and-automation/skills/mentor.md` |
+| Explain a diff | `domains/ai-and-automation/skills/explain-the-diff.md` |
+| Anything else | `domains/ai-and-automation/skill.md` |

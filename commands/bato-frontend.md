@@ -16,15 +16,17 @@ All paths are relative to the BATO root (the folder that contains `AGENTS.md`; i
 
 | If the task is about... | Read |
 |---|---|
-| Ready-made UI component or 21st.dev | `21st-dev/SKILL.md` (or use `/bato-ui`) |
-| Component architecture, data flow | `programming/frontend/skills/frontend-development.md` + `programming/frontend/skills/react-component-patterns.md` |
-| Clean frontend code, custom hooks | `programming/frontend/skills/clean-code-frontend.md` |
-| State: Zustand, Redux, React Query | `programming/frontend/skills/frontend-state-management.md` |
-| Responsive layout, Grid, Flexbox | `programming/frontend/skills/responsive-css-layout.md` |
-| Slow page, Core Web Vitals, bundle size | `programming/frontend/skills/web-performance.md` |
-| Accessibility (WCAG, ARIA, keyboard) | `programming/frontend/skills/web-accessibility-a11y.md` |
-| Visual polish, typography, RTL, motion | `programming/frontend/skills/senior-frontend-design.md` |
-| Browser / E2E testing with Playwright | `programming/frontend/skills/webapp-testing.md` + `programming/core-and-devops/skills/e2e-testing-playwright.md` |
-| Record the UI and fix from user feedback | `programming/frontend/skills/ui-review-loop/SKILL.md` |
-| Multi-file React/Tailwind artifact | `programming/frontend/skills/web-artifacts-builder.md` |
-| Anything else frontend | `programming/frontend/skill.md` |
+| Advanced TypeScript, React & Next.js App Router (RSC/Client, hooks, state) | `domains/software/frontend/skills/advanced-typescript-nextjs.md` |
+| Figma → Next.js / Tailwind / shadcn/ui (tokens, 5 UX states, pixel-perfect) | `domains/software/frontend/skills/figma-to-nextjs-design-engineering.md` |
+| Ready-made UI component or 21st.dev | `domains/software/ui-21st-dev/SKILL.md` (or use `/bato-ui`) |
+| Component architecture, data flow | `domains/software/frontend/skills/frontend-development.md` + `domains/software/frontend/skills/react-component-patterns.md` |
+| Clean frontend code, custom hooks | `domains/software/frontend/skills/clean-code-frontend.md` |
+| State: Zustand, Redux, React Query | `domains/software/frontend/skills/frontend-state-management.md` |
+| Responsive layout, Grid, Flexbox | `domains/software/frontend/skills/responsive-css-layout.md` |
+| Slow page, Core Web Vitals, bundle size | `domains/software/frontend/skills/web-performance.md` |
+| Accessibility (WCAG, ARIA, keyboard) | `domains/software/frontend/skills/web-accessibility-a11y.md` |
+| Visual polish, typography, RTL, motion | `domains/software/frontend/skills/senior-frontend-design.md` |
+| Browser / E2E testing with Playwright | `domains/software/frontend/skills/webapp-testing.md` + `domains/software/core-and-devops/skills/e2e-testing-playwright.md` |
+| Record the UI and fix from user feedback | `domains/software/frontend/skills/ui-review-loop/SKILL.md` |
+| Multi-file React/Tailwind artifact | `domains/software/frontend/skills/web-artifacts-builder.md` |
+| Anything else frontend | `domains/software/frontend/skill.md` |

@@ -16,13 +16,13 @@ All paths are relative to the BATO root (the folder that contains `AGENTS.md`; i
 
 | If the task is about... | Read |
 |---|---|
-| TDD / writing tests | `programming/core-and-devops/skills/test-driven-development.md` + `programming/core-and-devops/skills/testing.md` |
-| Bug / failing test | `programming/core-and-devops/skills/systematic-debugging.md` |
-| Before saying done | `programming/core-and-devops/skills/verification-before-completion.md` |
-| Plan, then execute | `programming/core-and-devops/skills/writing-plans.md` + `programming/core-and-devops/skills/executing-plans.md` |
-| Git, commits, worktrees | `programming/core-and-devops/skills/git-version-control.md` + `programming/core-and-devops/skills/using-git-worktrees.md` |
-| CI/CD pipelines | `programming/core-and-devops/skills/devops-cicd.md` |
-| Integration / load / E2E tests | `programming/core-and-devops/skills/integration-api-testing.md` + `programming/core-and-devops/skills/performance-load-testing.md` + `programming/core-and-devops/skills/e2e-testing-playwright.md` |
-| Production readiness | `programming/core-and-devops/skills/production-readiness-review.md` |
-| Clean code | `programming/core-and-devops/skills/clean-code.md` |
-| Anything else | `programming/core-and-devops/skill.md` |
+| TDD / writing tests | `domains/software/core-and-devops/skills/test-driven-development.md` + `domains/software/core-and-devops/skills/testing.md` |
+| Bug / failing test | `domains/software/core-and-devops/skills/systematic-debugging.md` |
+| Before saying done | `domains/software/core-and-devops/skills/verification-before-completion.md` |
+| Plan, then execute | `domains/software/core-and-devops/skills/writing-plans.md` + `domains/software/core-and-devops/skills/executing-plans.md` |
+| Git, commits, worktrees | `domains/software/core-and-devops/skills/git-version-control.md` + `domains/software/core-and-devops/skills/using-git-worktrees.md` |
+| CI/CD pipelines | `domains/software/core-and-devops/skills/devops-cicd.md` |
+| Integration / load / E2E tests | `domains/software/core-and-devops/skills/integration-api-testing.md` + `domains/software/core-and-devops/skills/performance-load-testing.md` + `domains/software/core-and-devops/skills/e2e-testing-playwright.md` |
+| Production readiness | `domains/software/core-and-devops/skills/production-readiness-review.md` |
+| Clean code | `domains/software/core-and-devops/skills/clean-code.md` |
+| Anything else | `domains/software/core-and-devops/skill.md` |

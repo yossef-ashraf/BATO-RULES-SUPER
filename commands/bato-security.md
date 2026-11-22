@@ -16,9 +16,9 @@ All paths are relative to the BATO root (the folder that contains `AGENTS.md`; i
 
 | If the task is about... | Read |
 |---|---|
-| Full codebase security audit | `programming/review-and-security/skills/security-audit/SKILL.md` |
-| SQLi / XSS / injection quick check | `programming/core-and-devops/references/bug-injection-sql-xss.md` |
-| Backend security review | `programming/backend/references/review-security.md` |
-| Auth & permissions | `programming/backend/skills/authentication-authorization.md` |
-| Next.js security | `programming/web/references/review-nextjs-security.md` |
-| WordPress / WooCommerce security | `programming/review-and-security/skills/wp-guard/SKILL.md` + `programming/review-and-security/skills/woo-guard/SKILL.md` |
+| Full codebase security audit | `domains/software/review-and-security/skills/security-audit/SKILL.md` |
+| SQLi / XSS / injection quick check | `domains/software/core-and-devops/references/bug-injection-sql-xss.md` |
+| Backend security review | `domains/software/backend/references/review-security.md` |
+| Auth & permissions | `domains/software/backend/skills/authentication-authorization.md` |
+| Next.js security | `domains/software/web/references/review-nextjs-security.md` |
+| WordPress / WooCommerce security | `domains/software/review-and-security/skills/wp-guard/SKILL.md` + `domains/software/review-and-security/skills/woo-guard/SKILL.md` |

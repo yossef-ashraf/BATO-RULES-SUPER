@@ -5,14 +5,16 @@ import { fileURLToPath } from 'node:url';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const vendored = [
-  '21st-dev/skills',
-  'ai-and-modern-tools/skills/delegate',
-  'programming/core-and-devops/skills/archify',
-  'programming/frontend/skills/ui-review-loop',
-  'programming/review-and-security/skills',
+  'domains/software/ui-21st-dev/skills',
+  'domains/software/testing/skills',
+  'domains/ai-and-automation/skills/delegate',
+  'domains/software/core-and-devops/skills/archify',
+  'domains/software/core-and-devops/skills/floorplan',
+  'domains/software/frontend/skills/ui-review-loop',
+  'domains/software/review-and-security/skills',
 ];
 const linkPattern = /\[[^\]]*\]\(([^)\s]+)\)/g;
-const codePathPattern = /`((?:programming|design|ai-and-modern-tools|communication-and-emails|documents-and-office|professional-skills|21st-dev|commands|scripts)\/[\w.\/-]+\.(?:md|png|mjs|py))`/g;
+const codePathPattern = /`((?:core\/[\w.\/-]+\.md)|(?:(?:domains|commands|scripts)\/[\w.\/-]+\.(?:md|png|mjs|py)))`/g;
 
 function walk(dir, out = []) {
   for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
@@ -37,7 +39,7 @@ function exists(fromFile, target) {
 
 const broken = [];
 for (const file of walk(root)) {
-  const rel = path.relative(root, file);
+  const rel = path.relative(root, file).split(path.sep).join('/');
   if (vendored.some((dir) => rel.startsWith(dir))) continue;
   const text = fs.readFileSync(file, 'utf8');
   const targets = new Set();

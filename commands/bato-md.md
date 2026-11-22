@@ -73,7 +73,7 @@ Other commands read this file at step 1, so when you are inside `/bato-backend`,
 
 | # | Trap ❌ | Do instead ✅ |
 |---|---|---|
-| 25 | Building a UI component from scratch when one exists | Check `21st-dev/SKILL.md` first (`/bato-ui`). |
+| 25 | Building a UI component from scratch when one exists | Check `domains/software/ui-21st-dev/SKILL.md` first (`/bato-ui`). |
 | 26 | Hard-coded colors / spacing / font sizes | Design tokens / Tailwind theme. |
 | 27 | Clickable `div`s, missing labels, no keyboard or focus states | Semantic elements, labels, visible focus, WCAG AA contrast. |
 | 28 | Server data copied into global state | React Query (server state) vs Zustand (client state). |

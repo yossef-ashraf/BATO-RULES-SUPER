@@ -7,23 +7,26 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const check = process.argv.includes('--check');
 
 const sections = [
+  ['Core Brain', 'core'],
   ['Commands', 'commands'],
-  ['21st.dev', '21st-dev'],
-  ['Backend', 'programming/backend'],
-  ['Frontend', 'programming/frontend'],
-  ['Mobile', 'programming/mobile'],
-  ['Web', 'programming/web'],
-  ['Review & Security', 'programming/review-and-security'],
-  ['Core & DevOps', 'programming/core-and-devops'],
-  ['Design', 'design'],
-  ['AI & Modern Tools', 'ai-and-modern-tools'],
-  ['Documents & Office', 'documents-and-office'],
-  ['Communication & Emails', 'communication-and-emails'],
-  ['Professional Skills', 'professional-skills'],
+  ['Software — Backend', 'domains/software/backend'],
+  ['Software — Frontend', 'domains/software/frontend'],
+  ['Software — UI 21st.dev', 'domains/software/ui-21st-dev'],
+  ['Software — Mobile', 'domains/software/mobile'],
+  ['Software — Web', 'domains/software/web'],
+  ['Software — Testing & QA', 'domains/software/testing'],
+  ['Software — Core, Architecture & DevOps', 'domains/software/core-and-devops'],
+  ['Software — Review & Security', 'domains/software/review-and-security'],
+  ['Design', 'domains/design'],
+  ['Content & Review — Documents & Office', 'domains/content-and-review/documents-and-office'],
+  ['Content & Review — Communication & Emails', 'domains/content-and-review/communication-and-emails'],
+  ['Content & Review — Professional Skills', 'domains/content-and-review/professional-skills'],
+  ['AI & Automation', 'domains/ai-and-automation'],
 ];
 
 function walk(dir) {
   return fs.readdirSync(dir, { withFileTypes: true }).flatMap((entry) => {
+    if (entry.name === '.git' || entry.name === 'node_modules') return [];
     const full = path.join(dir, entry.name);
     if (entry.isDirectory()) return walk(full);
     return entry.name.endsWith('.md') ? [full] : [];
@@ -32,9 +35,19 @@ function walk(dir) {
 
 function isEntryFile(rel) {
   const name = path.basename(rel);
-  if (rel.startsWith('commands/')) return true;
-  if (rel.startsWith('21st-dev/components/')) return name === 'prompt.md';
-  if (/\/(skills|references)\/.+\/.+/.test(rel)) return name === 'SKILL.md' || name === 'README.md' && /\/skills\/delegate\/README\.md$/.test(rel);
+  if (rel === 'core/catalog.md') return false;
+  if (rel.startsWith('commands/') || rel.startsWith('core/')) return true;
+  if (rel.startsWith('domains/software/ui-21st-dev/components/')) return name === 'prompt.md';
+  if (rel.startsWith('domains/software/testing/skills/')) {
+    return (
+      name === 'SKILL.md' ||
+      /^domains\/software\/testing\/skills\/[^/]+\.md$/.test(rel) ||
+      /^domains\/software\/testing\/skills\/[^/]+\/README\.md$/.test(rel)
+    );
+  }
+  if (/\/(skills|references)\/.+\/.+/.test(rel)) {
+    return name === 'SKILL.md' || (name === 'README.md' && /\/skills\/delegate\/README\.md$/.test(rel));
+  }
   return name !== 'LICENSE.md';
 }
 
@@ -56,7 +69,7 @@ function describe(file) {
     }
   }
   if (!desc) desc = (text.replace(/^---[\s\S]*?---/, '').match(/^#\s+(.+)$/m) || [, ''])[1];
-  desc = desc.replace(/^["']|["']$/g, '').replace(/\|/g, '\\|').replace(/\s+/g, ' ').trim();
+  desc = (desc || '').replace(/^["']|["']$/g, '').replace(/\|/g, '\\|').replace(/\s+/g, ' ').trim();
   return desc.length > 160 ? `${desc.slice(0, 157).trimEnd()}...` : desc;
 }
 
@@ -67,19 +80,23 @@ for (const [title, dir] of sections) {
   if (!fs.existsSync(abs)) continue;
   const files = walk(abs).map((f) => path.relative(root, f).split(path.sep).join('/')).filter(isEntryFile).sort();
   out += `\n## ${title}\n\n| File | What it is |\n|---|---|\n`;
-  for (const rel of files) out += `| [\`${rel}\`](${rel}) | ${describe(path.join(root, rel))} |\n`;
+  for (const rel of files) {
+    const linkTarget = `../${rel}`;
+    out += `| [\`${rel}\`](${linkTarget}) | ${describe(path.join(root, rel))} |\n`;
+  }
   total += files.length;
 }
 
-const target = path.join(root, 'catalog.md');
+const target = path.join(root, 'core', 'catalog.md');
 if (check) {
   const current = fs.existsSync(target) ? fs.readFileSync(target, 'utf8') : '';
   if (current !== out) {
-    console.error('catalog.md is out of date. Run: node scripts/build-catalog.mjs');
+    console.error('core/catalog.md is out of date. Run: node scripts/build-catalog.mjs');
     process.exit(1);
   }
-  console.log(`catalog.md is up to date (${total} entries).`);
+  console.log(`core/catalog.md is up to date (${total} entries).`);
 } else {
+  fs.mkdirSync(path.dirname(target), { recursive: true });
   fs.writeFileSync(target, out);
-  console.log(`catalog.md written (${total} entries).`);
+  console.log(`core/catalog.md written (${total} entries).`);
 }

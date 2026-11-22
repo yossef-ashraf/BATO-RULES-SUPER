@@ -16,10 +16,10 @@ All paths are relative to the BATO root (the folder that contains `AGENTS.md`; i
 
 | If the task is about... | Read |
 |---|---|
-| Fullstack web, SSR/SSG, caching headers | `programming/web/skills/web-development.md` |
-| Next.js PR review | `programming/web/skills/nextjs-pr-review.md` |
-| Technical SEO / AI crawlers (GEO) | `programming/web/skills/technical-seo-geo-audit.md` + `programming/web/skills/seo-content-optimization.md` |
-| Headless CMS, content model, editorial flow | `programming/web/skills/headless-cms-content-modeling.md` + `programming/web/skills/editorial-workflow-roles.md` |
-| WordPress theme / plugin | `programming/web/skills/wordpress-theme-plugin-development.md` + `programming/review-and-security/skills/wp-guard/SKILL.md` |
-| WooCommerce | `programming/review-and-security/skills/woo-guard/SKILL.md` |
-| Anything else web | `programming/web/skill.md` |
+| Fullstack web, SSR/SSG, caching headers | `domains/software/web/skills/web-development.md` |
+| Next.js PR review | `domains/software/web/skills/nextjs-pr-review.md` |
+| Technical SEO / AI crawlers (GEO) | `domains/software/web/skills/technical-seo-geo-audit.md` + `domains/software/web/skills/seo-content-optimization.md` |
+| Headless CMS, content model, editorial flow | `domains/software/web/skills/headless-cms-content-modeling.md` + `domains/software/web/skills/editorial-workflow-roles.md` |
+| WordPress theme / plugin | `domains/software/web/skills/wordpress-theme-plugin-development.md` + `domains/software/review-and-security/skills/wp-guard/SKILL.md` |
+| WooCommerce | `domains/software/review-and-security/skills/woo-guard/SKILL.md` |
+| Anything else web | `domains/software/web/skill.md` |

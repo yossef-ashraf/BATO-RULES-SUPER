@@ -16,13 +16,14 @@ All paths are relative to the BATO root (the folder that contains `AGENTS.md`; i
 
 | If the task is about... | Read |
 |---|---|
-| Just wrote/changed code: clean-code pass | `programming/review-and-security/skills/clean-code-guard/SKILL.md` |
-| Tests written/changed | `programming/review-and-security/skills/test-guard/SKILL.md` |
-| Docs written/changed | `programming/review-and-security/skills/docs-guard/SKILL.md` |
-| Deep PR review (two models debate) | `programming/review-and-security/skills/debate-review/SKILL.md` |
-| Keep a PR moving until merge | `programming/review-and-security/skills/babysit-pr/SKILL.md` |
-| Laravel PR scorecard | `programming/backend/skills/code-review.md` |
-| Next.js PR | `programming/web/skills/nextjs-pr-review.md` |
-| UI review | `21st-dev/skills/21st-ui-review/SKILL.md` + `programming/frontend/skills/ui-review-loop/SKILL.md` |
-| Receiving review comments | `programming/core-and-devops/skills/receiving-code-review.md` |
-| Everything in this area | `programming/review-and-security/skill.md` |
+| Pre-PR self-review, 10-class bug hunt, simplicity & manager-ready PR | `domains/software/review-and-security/skills/manager-ready-pr-and-code-review.md` |
+| Just wrote/changed code: clean-code pass | `domains/software/review-and-security/skills/clean-code-guard/SKILL.md` |
+| Tests written/changed | `domains/software/review-and-security/skills/test-guard/SKILL.md` |
+| Docs written/changed | `domains/software/review-and-security/skills/docs-guard/SKILL.md` |
+| Deep PR review (two models debate) | `domains/software/review-and-security/skills/debate-review/SKILL.md` |
+| Keep a PR moving until merge | `domains/software/review-and-security/skills/babysit-pr/SKILL.md` |
+| Laravel PR scorecard | `domains/software/backend/skills/code-review.md` |
+| Next.js PR | `domains/software/web/skills/nextjs-pr-review.md` |
+| UI review | `domains/software/ui-21st-dev/skills/21st-ui-review/SKILL.md` + `domains/software/frontend/skills/ui-review-loop/SKILL.md` |
+| Receiving review comments | `domains/software/core-and-devops/skills/receiving-code-review.md` |
+| Everything in this area | `domains/software/review-and-security/skill.md` |

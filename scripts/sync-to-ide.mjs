@@ -36,7 +36,7 @@ Options:
 const targetDir = isGlobal ? os.homedir() : path.resolve(args.find((a) => !a.startsWith('--')) || process.cwd());
 const bundleDir = path.join(targetDir, '.bato');
 const bundleRef = isGlobal ? bundleDir.split(path.sep).join('/') : '.bato';
-const bundleEntries = ['AGENTS.md', 'skill.md', 'catalog.md', 'commands', '21st-dev', 'programming', 'design', 'ai-and-modern-tools', 'documents-and-office', 'communication-and-emails', 'professional-skills', 'scripts'];
+const bundleEntries = ['AGENTS.md', 'skill.md', 'core', 'domains', 'commands', 'scripts'];
 const rootDirs = bundleEntries.filter((e) => !e.includes('.'));
 const counts = { written: 0, skipped: 0 };
 
@@ -54,7 +54,7 @@ function prefixPaths(text) {
     .replace(/the BATO root \(the folder that contains `AGENTS\.md`; in a project installed with `scripts\/sync-to-ide\.mjs` it is `\.bato\/`\)/g, `the BATO root (\`${bundleRef}/\`)`)
     .replace(new RegExp(`(\`|\\]\\()(?:\\.\\./)?((?:${dirs})/)`, 'g'), `$1${bundleRef}/$2`)
     .replace(/\]\(bato-md\.md\)/g, `](${bundleRef}/commands/bato-md.md)`)
-    .replace(/\]\(\.\.\/catalog\.md\)/g, `](${bundleRef}/catalog.md)`);
+    .replace(/\]\(\.\.\/core\/catalog\.md\)/g, `](${bundleRef}/core/catalog.md)`);
 }
 
 function write(file, content, { managed = true } = {}) {
@@ -137,12 +137,12 @@ function rulesText(commands) {
   const list = commands.map((c) => `- /${c.name} — ${c.description}`).join('\n');
   return `# BATO Rules Super
 
-Skills are installed in \`${bundleRef}/\`. Before any task, pick the matching command, read \`${bundleRef}/commands/bato-<name>.md\` and follow it. Every command starts with \`${bundleRef}/commands/bato-md.md\` (known traps): warn the user with "⚠️ /bato-md:" before breaking one of them. If slash commands are not available, treat "/bato-<name>" or "use bato-<name>" in the user's message the same way.
+Skills are installed in \`${bundleRef}/\`. Before any task, follow \`${bundleRef}/core/task-router/SKILL.md\` and \`${bundleRef}/core/map.md\`: ask what the user needs when unclear, or understand the task autonomously and combine one or multiple domains and sections (\`software\`, \`design\`, \`content-and-review\`, \`ai-and-automation\`). Always check \`${bundleRef}/commands/bato-md.md\` (known traps) and warn the user with "⚠️ /bato-md:" before breaking one. If slash commands are not available, treat "/bato-<name>" or "use bato-<name>" in the user's message the same way.
 
 ${list}
 
 Always:
-- Ask instead of guessing business rules.
+- Ask instead of guessing business rules, and infer the stack from the repository when clear.
 - Tests first, root-cause debugging, real terminal output before saying done.
 - Never git push or open a PR without two explicit confirmations from the user.`;
 }
