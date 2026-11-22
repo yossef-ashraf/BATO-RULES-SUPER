@@ -207,7 +207,7 @@
 
 ### `/bato-arch`
 
-المعمارية وتصميم الأنظمة: الحدود والطبقات، الـ scaling، monolith ولا microservices، الـ patterns، الـ ADRs، ورسومات Archify كـ HTML.
+المعمارية وتصميم الأنظمة: الحدود والطبقات، الـ scaling، monolith ولا microservices، الـ patterns، الـ ADRs، خرائط Floorplan التفاعلية للكود، ورسومات Archify كـ HTML.
 
 **التشغيل:**
 
@@ -217,6 +217,7 @@
 
 | عاوز | المهارة اللي بتتحمل |
 |---|---|
+| خريطة تفاعلية لبنية الكود والملفات والـ routes | [`programming/core-and-devops/skills/floorplan/SKILL.md`](programming/core-and-devops/skills/floorplan/SKILL.md) |
 | ارسم diagram (architecture، sequence، ERD، workflow، lifecycle، timeline) كـ HTML | [`programming/core-and-devops/skills/archify/SKILL.md`](programming/core-and-devops/skills/archify/SKILL.md) |
 | معمارية السوفتوير، الحدود، الطبقات | [`programming/core-and-devops/skills/software-architecture.md`](programming/core-and-devops/skills/software-architecture.md) + [`programming/core-and-devops/skills/solid-clean-architecture.md`](programming/core-and-devops/skills/solid-clean-architecture.md) |
 | System design، الـ scaling، الـ capacity | [`programming/core-and-devops/skills/system-design.md`](programming/core-and-devops/skills/system-design.md) |
@@ -404,6 +405,10 @@
 
 بيرسم diagrams لـ architecture و workflow و sequence و data-flow و lifecycle/state و ERD و class و tree و timeline و waterfall، كملف HTML تفاعلي مستقل، وبيراجع الرسمة قبل ما يسلّمها.
 **التشغيل:** `/bato-arch ارسم sequence diagram للـ login flow من الكود`. **محتاج:** Node.js (بيشغّل `node bin/archify.mjs` من فولدر المهارة)، والناتج بيتحط في `.archify/<type>-<slug>-<time>/`.
+
+### Floorplan (`/bato-arch`) — [`programming/core-and-devops/skills/floorplan/SKILL.md`](programming/core-and-devops/skills/floorplan/SKILL.md)
+
+بيحوّل بنية الكود لـ graph تفاعلي يوضح الأجزاء والملفات والـ routes والروابط بينها. **التشغيل:** `/bato-arch اعمل خريطة للمشروع ده`. **محتاج:** Node.js 18 أو أحدث.
 
 ### حزمة الـ Delegate (`/bato-delegate`): [`ai-and-modern-tools/skills/delegate/`](ai-and-modern-tools/skills/delegate/README.md)
 

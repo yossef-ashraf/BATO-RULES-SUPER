@@ -52,5 +52,5 @@ Full router and folder map: [`skill.md`](skill.md). Every file: [`catalog.md`](c
 
 - Add a skill: put it in `<area>/skills/` (or `<area>/references/` for checklists), add one row to `<area>/skill.md`, and to the matching `commands/bato-<name>.md` if users should reach it directly.
 - Add a 21st.dev component: follow "Adding a new component" in [`21st-dev/SKILL.md`](21st-dev/SKILL.md).
-- Imported skill packs (`21st-dev/skills/`, `programming/review-and-security/skills/`, `programming/core-and-devops/skills/archify/`, `ai-and-modern-tools/skills/delegate/`, `programming/frontend/skills/ui-review-loop/`) are upstream copies: update them from upstream instead of editing by hand.
+- Imported skill packs (`21st-dev/skills/`, `programming/review-and-security/skills/`, `programming/core-and-devops/skills/archify/`, `programming/core-and-devops/skills/floorplan/`, `ai-and-modern-tools/skills/delegate/`, `programming/frontend/skills/ui-review-loop/`) are upstream copies: update them from upstream instead of editing by hand.
 - Before committing: `node scripts/build-catalog.mjs && node scripts/check-links.mjs`.

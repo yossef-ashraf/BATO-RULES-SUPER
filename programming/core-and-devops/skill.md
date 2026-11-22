@@ -49,6 +49,7 @@ Load the skills needed for the deliverable; combine specialties when the task cr
 | SOLID & Clean Architecture | `skills/solid-clean-architecture.md` | مبادئ SOLID الخمسة، عزل النطاق، وانعكاس التبعيات Dependency Inversion |
 | Socratic System Design | `skills/socratic-system-design.md` | تصميم النظم التفاعلي وحسابات السعة والتدرج ونقاط الانهيار |
 | **Archify Diagrams** | `skills/archify/SKILL.md` | توليد مخططات معمارية / Sequence / ERD / Workflow كـ HTML تفاعلي (يحتاج Node 18+) |
+| **Floorplan** | `skills/floorplan/SKILL.md` | إنشاء خريطة تفاعلية لبنية الكود ومسارات الملفات والـ HTTP routes |
 
 ### Testing, Verification & Readiness
 
