@@ -17,6 +17,7 @@ All paths are relative to the BATO root (the folder that contains `AGENTS.md`; i
 | If the task is about... | Read |
 |---|---|
 | Word (.docx) | `domains/content-and-review/documents-and-office/skills/docx.md` |
+| Use Case Word (.docx) specification | `domains/content-and-review/communication-and-emails/skills/use-case-spec.md` + `domains/content-and-review/documents-and-office/skills/docx.md` |
 | Excel (.xlsx) | `domains/content-and-review/documents-and-office/skills/xlsx.md` |
 | PowerPoint (.pptx) | `domains/content-and-review/documents-and-office/skills/pptx.md` |
 | PDF | `domains/content-and-review/documents-and-office/skills/pdf.md` |

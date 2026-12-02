@@ -329,6 +329,7 @@ Create or edit Word, Excel, PowerPoint and PDF files; organize invoices and file
 | You want | Skill it loads |
 |---|---|
 | Word (.docx) | [`domains/content-and-review/documents-and-office/skills/docx.md`](domains/content-and-review/documents-and-office/skills/docx.md) |
+| Use Case Word (.docx) specification | [`domains/content-and-review/communication-and-emails/skills/use-case-spec.md`](domains/content-and-review/communication-and-emails/skills/use-case-spec.md) + [`domains/content-and-review/documents-and-office/skills/docx.md`](domains/content-and-review/documents-and-office/skills/docx.md) |
 | Excel (.xlsx) | [`domains/content-and-review/documents-and-office/skills/xlsx.md`](domains/content-and-review/documents-and-office/skills/xlsx.md) |
 | PowerPoint (.pptx) | [`domains/content-and-review/documents-and-office/skills/pptx.md`](domains/content-and-review/documents-and-office/skills/pptx.md) |
 | PDF | [`domains/content-and-review/documents-and-office/skills/pdf.md`](domains/content-and-review/documents-and-office/skills/pdf.md) |
@@ -336,7 +337,7 @@ Create or edit Word, Excel, PowerPoint and PDF files; organize invoices and file
 
 ### `/bato-comms`
 
-Specs, tickets, "grill me" interviews, executive/incident emails, client emails, technical writing and changelogs.
+Use cases, specs, tickets, "grill me" interviews, executive/incident emails, client emails, technical writing and changelogs.
 
 **Run:**
 
@@ -346,6 +347,7 @@ Specs, tickets, "grill me" interviews, executive/incident emails, client emails,
 
 | You want | Skill it loads |
 |---|---|
+| Write a Use Case (`UC_XXXX` + user stories / matrix) | [`domains/content-and-review/communication-and-emails/skills/use-case-spec.md`](domains/content-and-review/communication-and-emails/skills/use-case-spec.md) |
 | Write a spec / PRD | [`domains/content-and-review/communication-and-emails/skills/to-spec.md`](domains/content-and-review/communication-and-emails/skills/to-spec.md) |
 | Spec → tickets | [`domains/content-and-review/communication-and-emails/skills/to-tickets.md`](domains/content-and-review/communication-and-emails/skills/to-tickets.md) |
 | Interview me before building (grill me) | [`domains/content-and-review/communication-and-emails/skills/grill-me.md`](domains/content-and-review/communication-and-emails/skills/grill-me.md) |

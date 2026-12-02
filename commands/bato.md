@@ -40,7 +40,7 @@ All paths are relative to the BATO root (the folder that contains `AGENTS.md`; i
 | `/bato-security` | Software → Security audit, injection/auth/permission checks |
 | `/bato-design` | Design (UI/UX, design system, tokens, color, typography, Figma, brand, RTL) |
 | `/bato-office` | Content & Review → Documents & Office (Word, Excel, PowerPoint, PDF) |
-| `/bato-comms` | Content & Review → Communication & Emails (specs, tickets, emails, technical writing, playbooks) |
+| `/bato-comms` | Content & Review → Communication & Emails (use cases, specs, tickets, emails, technical writing, playbooks) |
 | `/bato-pro` | Content & Review → Professional Skills (planning, decisions, leadership, CV) |
 | `/bato-ai` | AI & Automation (prompts, LLMs, MCP servers, skill authoring, automation, mentoring) |
 | `/bato-delegate` | AI & Automation → Delegate implementation to another AI CLI |

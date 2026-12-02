@@ -1,5 +1,5 @@
 ---
-description: Specs, tickets, emails and technical writing
+description: Use cases, specs, tickets, emails and technical writing
 argument-hint: [what you want to do]
 ---
 
@@ -16,6 +16,7 @@ All paths are relative to the BATO root (the folder that contains `AGENTS.md`; i
 
 | If the task is about... | Read |
 |---|---|
+| Write a Use Case (`UC_XXXX` + user stories / matrix) | `domains/content-and-review/communication-and-emails/skills/use-case-spec.md` |
 | Write a spec / PRD | `domains/content-and-review/communication-and-emails/skills/to-spec.md` |
 | Spec → tickets | `domains/content-and-review/communication-and-emails/skills/to-tickets.md` |
 | Interview me before building (grill me) | `domains/content-and-review/communication-and-emails/skills/grill-me.md` |

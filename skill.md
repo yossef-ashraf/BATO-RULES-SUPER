@@ -41,7 +41,7 @@ Read [`core/task-router/SKILL.md`](core/task-router/SKILL.md) and [`core/map.md`
 | [`/bato-security`](commands/bato-security.md) | Software → Security audit, injection, auth/permissions |
 | [`/bato-design`](commands/bato-design.md) | Design (UI/UX, design system, tokens, color, Figma, brand, RTL) |
 | [`/bato-office`](commands/bato-office.md) | Content & Review → Documents & Office (docx, xlsx, pptx, pdf) |
-| [`/bato-comms`](commands/bato-comms.md) | Content & Review → Communication & Emails (specs, tickets, emails, technical writing, playbooks) |
+| [`/bato-comms`](commands/bato-comms.md) | Content & Review → Communication & Emails (use cases, specs, tickets, emails, technical writing, playbooks) |
 | [`/bato-pro`](commands/bato-pro.md) | Content & Review → Professional Skills (planning, decisions, leadership, CV) |
 | [`/bato-ai`](commands/bato-ai.md) | AI & Automation (prompts, LLMs, MCP, skill authoring, automation, mentoring) |
 | [`/bato-delegate`](commands/bato-delegate.md) | AI & Automation → Delegate work to another AI CLI and review its diff |

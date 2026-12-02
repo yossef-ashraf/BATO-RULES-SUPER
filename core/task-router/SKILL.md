@@ -50,7 +50,7 @@ A single user task frequently spans **multiple categories** AND **multiple secti
    - UI/UX doctrine, design critique, design systems, tokens, color, typography, wireframes, Figma, brand, Arabic/RTL
 3. **`domains/content-and-review/` (كتابة المحتوى ومراجعته)**
    - `domains/content-and-review/documents-and-office/` — Word (`.docx`), Excel (`.xlsx`), PowerPoint (`.pptx`), PDF, invoices, file organizing
-   - `domains/content-and-review/communication-and-emails/` — Specs/PRDs, tickets, grill-me interviews, client/executive emails, technical writing, operational playbooks, changelogs
+   - `domains/content-and-review/communication-and-emails/` — Use cases (`UC_XXXX`), specs/PRDs, tickets, grill-me interviews, client/executive emails, technical writing, operational playbooks, changelogs
    - `domains/content-and-review/professional-skills/` — Project planning, time management, decisions, problem solving, leadership, teamwork, tailored CV
 4. **`domains/ai-and-automation/` (أدوات الـ AI والوكلاء — تصنيف داعم)**
    - Prompts, LLM integration, MCP servers, skill creation, workflow automation, mentoring, multi-CLI delegation (`delegate/`)

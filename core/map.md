@@ -33,7 +33,7 @@ Umbrella index: [`domains/content-and-review/skill.md`](../domains/content-and-r
 | Section | Index | Command | Scope |
 |---|---|---|---|
 | **Documents & Office** | [`domains/content-and-review/documents-and-office/skill.md`](../domains/content-and-review/documents-and-office/skill.md) | `/bato-office` | Word (`.docx`), Excel (`.xlsx`), PowerPoint (`.pptx`), PDF, invoice & file organizing |
-| **Communication & Emails** | [`domains/content-and-review/communication-and-emails/skill.md`](../domains/content-and-review/communication-and-emails/skill.md) | `/bato-comms` | Specs/PRDs, tickets, grill-me interviews, client & executive emails, technical writing, operational playbooks, changelogs |
+| **Communication & Emails** | [`domains/content-and-review/communication-and-emails/skill.md`](../domains/content-and-review/communication-and-emails/skill.md) | `/bato-comms` | Use cases, specs/PRDs, tickets, grill-me interviews, client & executive emails, technical writing, operational playbooks, changelogs |
 | **Professional Skills** | [`domains/content-and-review/professional-skills/skill.md`](../domains/content-and-review/professional-skills/skill.md) | `/bato-pro` | Project management, time management, decision making, problem solving, leadership, teamwork, tailored resume/CV |
 
 ## 4. AI & Automation (`domains/ai-and-automation/`) — Supporting Domain

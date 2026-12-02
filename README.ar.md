@@ -320,6 +320,7 @@
 | عاوز | المهارة اللي بتتحمل |
 |---|---|
 | Word (.docx) | [`domains/content-and-review/documents-and-office/skills/docx.md`](domains/content-and-review/documents-and-office/skills/docx.md) |
+| Use Case بصيغة Word (.docx) | [`domains/content-and-review/communication-and-emails/skills/use-case-spec.md`](domains/content-and-review/communication-and-emails/skills/use-case-spec.md) + [`domains/content-and-review/documents-and-office/skills/docx.md`](domains/content-and-review/documents-and-office/skills/docx.md) |
 | Excel (.xlsx) | [`domains/content-and-review/documents-and-office/skills/xlsx.md`](domains/content-and-review/documents-and-office/skills/xlsx.md) |
 | PowerPoint (.pptx) | [`domains/content-and-review/documents-and-office/skills/pptx.md`](domains/content-and-review/documents-and-office/skills/pptx.md) |
 | PDF | [`domains/content-and-review/documents-and-office/skills/pdf.md`](domains/content-and-review/documents-and-office/skills/pdf.md) |
@@ -327,7 +328,7 @@
 
 ### `/bato-comms`
 
-الـ specs والتذاكر، أسئلة "grill me" قبل البدء، إيميلات الإدارة والحوادث، إيميلات العملاء، الكتابة التقنية والـ changelog.
+الـ Use Cases والـ specs والتذاكر، أسئلة "grill me" قبل البدء، إيميلات الإدارة والحوادث، إيميلات العملاء، الكتابة التقنية والـ changelog.
 
 **التشغيل:**
 
@@ -337,6 +338,7 @@
 
 | عاوز | المهارة اللي بتتحمل |
 |---|---|
+| اكتب Use Case (`UC_XXXX` + جدول قصص المستخدمين / الماتريكس) | [`domains/content-and-review/communication-and-emails/skills/use-case-spec.md`](domains/content-and-review/communication-and-emails/skills/use-case-spec.md) |
 | اكتب spec / PRD | [`domains/content-and-review/communication-and-emails/skills/to-spec.md`](domains/content-and-review/communication-and-emails/skills/to-spec.md) |
 | Spec ← تذاكر | [`domains/content-and-review/communication-and-emails/skills/to-tickets.md`](domains/content-and-review/communication-and-emails/skills/to-tickets.md) |
 | اسألني قبل ما تبني (grill me) | [`domains/content-and-review/communication-and-emails/skills/grill-me.md`](domains/content-and-review/communication-and-emails/skills/grill-me.md) |

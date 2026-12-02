@@ -37,6 +37,7 @@ metadata:
 | Skill | Path |
 |-------|------|
 | Requirements Gathering | `skills/requirements-gathering.md` |
+| Use Case Specification (UC_XXXX) | `skills/use-case-spec.md` |
 | PRD / Spec Builder (To-Spec) | `skills/to-spec.md` |
 | Ticket Breakdown (To-Tickets) | `skills/to-tickets.md` |
 | Grill Me (Plan & Brief Interrogation) | `skills/grill-me.md` |
