@@ -40,7 +40,7 @@ A single user task frequently spans **multiple categories** AND **multiple secti
 1. **`domains/software/` (البرمجة والسوفت وير)**
    - `backend/` — Laravel/PHP, APIs, auth, DB schema, migrations, SQL, queues, caching, webhooks, money
    - `frontend/` — React, state, CSS layout, performance, a11y, UI review loop
-   - `ui-21st-dev/` — 20 saved 21st.dev components + 21st CLI / AI / UI build & review
+   - `ui-21st-dev/` — 21 saved 21st.dev components + 21st CLI / AI / UI build & review
    - `mobile/` — Flutter, BLoC/Cubit, offline sync, native iOS/Android, React Native
    - `web/` — Next.js, SEO/GEO audits, headless CMS, WordPress, WooCommerce
    - `testing/` — Playwright (TS/JS & Python), Cypress, QA Strategy/50 QA Skills, E2E Review & Debug, QA Patrol, Playwright Audit, Robot Framework, Unit Test Generation, ISTQB & Selenium

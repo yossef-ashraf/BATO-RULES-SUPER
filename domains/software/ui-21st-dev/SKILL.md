@@ -19,7 +19,7 @@ Everything that comes from [21st.dev](https://21st.dev) lives here, in one place
 ```
 domains/software/ui-21st-dev/
 ├── SKILL.md              ← you are here
-├── components/<name>/    ← 20 saved components: prompt.md (code + integration prompt) + preview.png
+├── components/<name>/    ← 21 saved components: prompt.md (code + integration prompt) + preview.png
 └── skills/<skill>/       ← official 21st.dev agent skills (mirror of github.com/21st-dev/skill)
 ```
 
@@ -59,6 +59,7 @@ Load the skill for each distinct deliverable; use more than one for explore → 
 | [`checkbox`](components/checkbox/prompt.md) | Accessible Radix checkbox with indeterminate state and animated strikethrough label. |
 | [`codebase`](components/codebase/prompt.md) | Code block viewer (docs, snippets, repository previews). |
 | [`contact-us`](components/contact-us/prompt.md) | Validated contact/support form. |
+| [`elias-author-hero`](components/elias-author-hero/prompt.md) | Editorial author hero: giant name, cut-out portrait, book carousel, self-typing letter, ink splash (author/speaker/personal portfolio landings). |
 | [`fraud-card`](components/fraud-card/prompt.md) | Fintech fraud/risk indicator card. |
 | [`gradient-stop`](components/gradient-stop/prompt.md) | Gradient shimmer text/background effect (animated headings, loading highlights). |
 | [`input-modal`](components/input-modal/prompt.md) | Accessible dialog with an input (rename, create, quick-input prompts). |

@@ -127,7 +127,7 @@ React frontends: component architecture, state, responsive CSS, performance, acc
 
 ### `/bato-ui`
 
-Get a UI component: pick one of the 20 saved 21st.dev components, search/install from the live 21st.dev catalog, or generate a new one.
+Get a UI component: pick one of the 21 saved 21st.dev components, search/install from the live 21st.dev catalog, or generate a new one.
 
 **Run:**
 
@@ -137,7 +137,7 @@ Get a UI component: pick one of the 20 saved 21st.dev components, search/install
 
 | You want | Skill it loads |
 |---|---|
-| Pick a saved component (20 ready components with preview) | [`domains/software/ui-21st-dev/SKILL.md`](domains/software/ui-21st-dev/SKILL.md) (table "Saved components") |
+| Pick a saved component (21 ready components with preview) | [`domains/software/ui-21st-dev/SKILL.md`](domains/software/ui-21st-dev/SKILL.md) (table "Saved components") |
 | Search / install from the live 21st.dev catalog | [`domains/software/ui-21st-dev/skills/21st-cli-use/SKILL.md`](domains/software/ui-21st-dev/skills/21st-cli-use/SKILL.md) |
 | Generate a new component with 21st AI | [`domains/software/ui-21st-dev/skills/21st-ai/SKILL.md`](domains/software/ui-21st-dev/skills/21st-ai/SKILL.md) |
 | Build a full page/section in this project | [`domains/software/ui-21st-dev/skills/21st-ui-build/SKILL.md`](domains/software/ui-21st-dev/skills/21st-ui-build/SKILL.md) |
@@ -403,7 +403,7 @@ These packs are copied unchanged from upstream. Most of them need nothing instal
 
 | Skill | What it does | Run it like | Needs |
 |---|---|---|---|
-| Saved components (`domains/software/ui-21st-dev/components/<name>/`) | 20 ready React/shadcn components. Each one has `prompt.md` (code + integration steps) and `preview.png`. | `/bato-ui add the kanban board component to the projects page` | A shadcn + Tailwind + TypeScript project |
+| Saved components (`domains/software/ui-21st-dev/components/<name>/`) | 21 ready React/shadcn components. Each one has `prompt.md` (code + integration steps) and `preview.png`. | `/bato-ui add the kanban board component to the projects page` | A shadcn + Tailwind + TypeScript project |
 | [`21st-cli-use`](domains/software/ui-21st-dev/skills/21st-cli-use/SKILL.md) | Search, install and pull code from the 21st.dev catalog | `/bato-ui search 21st for a pricing table and install the best one` | `npx @21st-dev/cli` |
 | [`21st-ai`](domains/software/ui-21st-dev/skills/21st-ai/SKILL.md) | Generate a new component with 21st AI | `/bato-ui generate a glassmorphism login card with 21st AI` | 21st account with AI credits |
 | [`21st-ui-build`](domains/software/ui-21st-dev/skills/21st-ui-build/SKILL.md) | Build a full page/section in your project using 21st parts | `/bato-ui build the landing page hero + features + pricing` | 21st CLI |

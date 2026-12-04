@@ -18,7 +18,7 @@ Primary software engineering pillar of BATO Rules Super. Combine sections freely
 |---|---|---|---|
 | **Backend** | [`backend/skill.md`](backend/skill.md) | `/bato-backend` | Laravel/PHP, REST APIs, auth, DB design, migrations, SQL optimization, transactions, queues, caching, webhooks, multi-tenancy, money |
 | **Frontend** | [`frontend/skill.md`](frontend/skill.md) | `/bato-frontend` | React architecture, state management, responsive CSS, Web Performance, Accessibility (a11y), UI review loop |
-| **UI Components (21st.dev)** | [`ui-21st-dev/SKILL.md`](ui-21st-dev/SKILL.md) | `/bato-ui` | 20 saved React/shadcn components + 21st.dev CLI search, AI generation, page building, UI review |
+| **UI Components (21st.dev)** | [`ui-21st-dev/SKILL.md`](ui-21st-dev/SKILL.md) | `/bato-ui` | 21 saved React/shadcn components + 21st.dev CLI search, AI generation, page building, UI review |
 | **Mobile** | [`mobile/skill.md`](mobile/skill.md) | `/bato-mobile` | Flutter (BLoC/Cubit, clean code, API pipeline, navigation, offline sync), native iOS/Android, React Native |
 | **Web** | [`web/skill.md`](web/skill.md) | `/bato-web` | Next.js, SSR/SSG/caching, Technical SEO & GEO audits, Headless CMS, WordPress, WooCommerce |
 | **Testing & QA** | [`testing/skill.md`](testing/skill.md) | `/bato-testing` | Playwright (TS/Python), Cypress 15.x, 50 QA skills, E2E reviewer/debugger, QA Patrol, Playwright Audit, Robot Framework, Unit Tests, ISTQB/Selenium |

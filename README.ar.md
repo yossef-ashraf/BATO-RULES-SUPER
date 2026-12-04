@@ -118,7 +118,7 @@
 
 ### `/bato-ui`
 
-هات كومبوننت جاهز: اختار من الـ 20 كومبوننت المحفوظين من 21st.dev، أو دوّر/ثبّت من كتالوج 21st.dev، أو ولّد واحد جديد.
+هات كومبوننت جاهز: اختار من الـ 21 كومبوننت المحفوظين من 21st.dev، أو دوّر/ثبّت من كتالوج 21st.dev، أو ولّد واحد جديد.
 
 **التشغيل:**
 
@@ -128,7 +128,7 @@
 
 | عاوز | المهارة اللي بتتحمل |
 |---|---|
-| اختار كومبوننت محفوظ (20 كومبوننت جاهز بصورة) | [`domains/software/ui-21st-dev/SKILL.md`](domains/software/ui-21st-dev/SKILL.md) (table "Saved components") |
+| اختار كومبوننت محفوظ (21 كومبوننت جاهز بصورة) | [`domains/software/ui-21st-dev/SKILL.md`](domains/software/ui-21st-dev/SKILL.md) (table "Saved components") |
 | دوّر / ثبّت من كتالوج 21st.dev | [`domains/software/ui-21st-dev/skills/21st-cli-use/SKILL.md`](domains/software/ui-21st-dev/skills/21st-cli-use/SKILL.md) |
 | ولّد كومبوننت جديد بـ 21st AI | [`domains/software/ui-21st-dev/skills/21st-ai/SKILL.md`](domains/software/ui-21st-dev/skills/21st-ai/SKILL.md) |
 | ابني صفحة/سكشن كامل في المشروع | [`domains/software/ui-21st-dev/skills/21st-ui-build/SKILL.md`](domains/software/ui-21st-dev/skills/21st-ui-build/SKILL.md) |
@@ -394,7 +394,7 @@
 
 | المهارة | بتعمل إيه | شغّلها كده | محتاجة |
 |---|---|---|---|
-| الكومبوننتس المحفوظة (`domains/software/ui-21st-dev/components/<name>/`) | 20 كومبوننت React/shadcn جاهزين. كل واحد ليه `prompt.md` (الكود وخطوات الدمج) و `preview.png` | `/bato-ui ضيف كومبوننت الـ kanban board لصفحة المشاريع` | مشروع shadcn + Tailwind + TypeScript |
+| الكومبوننتس المحفوظة (`domains/software/ui-21st-dev/components/<name>/`) | 21 كومبوننت React/shadcn جاهزين. كل واحد ليه `prompt.md` (الكود وخطوات الدمج) و `preview.png` | `/bato-ui ضيف كومبوننت الـ kanban board لصفحة المشاريع` | مشروع shadcn + Tailwind + TypeScript |
 | [`21st-cli-use`](domains/software/ui-21st-dev/skills/21st-cli-use/SKILL.md) | تدوّر وتثبّت وتسحب كود من كتالوج 21st.dev | `/bato-ui دوّر في 21st على pricing table وثبّت أحسن واحد` | `npx @21st-dev/cli` |
 | [`21st-ai`](domains/software/ui-21st-dev/skills/21st-ai/SKILL.md) | تولّد كومبوننت جديد بـ 21st AI | `/bato-ui ولّد login card بستايل glassmorphism بـ 21st AI` | حساب 21st فيه AI credits |
 | [`21st-ui-build`](domains/software/ui-21st-dev/skills/21st-ui-build/SKILL.md) | تبني صفحة/سكشن كامل في مشروعك من قطع 21st | `/bato-ui ابني الـ hero والـ features والـ pricing في الـ landing` | 21st CLI |

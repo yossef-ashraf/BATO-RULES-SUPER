@@ -31,7 +31,7 @@ Read [`core/task-router/SKILL.md`](core/task-router/SKILL.md) and [`core/map.md`
 | [`/bato-md`](commands/bato-md.md) | ⚠️ Warnings: check a plan, a file or the current diff against 38 traps |
 | [`/bato-backend`](commands/bato-backend.md) | Software → Backend (Laravel/PHP, APIs, auth, DB, SQL, queues, caching, webhooks, money) |
 | [`/bato-frontend`](commands/bato-frontend.md) | Software → Frontend (React, state, CSS, performance, a11y, UI review loop) |
-| [`/bato-ui`](commands/bato-ui.md) | Software → 21st.dev (20 saved components + search/install/generate) |
+| [`/bato-ui`](commands/bato-ui.md) | Software → 21st.dev (21 saved components + search/install/generate) |
 | [`/bato-mobile`](commands/bato-mobile.md) | Software → Mobile (Flutter, BLoC/Cubit, offline sync, native, React Native) |
 | [`/bato-web`](commands/bato-web.md) | Software → Web (Next.js, SEO/GEO, headless CMS, WordPress, WooCommerce) |
 | [`/bato-testing`](commands/bato-testing.md) | Software → Testing & QA (Playwright TS/Python, Cypress, 50 QA skills, E2E reviewer/debugger, QA Patrol, Audit, Robot Framework, Unit Tests, ISTQB) |

@@ -15,7 +15,7 @@ Umbrella index: [`domains/software/skill.md`](../domains/software/skill.md)
 |---|---|---|---|
 | **Backend** | [`domains/software/backend/skill.md`](../domains/software/backend/skill.md) | `/bato-backend` | Laravel/PHP, REST APIs, auth, DB design, migrations, SQL perf, transactions, queues, Redis, webhooks, multi-tenancy, money/ledgers |
 | **Frontend** | [`domains/software/frontend/skill.md`](../domains/software/frontend/skill.md) | `/bato-frontend` | React architecture, state (Zustand/Redux/React Query), responsive CSS, Core Web Vitals, a11y, UI review loop |
-| **UI Components (21st.dev)** | [`domains/software/ui-21st-dev/SKILL.md`](../domains/software/ui-21st-dev/SKILL.md) | `/bato-ui` | 20 ready shadcn/Tailwind components + live 21st.dev CLI search, AI generation, page building, UI review |
+| **UI Components (21st.dev)** | [`domains/software/ui-21st-dev/SKILL.md`](../domains/software/ui-21st-dev/SKILL.md) | `/bato-ui` | 21 ready shadcn/Tailwind components + live 21st.dev CLI search, AI generation, page building, UI review |
 | **Mobile** | [`domains/software/mobile/skill.md`](../domains/software/mobile/skill.md) | `/bato-mobile` | Flutter (BLoC/Cubit, clean code, API pipeline, navigation, offline sync), native iOS/Android, React Native |
 | **Web** | [`domains/software/web/skill.md`](../domains/software/web/skill.md) | `/bato-web` | Next.js, SSR/SSG/caching, Technical SEO & AI-crawler GEO audits, headless CMS, WordPress, WooCommerce |
 | **Testing & QA** | [`domains/software/testing/skill.md`](../domains/software/testing/skill.md) | `/bato-testing` | Playwright (TS/JS & Python), Cypress 15.x, 50 QA skills, E2E reviewer/debugger, QA Patrol, Playwright Audit, Robot Framework, Unit Test generation, ISTQB & Selenium |

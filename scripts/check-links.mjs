@@ -12,6 +12,7 @@ const vendored = [
   'domains/software/core-and-devops/skills/floorplan',
   'domains/software/frontend/skills/ui-review-loop',
   'domains/software/review-and-security/skills',
+  'tools/', // whole third-party tools copied in as they are (tools/README.md)
 ];
 const linkPattern = /\[[^\]]*\]\(([^)\s]+)\)/g;
 const codePathPattern = /`((?:core\/[\w.\/-]+\.md)|(?:(?:domains|commands|scripts)\/[\w.\/-]+\.(?:md|png|mjs|py)))`/g;
