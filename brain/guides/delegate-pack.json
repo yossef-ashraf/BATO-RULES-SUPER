@@ -1,0 +1,118 @@
+{
+  "kind": "playbook",
+  "minutes": 5,
+  "title": { "en": "Delegating to another CLI agent", "ar": "التفويض لوكيل CLI تاني" },
+  "summary": {
+    "en": "Stay the orchestrator: set up lanes once, write a bounded brief, let another CLI (Codex, OpenCode, Cursor...) do the typing, then review its diff and land the commit yourself.",
+    "ar": "خليك إنت المنسّق: جهّز الـ lanes مرة واحدة، واكتب brief محدد، وسيب CLI تاني (Codex أو OpenCode أو Cursor...) يكتب الكود، وبعدين راجع الـ diff واعمل الـ commit بنفسك."
+  },
+  "facts": {
+    "files": [
+      { "path": "commands/bato-delegate.md", "role": { "en": "Entry command and routing table", "ar": "الأمر الأساسي وجدول التوجيه" } },
+      { "path": "domains/ai-and-automation/skills/delegate/delegate-setup/SKILL.md", "role": { "en": "Discover CLIs and write the fleet of lanes", "ar": "اكتشاف الـ CLIs وكتابة الـ lanes" } },
+      { "path": "domains/ai-and-automation/skills/delegate/<cli>-delegate/SKILL.md", "role": { "en": "One relay per implementer CLI", "ar": "relay لكل CLI منفّذ" } },
+      { "path": "domains/software/core-and-devops/skills/subagent-driven-development.md", "role": { "en": "Parallel subagents instead of another CLI", "ar": "subagents متوازية بدل CLI تاني" } }
+    ]
+  },
+  "guardrails": [
+    { "en": "Setup writes config only after an explicit yes, and never edits AGENTS.md or CLAUDE.md.", "ar": "الـ setup مش بيكتب config غير بعد موافقة صريحة، ومش بيعدّل AGENTS.md ولا CLAUDE.md أبداً." },
+    { "en": "The implementer never commits or pushes; the orchestrator reviews and lands.", "ar": "المنفّذ عمره ما يعمل commit أو push؛ المنسّق هو اللي يراجع ويعمل commit." },
+    { "en": "Don't delegate work small enough to do inline.", "ar": "متفوّضش شغلانة صغيرة تقدر تعملها على طول." }
+  ],
+  "metrics": [
+    { "id": "lanes", "icon": "route", "label": { "en": "Lanes", "ar": "الـ Lanes" } },
+    { "id": "diff", "icon": "git", "label": { "en": "Diff reviewed", "ar": "الـ diff اتراجع" } },
+    { "id": "gates", "icon": "check", "label": { "en": "Gates", "ar": "الفحوصات" } }
+  ],
+  "goals": [
+    { "step": "setup", "text": { "en": "What a fleet of lanes is", "ar": "يعني إيه fleet of lanes" } },
+    { "step": "brief", "text": { "en": "What goes in a good brief", "ar": "الـ brief الكويس فيه إيه" } },
+    { "step": "review", "text": { "en": "Why you keep the review and the commit", "ar": "ليه المراجعة والـ commit يفضلوا معاك" } }
+  ],
+  "steps": [
+    {
+      "id": "why", "short": { "en": "Why", "ar": "ليه" }, "chapter": "problem",
+      "title": { "en": "One agent typing everything is slow", "ar": "وكيل واحد بيكتب كل حاجة يبقى بطيء" },
+      "body": [ { "p": { "en": "Some CLIs are better at tests, others at UI or big refactors. Delegation lets the orchestrator hand a bounded task to the right implementer and keep its own context for judgment.", "ar": "فيه CLIs أحسن في التيستات، وفيه أحسن في الـ UI أو الـ refactor الكبير. التفويض بيخلّي المنسّق يدّي مهمة محددة للمنفّذ المناسب ويحتفظ بالـ context بتاعه للقرار." } } ],
+      "scene": {
+        "nodes": [
+          { "id": "you", "type": "device", "at": [-8, -14], "label": { "en": "you", "ar": "أنت" } },
+          { "id": "orch", "type": "block", "at": [-8, -4], "color": "purple", "glyph": "brain", "label": "Orchestrator", "state": "hot", "tags": [ { "text": "doing all the typing", "tone": "amber" } ] }
+        ],
+        "links": [ { "id": "you-orch", "from": "you", "to": "orch", "heads": "both" } ],
+        "flows": [ { "path": ["you-orch"] } ]
+      },
+      "metrics": { "lanes": { "value": "0" } }
+    },
+    {
+      "id": "setup", "short": { "en": "Lanes", "ar": "الـ Lanes" }, "chapter": "technique",
+      "title": { "en": "Set up a fleet of lanes once", "ar": "جهّز الـ lanes مرة واحدة" },
+      "body": [
+        { "p": { "en": "`delegate-setup` finds the CLIs installed on the machine and proposes 3 to 5 **lanes**: each binds a kind of work to one implementer, plus optional model and effort. It shows the table and the JSON, then writes only after you approve.", "ar": "`delegate-setup` بيلاقي الـ CLIs المتسطّبة على الجهاز ويقترح من 3 لـ 5 **lanes**: كل واحدة بتربط نوع شغل بمنفّذ واحد، ومعاه موديل و effort لو حبيت. بيعرض الجدول والـ JSON، ومش بيكتب غير بعد موافقتك." } }
+      ],
+      "scene": {
+        "nodes": [
+          { "id": "setup", "type": "block", "at": [-8, -4], "color": "yellow", "glyph": "settings", "label": "delegate-setup", "state": "focus" },
+          { "id": "feature", "type": "block", "at": [0, -4], "color": "blue", "glyph": "code", "label": "feature → OpenCode" },
+          { "id": "tests", "type": "block", "at": [0, 6], "color": "green", "glyph": "flask", "label": "tests → Codex" },
+          { "id": "ui", "type": "block", "at": [8, 6], "color": "orange", "glyph": "palette", "label": "ui → Cursor" }
+        ],
+        "links": [
+          { "id": "setup-feature", "from": "setup", "to": "feature" },
+          { "id": "setup-tests", "from": "setup", "to": "tests" },
+          { "id": "setup-ui", "from": "setup", "to": "ui" }
+        ],
+        "flows": [ { "path": ["setup-feature"], "kind": "write", "bounce": false }, { "path": ["setup-tests"], "kind": "write", "bounce": false }, { "path": ["setup-ui"], "kind": "write", "bounce": false } ]
+      },
+      "metrics": { "lanes": { "value": "3", "level": "good" } },
+      "callout": { "kind": "warn", "text": { "en": "Setup never dispatches work. Use the matching `<cli>-delegate` skill with `--lane <name>` for that.", "ar": "الـ setup عمره ما يبعت شغل. لده استخدم مهارة `<cli>-delegate` المناسبة مع `--lane <name>`." } }
+    },
+    {
+      "id": "brief", "short": { "en": "Brief", "ar": "الـ Brief" }, "chapter": "solution",
+      "title": { "en": "Write a bounded brief and dispatch", "ar": "اكتب brief محدد وابعته" },
+      "body": [
+        { "list": [
+          { "en": "Goal, files in scope, files out of scope.", "ar": "الهدف، والملفات اللي في النطاق واللي برّاه." },
+          { "en": "The checks that must pass (tests, lint, build).", "ar": "الفحوصات اللي لازم تعدّي (تيستات، lint، build)." },
+          { "en": "\"Do not commit, do not push.\"", "ar": "\"متعملش commit ومتعملش push.\"" }
+        ] },
+        { "code": "Use $codex-delegate --lane tests to add unit tests for services/billing/, then review and commit it." }
+      ],
+      "scene": {
+        "nodes": [
+          { "id": "orch", "type": "block", "at": [-8, -4], "color": "purple", "glyph": "brain", "label": "Orchestrator" },
+          { "id": "brief", "type": "db", "at": [0, -4], "color": "yellow", "glyph": "file", "label": "brief.md", "state": "focus" },
+          { "id": "codex", "type": "block", "at": [8, -4], "color": "green", "glyph": "terminal", "label": "Codex CLI", "tags": [ { "text": "own sandbox", "icon": "lock" } ] }
+        ],
+        "links": [
+          { "id": "orch-brief", "from": "orch", "to": "brief" },
+          { "id": "brief-codex", "from": "brief", "to": "codex" }
+        ],
+        "flows": [ { "path": ["orch-brief", "brief-codex"], "kind": "write", "bounce": false } ]
+      },
+      "metrics": { "lanes": { "value": "tests" } }
+    },
+    {
+      "id": "review", "short": { "en": "Review", "ar": "المراجعة" }, "chapter": "tradeoff",
+      "title": { "en": "Review the diff, run the gates, land it", "ar": "راجع الـ diff وشغّل الفحوصات واعمل commit" },
+      "body": [ { "p": { "en": "The implementer returns a diff, not a decision. Read every hunk, run the gates yourself and show the real output. Only then commit; pushing still needs two explicit yes answers (trap #7).", "ar": "المنفّذ بيرجّع diff، مش قرار. اقرا كل جزء، وشغّل الفحوصات بنفسك واعرض الناتج الحقيقي. بعدها بس اعمل commit؛ والـ push لسه محتاج موافقتين صريحتين (فخ #7)." } } ],
+      "refs": ["guardrails"],
+      "scene": {
+        "nodes": [
+          { "id": "codex", "type": "block", "at": [-8, -4], "color": "green", "glyph": "terminal", "label": "Codex CLI", "state": "dim" },
+          { "id": "diff", "type": "db", "at": [0, -4], "color": "yellow", "glyph": "git", "label": "diff" },
+          { "id": "orch", "type": "block", "at": [0, 6], "color": "purple", "glyph": "brain", "label": "Orchestrator", "state": "focus", "tags": [ { "text": "tests pass", "tone": "green", "icon": "check" } ] },
+          { "id": "git", "type": "block", "at": [8, 6], "color": "slab", "glyph": "git", "label": "commit" }
+        ],
+        "links": [
+          { "id": "codex-diff", "from": "codex", "to": "diff" },
+          { "id": "diff-orch", "from": "diff", "to": "orch" },
+          { "id": "orch-git", "from": "orch", "to": "git" }
+        ],
+        "flows": [ { "path": ["codex-diff", "diff-orch", "orch-git"], "bounce": false } ]
+      },
+      "metrics": { "diff": { "value": "read", "level": "good" }, "gates": { "value": "green", "level": "good" } },
+      "callout": { "kind": "tip", "text": { "en": "Need parallel work inside one agent instead? Read `subagent-driven-development.md`.", "ar": "محتاج شغل متوازي جوه وكيل واحد بدل كده؟ اقرا `subagent-driven-development.md`." } }
+    }
+  ]
+}

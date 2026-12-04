@@ -1,0 +1,98 @@
+{
+  "kind": "concept",
+  "minutes": 4,
+  "title": { "en": "Warn before you break a rule", "ar": "نبّه قبل ما تكسر قاعدة" },
+  "summary": {
+    "en": "Every /bato-* command reads the traps checklist first. When a task would break one, the agent says so with ⚠️ /bato-md: #N and waits, instead of breaking it quietly.",
+    "ar": "كل أمر /bato-* بيقرا قايمة الفخاخ الأول. لو المهمة هتكسر واحد منهم، الوكيل بيقول كده بـ ⚠️ /bato-md: #N ويستنى، بدل ما يكسره من غير ما حد ياخد باله."
+  },
+  "facts": {
+    "files": [
+      { "path": "commands/bato-md.md", "role": { "en": "The numbered traps checklist", "ar": "قايمة الفخاخ المترقّمة" } },
+      { "path": "AGENTS.md", "role": { "en": "Golden rules every agent loads", "ar": "القواعد الذهبية اللي أي وكيل بيحمّلها" } }
+    ]
+  },
+  "guardrails": [
+    { "en": "Warn before the change, not after it.", "ar": "نبّه قبل التعديل، مش بعده." },
+    { "en": "Quote the trap number so the user can look it up.", "ar": "اذكر رقم الفخ عشان المستخدم يقدر يدوّر عليه." },
+    { "en": "If the user still wants it, do it and note the reason in the summary.", "ar": "لو المستخدم لسه عاوزه، اعمله واكتب السبب في الملخص." }
+  ],
+  "metrics": [
+    { "id": "traps", "icon": "alert", "label": { "en": "Traps hit", "ar": "فخاخ اتلمست" } },
+    { "id": "warned", "icon": "shield", "label": { "en": "Warned first", "ar": "اتنبّه الأول" } }
+  ],
+  "goals": [
+    { "step": "read", "text": { "en": "When the checklist is read", "ar": "القايمة بتتقري إمتى" } },
+    { "step": "warn", "text": { "en": "What a warning looks like", "ar": "شكل التنبيه عامل إزاي" } }
+  ],
+  "steps": [
+    {
+      "id": "quiet", "short": { "en": "Quiet break", "ar": "كسر في السر" }, "chapter": "problem",
+      "title": { "en": "The same mistakes keep coming back", "ar": "نفس الغلطات بترجع تاني" },
+      "body": [ { "p": { "en": "Pushing on one \"ok\", `$request->all()` in a controller, hard-coded colors. Each looks small in the moment, and nobody notices until review.", "ar": "push على \"ok\" واحدة، `$request->all()` في كنترولر، ألوان مكتوبة بإيد. كل واحدة شكلها صغير وقتها، ومحدش بياخد باله غير في المراجعة." } } ],
+      "scene": {
+        "nodes": [
+          { "id": "agent", "type": "block", "at": [-8, -4], "color": "purple", "glyph": "bot", "label": "Agent" },
+          { "id": "code", "type": "block", "at": [0, -4], "color": "orange", "glyph": "code", "label": "change", "state": "hot", "tags": [ { "text": "trap #11", "tone": "red" } ] }
+        ],
+        "links": [ { "id": "agent-code", "from": "agent", "to": "code" } ],
+        "flows": [ { "path": ["agent-code"], "kind": "write", "bounce": false } ]
+      },
+      "metrics": { "traps": { "value": "1", "level": "bad" }, "warned": { "value": "no", "level": "bad" } }
+    },
+    {
+      "id": "read", "short": { "en": "Read first", "ar": "اقرا الأول" }, "chapter": "technique",
+      "title": { "en": "Every command reads the checklist first", "ar": "كل أمر بيقرا القايمة الأول" },
+      "body": [ { "p": { "en": "Step 1 of every `/bato-*` command is: read `commands/bato-md.md` and keep the **All tasks** section plus the section for this domain in mind.", "ar": "أول خطوة في كل أمر `/bato-*`: اقرا `commands/bato-md.md` وخلّي قسم **All tasks** وقسم المجال ده في دماغك." } } ],
+      "scene": {
+        "nodes": [
+          { "id": "cmd", "type": "block", "at": [-8, -4], "color": "blue", "glyph": "terminal", "label": "/bato-backend" },
+          { "id": "traps", "type": "db", "at": [0, -4], "color": "yellow", "glyph": "alert", "label": "bato-md.md", "state": "focus", "tags": [ { "text": "All tasks + Backend", "icon": "list" } ] },
+          { "id": "agent", "type": "block", "at": [0, 6], "color": "purple", "glyph": "bot", "label": "Agent" }
+        ],
+        "links": [
+          { "id": "cmd-traps", "from": "cmd", "to": "traps" },
+          { "id": "traps-agent", "from": "traps", "to": "agent" }
+        ],
+        "flows": [ { "path": ["cmd-traps", "traps-agent"], "bounce": false } ]
+      },
+      "metrics": { "traps": { "value": "0" } }
+    },
+    {
+      "id": "warn", "short": { "en": "Warn", "ar": "التنبيه" }, "chapter": "solution",
+      "title": { "en": "Say it before doing it", "ar": "قولها قبل ما تعملها" },
+      "body": [
+        { "p": { "en": "The agent stops and names the trap, then offers the safe option:", "ar": "الوكيل بيقف ويسمّي الفخ، وبعدين يقترح البديل الآمن:" } },
+        { "code": "⚠️ /bato-md: #11 — this passes $request->all() to the model.\nSafer: a StoreOrderRequest + $request->validated(). Proceed anyway?" }
+      ],
+      "scene": {
+        "nodes": [
+          { "id": "agent", "type": "block", "at": [-8, -4], "color": "purple", "glyph": "bot", "label": "Agent", "state": "focus", "tags": [ { "text": "⚠️ #11", "tone": "amber" } ] },
+          { "id": "you", "type": "device", "at": [0, -4], "label": { "en": "you", "ar": "أنت" } }
+        ],
+        "links": [ { "id": "agent-you", "from": "agent", "to": "you", "heads": "both" } ],
+        "flows": [ { "path": ["agent-you"], "kind": "ping" } ]
+      },
+      "metrics": { "warned": { "value": "yes", "level": "good" } }
+    },
+    {
+      "id": "recap", "short": { "en": "Recap", "ar": "الخلاصة" }, "chapter": "recap",
+      "title": { "en": "The rule stays, the choice is yours", "ar": "القاعدة موجودة، والقرار ليك" },
+      "body": [ { "p": { "en": "Warnings don't block work: they make the trade-off visible. Open the **Known traps** doc in this module to see the full list.", "ar": "التنبيهات مش بتوقّف الشغل: بتوضّح التمن. افتح ملف **الفخاخ المعروفة** في القسم ده عشان تشوف القايمة كلها." } } ],
+      "refs": ["files", "guardrails"],
+      "scene": {
+        "nodes": [
+          { "id": "traps", "type": "db", "at": [-8, -4], "color": "yellow", "glyph": "alert", "label": "bato-md.md" },
+          { "id": "agent", "type": "block", "at": [0, -4], "color": "purple", "glyph": "bot", "label": "Agent" },
+          { "id": "code", "type": "block", "at": [8, -4], "color": "green", "glyph": "check", "label": "safe change", "state": "focus" }
+        ],
+        "links": [
+          { "id": "traps-agent", "from": "traps", "to": "agent" },
+          { "id": "agent-code", "from": "agent", "to": "code" }
+        ],
+        "flows": [ { "path": ["traps-agent", "agent-code"], "bounce": false } ]
+      },
+      "metrics": { "traps": { "value": "0", "level": "good" }, "warned": { "value": "yes", "level": "good" } }
+    }
+  ]
+}

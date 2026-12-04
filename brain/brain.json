@@ -1,52 +1,169 @@
 {
   "version": 1,
-  "title": { "en": "BATO Brain", "ar": "عقل BATO" },
+  "title": {
+    "en": "BATO Brain",
+    "ar": "عقل BATO"
+  },
   "backHref": "../README.md",
   "modules": [
     {
-      "id": "start", "num": "01", "tone": "sand",
-      "title": { "en": "Start here", "ar": "ابدأ من هنا" },
-      "guides": ["how-bato-works"],
+      "id": "start",
+      "num": "01",
+      "tone": "sand",
+      "title": {
+        "en": "Start here",
+        "ar": "ابدأ من هنا"
+      },
+      "guides": [
+        "how-bato-works"
+      ],
       "docs": [
-        { "id": "agents-rules", "file": "AGENTS.md", "title": { "en": "Shared agent rules", "ar": "قواعد الوكلاء المشتركة" }, "summary": { "en": "The canonical rules file every coding agent loads, with the command table and golden rules.", "ar": "ملف القواعد الأساسي اللي أي وكيل بيحمّله، فيه جدول الأوامر والقواعد الذهبية." } },
-        { "id": "domain-map", "file": "core/map.md", "title": { "en": "Domain map", "ar": "خريطة المجالات" }, "summary": { "en": "One page that lists every domain and section, the first hop of the 3-hop loading rule.", "ar": "صفحة واحدة فيها كل المجالات والأقسام، أول خطوة في قاعدة التحميل على ٣ خطوات." } }
+        {
+          "id": "agents-rules",
+          "file": "AGENTS.md",
+          "title": {
+            "en": "Shared agent rules",
+            "ar": "قواعد الوكلاء المشتركة"
+          },
+          "summary": {
+            "en": "The canonical rules file every coding agent loads, with the command table and golden rules.",
+            "ar": "ملف القواعد الأساسي اللي أي وكيل بيحمّله، فيه جدول الأوامر والقواعد الذهبية."
+          }
+        },
+        {
+          "id": "domain-map",
+          "file": "core/map.md",
+          "title": {
+            "en": "Domain map",
+            "ar": "خريطة المجالات"
+          },
+          "summary": {
+            "en": "One page that lists every domain and section, the first hop of the 3-hop loading rule.",
+            "ar": "صفحة واحدة فيها كل المجالات والأقسام، أول خطوة في قاعدة التحميل على ٣ خطوات."
+          }
+        }
       ],
       "pending": []
     },
     {
-      "id": "software", "num": "02", "tone": "blue",
-      "title": { "en": "Software", "ar": "البرمجيات" },
-      "guides": ["reverse-api-workflow"],
-      "docs": [
-        { "id": "software-index", "file": "domains/software/skill.md", "title": { "en": "Software sections", "ar": "أقسام البرمجيات" }, "summary": { "en": "Backend, frontend, mobile, web, testing, core and devops, review and security.", "ar": "الباك إند والفرونت إند والموبايل والويب والتيست والديف أوبس والمراجعة والأمان." } }
+      "id": "software",
+      "num": "02",
+      "tone": "blue",
+      "title": {
+        "en": "Software",
+        "ar": "البرمجيات"
+      },
+      "guides": [
+        "reverse-api-workflow",
+        "laravel-layers"
       ],
-      "pending": [ { "id": "laravel-layers", "title": { "en": "Laravel layers walkthrough", "ar": "شرح طبقات Laravel" } } ]
-    },
-    {
-      "id": "design", "num": "03", "tone": "violet",
-      "title": { "en": "Design", "ar": "التصميم" },
-      "guides": ["anti-slop-pipeline"],
       "docs": [
-        { "id": "design-index", "file": "domains/design/skill.md", "title": { "en": "Design skills", "ar": "مهارات التصميم" }, "summary": { "en": "Every design skill: UX, components, tokens, Figma, brand, RTL and the new anti-slop set.", "ar": "كل مهارات التصميم: تجربة المستخدم والمكونات والتوكنز وفيجما والبراند والعربي ومجموعة ضد التصميم العام الجديدة." } }
+        {
+          "id": "software-index",
+          "file": "domains/software/skill.md",
+          "title": {
+            "en": "Software sections",
+            "ar": "أقسام البرمجيات"
+          },
+          "summary": {
+            "en": "Backend, frontend, mobile, web, testing, core and devops, review and security.",
+            "ar": "الباك إند والفرونت إند والموبايل والويب والتيست والديف أوبس والمراجعة والأمان."
+          }
+        }
       ],
       "pending": []
     },
     {
-      "id": "ai", "num": "04", "tone": "green",
-      "title": { "en": "AI & Automation", "ar": "الذكاء الاصطناعي والأتمتة" },
-      "guides": ["adding-a-skill"],
-      "docs": [
-        { "id": "ai-index", "file": "domains/ai-and-automation/skill.md", "title": { "en": "AI & automation skills", "ar": "مهارات الذكاء الاصطناعي والأتمتة" }, "summary": { "en": "Prompts, MCP, skill authoring, delegation, memory, scraping and the mentor pack.", "ar": "البرومبتات و MCP وكتابة المهارات والتفويض والذاكرة والسكرابينج وحزمة المنتور." } },
-        { "id": "skill-sources", "file": "SKILL-SOURCES.md", "title": { "en": "Skill sources", "ar": "مصادر المهارات" }, "summary": { "en": "Every external repo and site we took skills from, and where each skill lives now.", "ar": "كل ريبو وموقع خارجي خدنا منه مهارات، وكل مهارة بقت فين." } }
+      "id": "design",
+      "num": "03",
+      "tone": "violet",
+      "title": {
+        "en": "Design",
+        "ar": "التصميم"
+      },
+      "guides": [
+        "anti-slop-pipeline"
       ],
-      "pending": [ { "id": "delegate-pack", "title": { "en": "Delegating to another CLI agent", "ar": "التفويض لوكيل CLI تاني" } } ]
+      "docs": [
+        {
+          "id": "design-index",
+          "file": "domains/design/skill.md",
+          "title": {
+            "en": "Design skills",
+            "ar": "مهارات التصميم"
+          },
+          "summary": {
+            "en": "Every design skill: UX, components, tokens, Figma, brand, RTL and the new anti-slop set.",
+            "ar": "كل مهارات التصميم: تجربة المستخدم والمكونات والتوكنز وفيجما والبراند والعربي ومجموعة ضد التصميم العام الجديدة."
+          }
+        }
+      ],
+      "pending": []
     },
     {
-      "id": "traps", "num": "05", "tone": "rose",
-      "title": { "en": "Traps & warnings", "ar": "الفخاخ والتحذيرات" },
-      "guides": [],
+      "id": "ai",
+      "num": "04",
+      "tone": "green",
+      "title": {
+        "en": "AI & Automation",
+        "ar": "الذكاء الاصطناعي والأتمتة"
+      },
+      "guides": [
+        "adding-a-skill",
+        "delegate-pack"
+      ],
       "docs": [
-        { "id": "traps", "file": "commands/bato-md.md", "title": { "en": "Known traps", "ar": "الفخاخ المعروفة" }, "summary": { "en": "The checklist every command reads first; warn with ⚠️ /bato-md: #N before breaking a rule.", "ar": "القايمة اللي كل أمر بيقراها الأول؛ نبّه بـ ⚠️ /bato-md: #N قبل ما تكسر قاعدة." } }
+        {
+          "id": "ai-index",
+          "file": "domains/ai-and-automation/skill.md",
+          "title": {
+            "en": "AI & automation skills",
+            "ar": "مهارات الذكاء الاصطناعي والأتمتة"
+          },
+          "summary": {
+            "en": "Prompts, MCP, skill authoring, delegation, memory, scraping and the mentor pack.",
+            "ar": "البرومبتات و MCP وكتابة المهارات والتفويض والذاكرة والسكرابينج وحزمة المنتور."
+          }
+        },
+        {
+          "id": "skill-sources",
+          "file": "SKILL-SOURCES.md",
+          "title": {
+            "en": "Skill sources",
+            "ar": "مصادر المهارات"
+          },
+          "summary": {
+            "en": "Every external repo and site we took skills from, and where each skill lives now.",
+            "ar": "كل ريبو وموقع خارجي خدنا منه مهارات، وكل مهارة بقت فين."
+          }
+        }
+      ],
+      "pending": []
+    },
+    {
+      "id": "traps",
+      "num": "05",
+      "tone": "rose",
+      "title": {
+        "en": "Traps & warnings",
+        "ar": "الفخاخ والتحذيرات"
+      },
+      "guides": [
+        "warn-before-breaking"
+      ],
+      "docs": [
+        {
+          "id": "traps",
+          "file": "commands/bato-md.md",
+          "title": {
+            "en": "Known traps",
+            "ar": "الفخاخ المعروفة"
+          },
+          "summary": {
+            "en": "The checklist every command reads first; warn with ⚠️ /bato-md: #N before breaking a rule.",
+            "ar": "القايمة اللي كل أمر بيقراها الأول؛ نبّه بـ ⚠️ /bato-md: #N قبل ما تكسر قاعدة."
+          }
+        }
       ],
       "pending": []
     }

@@ -1,0 +1,160 @@
+{
+  "kind": "concept",
+  "minutes": 6,
+  "title": { "en": "Laravel layers walkthrough", "ar": "شرح طبقات Laravel" },
+  "summary": {
+    "en": "Follow one request through Controller → FormRequest → Service → Repository → Model, and see which job belongs to which layer so controllers stay thin and queries stay in one place.",
+    "ar": "تابع طلب واحد وهو بيعدّي على Controller ← FormRequest ← Service ← Repository ← Model، واعرف كل شغلانة مكانها في أنهي طبقة عشان الكنترولر يفضل خفيف والكويريز تفضل في مكان واحد."
+  },
+  "facts": {
+    "files": [
+      { "path": "domains/software/backend/skills/backend-development.md", "role": { "en": "Golden rules and the layer order", "ar": "القواعد الذهبية وترتيب الطبقات" } },
+      { "path": "domains/software/backend/skills/coding-standards.md", "role": { "en": "Naming and structure inside each layer", "ar": "التسمية والتنظيم جوه كل طبقة" } },
+      { "path": "domains/software/backend/skills/transactions-and-concurrency.md", "role": { "en": "Where transactions and locks live", "ar": "الترانزاكشن والـ locks مكانها فين" } },
+      { "path": "commands/bato-md.md", "role": { "en": "Backend traps #11 to #20", "ar": "فخاخ الباك إند من #11 لـ #20" } }
+    ]
+  },
+  "guardrails": [
+    { "en": "Never pass `$request->all()` to a model; use `$request->validated()`.", "ar": "متبعتش `$request->all()` للموديل أبداً؛ استخدم `$request->validated()`." },
+    { "en": "No Eloquent queries in Services, no `DB::transaction()` outside Repositories.", "ar": "مفيش كويريز Eloquent في الـ Services، ومفيش `DB::transaction()` برا الـ Repositories." },
+    { "en": "Match the layout the repo already has before adding a new layer.", "ar": "امشي على تنظيم الريبو الموجود قبل ما تضيف طبقة جديدة." }
+  ],
+  "metrics": [
+    { "id": "layers", "icon": "layers", "label": { "en": "Layers crossed", "ar": "الطبقات اللي عدّاها" } },
+    { "id": "queries", "icon": "database", "label": { "en": "Queries outside repo", "ar": "كويريز برا الريبو" } },
+    { "id": "validated", "icon": "shield", "label": { "en": "Input validated", "ar": "الإدخال متحقق منه" } }
+  ],
+  "goals": [
+    { "step": "fat", "text": { "en": "Why a fat controller hurts", "ar": "ليه الكنترولر التقيل بيضر" } },
+    { "step": "service", "text": { "en": "What a Service is allowed to do", "ar": "الـ Service مسموح لها تعمل إيه" } },
+    { "step": "repository", "text": { "en": "Why queries and transactions sit in the Repository", "ar": "ليه الكويريز والترانزاكشن في الـ Repository" } }
+  ],
+  "steps": [
+    {
+      "id": "fat", "short": { "en": "Fat controller", "ar": "كنترولر تقيل" }, "chapter": "problem",
+      "title": { "en": "One controller doing everything", "ar": "كنترولر واحد بيعمل كل حاجة" },
+      "body": [
+        { "p": { "en": "The controller reads raw input, runs queries, opens a transaction and formats the response. It works, but nothing can be reused or tested alone, and every change touches the same file.", "ar": "الكنترولر بيقرا الإدخال زي ما هو، ويشغّل كويريز، ويفتح ترانزاكشن، ويجهّز الرد. شغال، بس مفيش حاجة ينفع تتعاد أو تتختبر لوحدها، وكل تعديل بيلمس نفس الملف." } },
+        { "code": "public function store(Request $request) {\n    $order = Order::create($request->all()); // trap #11\n    DB::transaction(fn () => ...);          // trap #13\n}" }
+      ],
+      "scene": {
+        "nodes": [
+          { "id": "client", "type": "device", "at": [-8, -14], "label": { "en": "client", "ar": "العميل" } },
+          { "id": "ctrl", "type": "block", "at": [-8, -4], "color": "orange", "glyph": "route", "label": "OrderController", "state": "hot", "tags": [ { "text": "does everything", "tone": "red" } ] },
+          { "id": "db", "type": "db", "at": [0, -4], "color": "slab", "glyph": "database", "label": "orders" }
+        ],
+        "links": [
+          { "id": "client-ctrl", "from": "client", "to": "ctrl", "heads": "both" },
+          { "id": "ctrl-db", "from": "ctrl", "to": "db", "heads": "both" }
+        ],
+        "flows": [ { "path": ["client-ctrl", "ctrl-db"] } ]
+      },
+      "metrics": { "layers": { "value": "1" }, "queries": { "value": "3", "level": "bad" }, "validated": { "value": "no", "level": "bad" } }
+    },
+    {
+      "id": "request", "short": { "en": "FormRequest", "ar": "FormRequest" }, "chapter": "technique",
+      "title": { "en": "Validate at the boundary with a FormRequest", "ar": "اتحقق على الباب بـ FormRequest" },
+      "body": [
+        { "p": { "en": "Rules and authorization move into a **FormRequest**. The controller only receives data that already passed, through `$request->validated()`.", "ar": "القواعد والصلاحيات بتتنقل لـ **FormRequest**. الكنترولر بيستلم داتا عدّت خلاص، عن طريق `$request->validated()`." } },
+        { "code": "public function store(StoreOrderRequest $request) {\n    return $this->orders->place($request->validated());\n}" }
+      ],
+      "scene": {
+        "nodes": [
+          { "id": "client", "type": "device", "at": [-8, -14], "label": { "en": "client", "ar": "العميل" } },
+          { "id": "req", "type": "block", "at": [-8, -4], "color": "yellow", "glyph": "shield", "label": "StoreOrderRequest", "state": "focus", "tags": [ { "text": "rules + authorize()", "icon": "check" } ] },
+          { "id": "ctrl", "type": "block", "at": [0, -4], "color": "orange", "glyph": "route", "label": "OrderController" }
+        ],
+        "links": [
+          { "id": "client-req", "from": "client", "to": "req" },
+          { "id": "req-ctrl", "from": "req", "to": "ctrl", "label": { "en": "validated()", "ar": "validated()" } }
+        ],
+        "flows": [ { "path": ["client-req", "req-ctrl"], "bounce": false } ]
+      },
+      "metrics": { "layers": { "value": "2" }, "validated": { "value": "yes", "level": "good" } },
+      "callout": { "kind": "warn", "text": { "en": "Invalid input returns 422 from the FormRequest; the controller never runs.", "ar": "الإدخال الغلط بيرجع 422 من الـ FormRequest، والكنترولر مش بيشتغل أصلاً." } }
+    },
+    {
+      "id": "service", "short": { "en": "Service", "ar": "Service" }, "chapter": "solution",
+      "title": { "en": "Business rules live in the Service", "ar": "قواعد البيزنس مكانها الـ Service" },
+      "body": [
+        { "list": [
+          { "en": "Decides: is stock enough, which discount applies, what event to fire.", "ar": "بتقرر: المخزون كفاية؟ أنهي خصم ينطبق؟ أنهي event تتبعت؟" },
+          { "en": "Talks to Repositories, never to Eloquent directly (trap #12).", "ar": "بتكلم الـ Repositories، مش Eloquent على طول (فخ #12)." },
+          { "en": "Plain PHP: easy to unit test with a fake repository.", "ar": "PHP عادي: سهل تختبره بـ repository وهمي." }
+        ] }
+      ],
+      "scene": {
+        "nodes": [
+          { "id": "ctrl", "type": "block", "at": [-8, -4], "color": "orange", "glyph": "route", "label": "OrderController", "state": "dim" },
+          { "id": "svc", "type": "block", "at": [0, -4], "color": "purple", "glyph": "cpu", "label": "OrderService", "state": "focus", "tags": [ { "text": "business rules", "icon": "brain" } ] },
+          { "id": "event", "type": "block", "at": [0, 6], "color": "blue", "glyph": "zap", "label": "OrderPlaced" }
+        ],
+        "links": [
+          { "id": "ctrl-svc", "from": "ctrl", "to": "svc" },
+          { "id": "svc-event", "from": "svc", "to": "event", "style": "dashed" }
+        ],
+        "flows": [ { "path": ["ctrl-svc"], "bounce": false }, { "path": ["svc-event"], "kind": "ping" } ]
+      },
+      "metrics": { "layers": { "value": "3" }, "queries": { "value": "0", "level": "good" } }
+    },
+    {
+      "id": "repository", "short": { "en": "Repository", "ar": "Repository" }, "chapter": "solution",
+      "title": { "en": "Queries and transactions go in the Repository", "ar": "الكويريز والترانزاكشن في الـ Repository" },
+      "body": [
+        { "p": { "en": "The **Repository** is the only layer that knows Eloquent. It owns eager loading (no N+1), indexes it depends on, and `DB::transaction()` with row locks for read-then-write work.", "ar": "الـ **Repository** هي الطبقة الوحيدة اللي تعرف Eloquent. هي المسؤولة عن الـ eager loading (من غير N+1)، والـ indexes اللي محتاجاها، و`DB::transaction()` مع row locks لأي قراءة بعدها كتابة." } },
+        { "code": "return DB::transaction(function () use ($data) {\n    $item = Item::lockForUpdate()->findOrFail($data['item_id']);\n    return Order::create([...]);\n});" }
+      ],
+      "scene": {
+        "nodes": [
+          { "id": "svc", "type": "block", "at": [-8, -4], "color": "purple", "glyph": "cpu", "label": "OrderService", "state": "dim" },
+          { "id": "repo", "type": "block", "at": [0, -4], "color": "green", "glyph": "box", "label": "OrderRepository", "state": "focus", "tags": [ { "text": "transaction + lock", "icon": "lock" } ] },
+          { "id": "model", "type": "block", "at": [8, -4], "color": "blue", "glyph": "layers", "label": "Order model" },
+          { "id": "db", "type": "db", "at": [8, 6], "color": "slab", "glyph": "database", "label": "orders" }
+        ],
+        "links": [
+          { "id": "svc-repo", "from": "svc", "to": "repo" },
+          { "id": "repo-model", "from": "repo", "to": "model" },
+          { "id": "model-db", "from": "model", "to": "db", "heads": "both" }
+        ],
+        "flows": [ { "path": ["svc-repo", "repo-model", "model-db"], "kind": "write", "bounce": false } ]
+      },
+      "metrics": { "layers": { "value": "5" }, "queries": { "value": "0", "level": "good" } },
+      "changes": [
+        { "op": "+", "text": { "en": "app/Repositories/OrderRepository.php", "ar": "app/Repositories/OrderRepository.php" } },
+        { "op": "-", "text": { "en": "DB calls removed from OrderController", "ar": "اتشالت نداءات الـ DB من OrderController" } }
+      ]
+    },
+    {
+      "id": "recap", "short": { "en": "Recap", "ar": "الخلاصة" }, "chapter": "recap",
+      "title": { "en": "One job per layer", "ar": "كل طبقة ليها شغلانة واحدة" },
+      "body": [
+        { "list": [
+          { "en": "**FormRequest**: shape and permission of the input.", "ar": "**FormRequest**: شكل الإدخال وصلاحيته." },
+          { "en": "**Controller**: HTTP in, HTTP out. Nothing else.", "ar": "**Controller**: HTTP داخل و HTTP خارج. بس كده." },
+          { "en": "**Service**: the business decision.", "ar": "**Service**: قرار البيزنس." },
+          { "en": "**Repository**: queries, transactions, locks.", "ar": "**Repository**: الكويريز والترانزاكشن والـ locks." },
+          { "en": "**Model**: relations, casts, scopes such as `TenantScope`.", "ar": "**Model**: العلاقات والـ casts والـ scopes زي `TenantScope`." }
+        ] }
+      ],
+      "refs": ["files", "guardrails"],
+      "scene": {
+        "nodes": [
+          { "id": "req", "type": "block", "at": [-8, -14], "color": "yellow", "glyph": "shield", "label": "FormRequest" },
+          { "id": "ctrl", "type": "block", "at": [-8, -4], "color": "orange", "glyph": "route", "label": "Controller" },
+          { "id": "svc", "type": "block", "at": [0, -4], "color": "purple", "glyph": "cpu", "label": "Service" },
+          { "id": "repo", "type": "block", "at": [8, -4], "color": "green", "glyph": "box", "label": "Repository" },
+          { "id": "model", "type": "block", "at": [8, 6], "color": "blue", "glyph": "layers", "label": "Model" }
+        ],
+        "links": [
+          { "id": "req-ctrl", "from": "req", "to": "ctrl" },
+          { "id": "ctrl-svc", "from": "ctrl", "to": "svc" },
+          { "id": "svc-repo", "from": "svc", "to": "repo" },
+          { "id": "repo-model", "from": "repo", "to": "model" }
+        ],
+        "flows": [ { "path": ["req-ctrl", "ctrl-svc", "svc-repo", "repo-model"], "bounce": false } ]
+      },
+      "metrics": { "layers": { "value": "5" }, "queries": { "value": "0", "level": "good" }, "validated": { "value": "yes", "level": "good" } },
+      "callout": { "kind": "tip", "text": { "en": "Run `/bato-backend` to load these skills, and `/bato-md` to check traps #11 to #20 before review.", "ar": "شغّل `/bato-backend` عشان تحمّل المهارات دي، و`/bato-md` عشان تراجع الفخاخ من #11 لـ #20 قبل المراجعة." } }
+    }
+  ]
+}
