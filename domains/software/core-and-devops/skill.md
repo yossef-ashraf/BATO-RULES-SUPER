@@ -86,6 +86,7 @@ Load the skills needed for the deliverable; combine specialties when the task cr
 ## References, Checklists & System Design Solutions
 
 - `references/system-guide.md` — الدليل الشامل لهندسة ونظام التطوير المتقدم.
+- `references/developer-utility-tools.md` — Browser dev utilities (JSON, JWT, regex, encoders, CSS units, DNS) vs local equivalents.
 - `references/system-design-solutions/` — دراسات حالة معمارية حقيقية (Donne Martin):
   - `references/system-design-solutions/twitter.md` (Twitter timeline, fan-out on write vs read)
   - `references/system-design-solutions/pastebin.md` (URL shortener & hash collision resolution)

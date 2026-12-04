@@ -1,0 +1,182 @@
+{
+  "kind": "concept",
+  "minutes": 6,
+  "title": { "en": "How BATO works", "ar": "إزاي BATO شغال" },
+  "summary": {
+    "en": "Follow one task from your prompt through AGENTS.md, the task router and the 3-hop map down to the exact skill file, and see where the traps gate stops mistakes.",
+    "ar": "امشي ورا مهمة واحدة من البرومبت بتاعك لحد AGENTS.md والراوتر وخريطة الـ ٣ خطوات لحد ملف المهارة بالظبط، وشوف بوابة الفخاخ بتوقف الغلط فين."
+  },
+  "facts": {
+    "files": [
+      { "path": "AGENTS.md", "role": { "en": "Canonical rules every agent loads first", "ar": "القواعد الأساسية اللي أي وكيل بيحمّلها الأول" } },
+      { "path": "CLAUDE.md / GEMINI.md / .cursorrules", "role": { "en": "Thin adapters that point back to AGENTS.md", "ar": "ملفات صغيرة بتشاور على AGENTS.md" } },
+      { "path": "core/task-router/SKILL.md", "role": { "en": "Ask or understand, then pick domains and sections", "ar": "اسأل أو افهم، وبعدين اختار المجالات والأقسام" } },
+      { "path": "core/map.md", "role": { "en": "One-page map of every domain and section", "ar": "خريطة صفحة واحدة لكل المجالات والأقسام" } },
+      { "path": "commands/bato-md.md", "role": { "en": "The traps checklist every command reads first", "ar": "قايمة الفخاخ اللي كل أمر بيقراها الأول" } },
+      { "path": "scripts/build-catalog.mjs", "role": { "en": "Regenerates core/catalog.md from every skill file", "ar": "بيعيد بناء core/catalog.md من كل ملفات المهارات" } }
+    ]
+  },
+  "guardrails": [
+    { "en": "Never load a whole folder: map → section skill.md → exact skill files.", "ar": "متحمّلش فولدر كامل: الخريطة ← skill.md القسم ← ملفات المهارة بالظبط." },
+    { "en": "Warn with `⚠️ /bato-md: #N` before breaking a known trap.", "ar": "نبّه بـ `⚠️ /bato-md: #N` قبل ما تكسر فخ معروف." },
+    { "en": "Never push or open a PR without two explicit yeses.", "ar": "متعملش push أو PR من غير موافقتين صريحين." }
+  ],
+  "metrics": [
+    { "id": "skills", "icon": "book", "label": { "en": "Skill files", "ar": "ملفات المهارات" } },
+    { "id": "commands", "icon": "terminal", "label": { "en": "Commands", "ar": "الأوامر" } },
+    { "id": "domains", "icon": "layers", "label": { "en": "Domains", "ar": "المجالات" } },
+    { "id": "context", "icon": "gauge", "label": { "en": "Context loaded", "ar": "الكونتكست المتحمّل" } }
+  ],
+  "goals": [
+    { "step": "entry", "text": { "en": "Why every agent starts from AGENTS.md", "ar": "ليه كل وكيل بيبدأ من AGENTS.md" } },
+    { "step": "router", "text": { "en": "When the router asks and when it just acts", "ar": "الراوتر بيسأل إمتى وبيشتغل على طول إمتى" } },
+    { "step": "three-hops", "text": { "en": "The 3-hop loading rule that keeps context small", "ar": "قاعدة الـ ٣ خطوات اللي بتخلي الكونتكست صغير" } },
+    { "step": "traps", "text": { "en": "How the traps gate stops repeated mistakes", "ar": "بوابة الفخاخ بتوقف الغلط المتكرر إزاي" } }
+  ],
+  "steps": [
+    {
+      "id": "one-repo", "short": { "en": "One repo", "ar": "ريبو واحد" }, "chapter": "problem",
+      "title": { "en": "One repo holds four kinds of expertise", "ar": "ريبو واحد شايل ٤ أنواع خبرة" },
+      "body": [
+        { "p": { "en": "BATO Rules Super keeps {{stat.skills}} skill files for coding agents, grouped in **{{stat.domains}} domains**: Software, Design, Content & Review, and AI & Automation.", "ar": "BATO Rules Super فيه {{stat.skills}} ملف مهارة للوكلاء، متقسمين على **{{stat.domains}} مجالات**: البرمجيات والتصميم والمحتوى والمراجعة والذكاء الاصطناعي والأتمتة." } },
+        { "p": { "en": "Loading all of it into one prompt would drown the agent. The whole design is about loading **only what the task needs**.", "ar": "لو حمّلت كل ده في برومبت واحد الوكيل هيغرق. التصميم كله معمول عشان تحمّل **اللي المهمة محتاجاه بس**." } }
+      ],
+      "scene": {
+        "nodes": [
+          { "id": "you", "type": "device", "at": [-11, -1], "label": { "en": "you", "ar": "أنت" } },
+          { "id": "bato", "type": "zone", "at": [-5, -7], "span": [13, 13], "label": "BATO" },
+          { "id": "software", "type": "block", "at": [-2, -4], "color": "blue", "glyph": "code", "label": "Software", "size": 3.4, "height": 38 },
+          { "id": "design", "type": "block", "at": [-2, 3], "color": "purple", "glyph": "palette", "label": "Design", "size": 3.4, "height": 38 },
+          { "id": "content", "type": "block", "at": [5, -4], "color": "orange", "glyph": "file", "label": "Content", "size": 3.4, "height": 38 },
+          { "id": "ai", "type": "block", "at": [5, 3], "color": "green", "glyph": "bot", "label": "AI", "size": 3.4, "height": 38 }
+        ],
+        "links": [], "flows": []
+      },
+      "metrics": { "skills": { "value": "{{stat.skills}}" }, "commands": { "value": "{{stat.commands}}" }, "domains": { "value": "{{stat.domains}}" } },
+      "callout": { "kind": "insight", "text": { "en": "Learn this path once and every command is the same story with a different section at the end.", "ar": "اتعلم الطريق ده مرة، وهتلاقي كل أمر هو نفس الحكاية بقسم مختلف في الآخر." } }
+    },
+    {
+      "id": "entry", "short": { "en": "Entry point", "ar": "نقطة الدخول" }, "chapter": "technique",
+      "title": { "en": "Every agent enters through AGENTS.md", "ar": "كل وكيل بيدخل من AGENTS.md" },
+      "body": [
+        { "p": { "en": "Claude Code reads `CLAUDE.md`, Cursor reads `.cursorrules`, Gemini reads `GEMINI.md`. Each of those is a **thin adapter** that points to `AGENTS.md`, so there is one policy, not six.", "ar": "Claude Code بيقرا `CLAUDE.md`، و Cursor بيقرا `.cursorrules`، و Gemini بيقرا `GEMINI.md`. كل واحد فيهم **ملف صغير** بيشاور على `AGENTS.md`، فيبقى في سياسة واحدة مش ست." } }
+      ],
+      "refs": ["files"],
+      "scene": {
+        "nodes": [
+          { "id": "you", "type": "device", "at": [-8, -14], "label": { "en": "you", "ar": "أنت" } },
+          { "id": "agents", "type": "block", "at": [-8, -4], "color": "yellow", "glyph": "file", "label": "AGENTS.md", "state": "focus", "tags": [ { "text": "CLAUDE.md", "icon": "file" }, { "text": ".cursorrules", "icon": "file" } ] }
+        ],
+        "links": [ { "id": "you-agents", "from": "you", "to": "agents", "heads": "both" } ],
+        "flows": [ { "path": ["you-agents"], "kind": "ping", "rate": 1.2 } ]
+      },
+      "metrics": { "context": { "value": "1 file", "level": "good" } },
+      "changes": [ { "op": "+", "text": { "en": "AGENTS.md: golden rules and command table", "ar": "AGENTS.md: القواعد الذهبية وجدول الأوامر" } } ]
+    },
+    {
+      "id": "router", "short": { "en": "Router", "ar": "الراوتر" }, "chapter": "technique",
+      "title": { "en": "The router asks once, or understands and acts", "ar": "الراوتر بيسأل مرة، أو بيفهم ويشتغل" },
+      "body": [
+        { "p": { "en": "`core/task-router/SKILL.md` decides first: if the goal is empty or ambiguous it asks **one** clear question. If the task is clear, it inspects the repo and picks one or several domains without extra questions.", "ar": "`core/task-router/SKILL.md` بيقرر الأول: لو الهدف فاضي أو مش واضح بيسأل سؤال **واحد** واضح. لو المهمة واضحة بيبص في الريبو ويختار مجال أو أكتر من غير أسئلة زيادة." } },
+        { "list": [
+          { "en": "\"Fix the login API\" → Software / Backend", "ar": "\"صلّح الـ login API\" ← البرمجيات / الباك إند" },
+          { "en": "\"Landing page that doesn't look AI-made\" → Design + Frontend", "ar": "\"لاندنج بيدج مش شكلها معمولة بالـ AI\" ← التصميم + الفرونت إند" }
+        ] }
+      ],
+      "scene": {
+        "nodes": [
+          { "id": "you", "type": "device", "at": [-8, -14], "label": { "en": "you", "ar": "أنت" } },
+          { "id": "agents", "type": "block", "at": [-8, -4], "color": "yellow", "glyph": "file", "label": "AGENTS.md" },
+          { "id": "router", "type": "block", "at": [0, -4], "color": "orange", "glyph": "route", "label": "Router", "sub": "task-router", "state": "focus", "tags": [ { "text": "ask or understand", "icon": "search" } ] }
+        ],
+        "links": [
+          { "id": "you-agents", "from": "you", "to": "agents", "heads": "both" },
+          { "id": "agents-router", "from": "agents", "to": "router", "heads": "both" }
+        ],
+        "flows": [ { "path": ["you-agents", "agents-router"] } ]
+      },
+      "metrics": { "context": { "value": "2 files", "level": "good" } },
+      "callout": { "kind": "tip", "text": { "en": "Arabic works too: the router's default question is \"إنت محتاج إيه بالضبط؟\".", "ar": "العربي شغال كمان: سؤال الراوتر الافتراضي هو \"إنت محتاج إيه بالضبط؟\"." } }
+    },
+    {
+      "id": "three-hops", "short": { "en": "3 hops", "ar": "٣ خطوات" }, "chapter": "solution",
+      "title": { "en": "Three hops down to the exact skill", "ar": "تلات خطوات لحد المهارة بالظبط" },
+      "body": [
+        { "p": { "en": "Hop 1 reads `core/map.md`. Hop 2 reads only the chosen section's `skill.md`. Hop 3 reads only the skill files that match the task. Nothing else enters the context.", "ar": "الخطوة ١ بتقرا `core/map.md`. الخطوة ٢ بتقرا `skill.md` بتاع القسم المختار بس. الخطوة ٣ بتقرا ملفات المهارة اللي تخص المهمة بس. مفيش حاجة تانية بتدخل الكونتكست." } }
+      ],
+      "scene": {
+        "nodes": [
+          { "id": "you", "type": "device", "at": [-8, -14], "label": { "en": "you", "ar": "أنت" } },
+          { "id": "router", "type": "block", "at": [-8, -4], "color": "orange", "glyph": "route", "label": "Router" },
+          { "id": "map", "type": "block", "at": [0, -4], "color": "purple", "glyph": "list", "label": "map.md", "sub": "hop 1" },
+          { "id": "section", "type": "block", "at": [0, 6], "color": "blue", "glyph": "layers", "label": "skill.md", "sub": "hop 2" },
+          { "id": "skill", "type": "db", "at": [8, 6], "color": "green", "glyph": "book", "label": "skills/*.md", "state": "focus", "tags": [ { "text": "hop 3", "icon": "check", "tone": "green" } ] }
+        ],
+        "links": [
+          { "id": "you-router", "from": "you", "to": "router", "heads": "both" },
+          { "id": "router-map", "from": "router", "to": "map", "heads": "both" },
+          { "id": "map-section", "from": "map", "to": "section", "heads": "both" },
+          { "id": "section-skill", "from": "section", "to": "skill", "heads": "both" }
+        ],
+        "flows": [ { "path": ["you-router", "router-map", "map-section", "section-skill"] } ]
+      },
+      "metrics": { "context": { "value": "4 files", "level": "good" } },
+      "changes": [
+        { "op": "+", "text": { "en": "map.md → section skill.md → skill file", "ar": "map.md ← skill.md القسم ← ملف المهارة" } },
+        { "op": "-", "text": { "en": "Loading whole folders", "ar": "تحميل فولدرات كاملة" } }
+      ]
+    },
+    {
+      "id": "traps", "short": { "en": "Traps gate", "ar": "بوابة الفخاخ" }, "chapter": "tradeoff",
+      "title": { "en": "The traps gate warns before code lands", "ar": "بوابة الفخاخ بتنبّه قبل ما الكود ينزل" },
+      "body": [
+        { "p": { "en": "Before acting, every command reads `commands/bato-md.md`: the mistakes that keep happening. Breaking one is allowed only after a visible warning like `⚠️ /bato-md: #4`.", "ar": "قبل أي حاجة، كل أمر بيقرا `commands/bato-md.md`: الغلطات اللي بتتكرر. كسر واحدة مسموح بس بعد تنبيه واضح زي `⚠️ /bato-md: #4`." } }
+      ],
+      "refs": ["guardrails"],
+      "scene": {
+        "nodes": [
+          { "id": "router", "type": "block", "at": [-8, -4], "color": "orange", "glyph": "route", "label": "Router" },
+          { "id": "traps", "type": "block", "at": [0, -4], "color": "yellow", "glyph": "alert", "label": "bato-md", "state": "hot", "tags": [ { "text": "⚠️ /bato-md: #N", "tone": "red" } ] },
+          { "id": "skill", "type": "db", "at": [8, 6], "color": "green", "glyph": "book", "label": "skills/*.md", "state": "dim" }
+        ],
+        "links": [
+          { "id": "router-traps", "from": "router", "to": "traps", "heads": "both" },
+          { "id": "traps-skill", "from": "traps", "to": "skill", "style": "dashed", "label": { "en": "only after warning", "ar": "بعد التنبيه بس" }, "tone": "amber" }
+        ],
+        "flows": [ { "path": ["router-traps"], "kind": "ping", "rate": 1 } ]
+      },
+      "metrics": { "context": { "value": "+1 file", "level": "warn" } },
+      "callout": { "kind": "warn", "text": { "en": "The gate warns; it does not silently fix. Fix only when the user asks or you were already implementing.", "ar": "البوابة بتنبّه، مش بتصلّح لوحدها. صلّح بس لو المستخدم طلب أو إنت أصلاً بتنفذ." } }
+    },
+    {
+      "id": "recap", "short": { "en": "Recap", "ar": "الخلاصة" }, "chapter": "recap",
+      "title": { "en": "Prompt in, one skill out", "ar": "برومبت داخل، مهارة واحدة خارجة" },
+      "body": [
+        { "list": [
+          { "en": "One canonical rules file, many thin adapters.", "ar": "ملف قواعد واحد، وملفات صغيرة كتير بتشاور عليه." },
+          { "en": "The router asks only when the task is unclear.", "ar": "الراوتر بيسأل بس لما المهمة مش واضحة." },
+          { "en": "Three hops keep the context small.", "ar": "التلات خطوات بيخلّوا الكونتكست صغير." },
+          { "en": "The traps gate warns before mistakes repeat.", "ar": "بوابة الفخاخ بتنبّه قبل ما الغلط يتكرر." }
+        ] }
+      ],
+      "scene": {
+        "nodes": [
+          { "id": "you", "type": "device", "at": [-8, -14], "label": { "en": "you", "ar": "أنت" } },
+          { "id": "agents", "type": "block", "at": [-8, -4], "color": "yellow", "glyph": "file", "label": "AGENTS.md", "size": 3.4, "height": 38 },
+          { "id": "router", "type": "block", "at": [0, -4], "color": "orange", "glyph": "route", "label": "Router", "size": 3.4, "height": 38 },
+          { "id": "map", "type": "block", "at": [0, 6], "color": "purple", "glyph": "list", "label": "map.md", "size": 3.4, "height": 38 },
+          { "id": "skill", "type": "db", "at": [8, 6], "color": "green", "glyph": "book", "label": "skill" }
+        ],
+        "links": [
+          { "id": "you-agents", "from": "you", "to": "agents", "heads": "both" },
+          { "id": "agents-router", "from": "agents", "to": "router", "heads": "both" },
+          { "id": "router-map", "from": "router", "to": "map", "heads": "both" },
+          { "id": "map-skill", "from": "map", "to": "skill", "heads": "both" }
+        ],
+        "flows": [ { "path": ["you-agents", "agents-router", "router-map", "map-skill"] } ]
+      },
+      "metrics": { "context": { "value": "≤ 5 files", "level": "good" } },
+      "callout": { "kind": "next", "text": { "en": "Next: see the 3 hops in action on a real Software skill.", "ar": "الجاي: شوف التلات خطوات وهي شغالة على مهارة برمجيات حقيقية." } }
+    }
+  ]
+}

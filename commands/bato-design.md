@@ -21,12 +21,16 @@ All paths are relative to the BATO root (the folder that contains `AGENTS.md`; i
 | Review usability, onboarding, forms, or conversion issues | `domains/design/skills/ux-heuristics-review.md` + `domains/design/skills/ui-ux-design.md` |
 | Create a product screen or flow (design, not code) | `domains/design/skills/ui-ux-design.md` + `domains/design/skills/design-screen.md` |
 | Build, redesign, or polish a coded frontend interface | `/bato-frontend` → `domains/software/frontend/skills/senior-frontend-design.md` |
+| Company / product / landing site that must not look AI-made | `domains/design/skills/design-taste-anti-slop.md` + `domains/design/skills/landing-page-conversion.md` |
+| Critique a UI for generic AI patterns, pick a refinement verb | `domains/design/skills/ai-slop-detector.md` |
+| Write or use a DESIGN.md | `domains/design/skills/design-md-spec.md` |
 | Critique a rendered interface | `domains/software/ui-21st-dev/skills/21st-ui-review/SKILL.md` |
 | Design system & tokens | `domains/design/skills/design-systems.md` + `domains/design/skills/design-tokens.md` |
 | Atomic components (atoms → templates) | `domains/design/skills/ux-ui-atoms.md` … `domains/design/skills/ux-ui-templates.md` |
 | Color, contrast, typography | `domains/design/skills/color-palette-tuning.md` + `domains/design/skills/color-theory.md` + `domains/design/skills/typography.md` |
 | Wireframes, user flows | `domains/design/skills/wireframing.md` |
 | Figma | `domains/design/skills/figma.md` + `domains/design/skills/figma-mcp-mapping.md` |
+| Build in Figma with variables, styles and full states | `domains/design/skills/figma-variables-designer.md` |
 | Brand, logo, banners, posters | `domains/design/skills/brand-theme-guidelines.md` + `domains/design/skills/logo-creation.md` + `domains/design/skills/poster-canvas-design.md` |
 | Arabic / RTL | `domains/design/skills/rtl-arabic.md` |
 | Implement the designed web interface | `/bato-frontend` (or `/bato-web` when its framework/platform guidance applies) |

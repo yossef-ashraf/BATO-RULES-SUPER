@@ -1,0 +1,112 @@
+{
+  "kind": "playbook",
+  "minutes": 5,
+  "title": { "en": "Reverse-engineer a site's API", "ar": "استخرج الـ API بتاع موقع" },
+  "summary": {
+    "en": "Turn a website with no public API into a typed client: capture traffic to a HAR, let a model write the client, verify it on real data, and keep credentials out of git.",
+    "ar": "حوّل موقع ملوش API عام لكلاينت جاهز: سجّل الترافيك في HAR، خلّي موديل يكتب الكلاينت، اتأكد منه على داتا حقيقية، وخلّي الكريدنشيالز برا git."
+  },
+  "facts": {
+    "files": [
+      { "path": "domains/software/backend/skills/reverse-api-engineering.md", "role": { "en": "The full workflow and boundaries", "ar": "الخطوات والحدود كاملة" } },
+      { "path": "scripts/<name>/api_client.py", "role": { "en": "Generated client (read it before running)", "ar": "الكلاينت المولّد (اقراه قبل ما تشغّله)" } },
+      { "path": "*.har", "role": { "en": "Captured traffic: contains cookies and tokens, never commit", "ar": "الترافيك المسجّل: فيه كوكيز وتوكنز، ممنوع يتعمله commit" } }
+    ]
+  },
+  "guardrails": [
+    { "en": "Only capture sites the user is allowed to access; respect terms and rate limits.", "ar": "سجّل بس المواقع اللي المستخدم مسموح له يدخلها؛ واحترم الشروط وحدود الطلبات." },
+    { "en": "Never paste HAR contents into chats, issues or commits.", "ar": "متحطش محتوى الـ HAR في شات أو issue أو commit." },
+    { "en": "Ask before installing tools or switching browsers for a logged-in capture.", "ar": "اسأل قبل ما تنزّل أدوات أو تغيّر المتصفح لتسجيل محتاج login." }
+  ],
+  "metrics": [
+    { "id": "endpoints", "icon": "route", "label": { "en": "Endpoints", "ar": "الـ Endpoints" } },
+    { "id": "secrets", "icon": "key", "label": { "en": "Secrets in git", "ar": "أسرار في git" } },
+    { "id": "verified", "icon": "check", "label": { "en": "Verified", "ar": "متأكد منه" } }
+  ],
+  "goals": [
+    { "step": "capture", "text": { "en": "How a HAR capture records what the site really calls", "ar": "الـ HAR بيسجّل اللي الموقع بيطلبه فعلاً إزاي" } },
+    { "step": "engineer", "text": { "en": "Turning traffic into a typed client", "ar": "تحويل الترافيك لكلاينت جاهز" } },
+    { "step": "verify", "text": { "en": "What counts as a working client", "ar": "إمتى الكلاينت يعتبر شغال" } }
+  ],
+  "steps": [
+    {
+      "id": "no-api", "short": { "en": "No API", "ar": "مفيش API" }, "chapter": "problem",
+      "title": { "en": "The data is on the site, but there is no API", "ar": "الداتا على الموقع، بس مفيش API" },
+      "body": [ { "p": { "en": "The page already calls JSON endpoints behind the scenes. Instead of scraping HTML, record those calls and wrap them.", "ar": "الصفحة أصلاً بتنادي JSON endpoints من ورا. بدل ما تعمل scraping للـ HTML، سجّل الطلبات دي واعمل لها wrapper." } } ],
+      "scene": {
+        "nodes": [
+          { "id": "you", "type": "device", "at": [-8, -14], "label": { "en": "you", "ar": "أنت" } },
+          { "id": "site", "type": "block", "at": [-8, -4], "color": "blue", "glyph": "globe", "label": "Website", "state": "focus", "tags": [ { "text": "no public API", "tone": "red" } ] }
+        ],
+        "links": [ { "id": "you-site", "from": "you", "to": "site", "heads": "both" } ],
+        "flows": [ { "path": ["you-site"] } ]
+      },
+      "metrics": { "endpoints": { "value": "?" }, "secrets": { "value": "0", "level": "good" } }
+    },
+    {
+      "id": "capture", "short": { "en": "Capture", "ar": "التسجيل" }, "chapter": "technique",
+      "title": { "en": "Capture the traffic to a HAR", "ar": "سجّل الترافيك في HAR" },
+      "body": [
+        { "p": { "en": "A browser does the task while every request is written to a **HAR** file. Describe the data you want, not the clicks: \"open roles with title, location and team, with pagination\".", "ar": "المتصفح بيعمل المهمة وكل طلب بيتكتب في ملف **HAR**. وصف الداتا اللي عايزها مش الضغطات: \"الوظايف بالاسم والمكان والفريق، مع الصفحات\"." } },
+        { "code": "reverse-api-engineer agent -p \"<goal>\" -u \"<url>\" --dry-run\nreverse-api-engineer agent -p \"<goal>\" -u \"<url>\" --json" }
+      ],
+      "scene": {
+        "nodes": [
+          { "id": "you", "type": "device", "at": [-8, -14], "label": { "en": "you", "ar": "أنت" } },
+          { "id": "site", "type": "block", "at": [-8, -4], "color": "blue", "glyph": "globe", "label": "Website" },
+          { "id": "har", "type": "db", "at": [0, -4], "color": "yellow", "glyph": "file", "label": "capture.har", "state": "focus" }
+        ],
+        "links": [
+          { "id": "you-site", "from": "you", "to": "site", "heads": "both" },
+          { "id": "site-har", "from": "site", "to": "har", "label": { "en": "record", "ar": "تسجيل" } }
+        ],
+        "flows": [ { "path": ["you-site"] }, { "path": ["site-har"], "kind": "write", "bounce": false, "rate": 1.2 } ]
+      },
+      "metrics": { "endpoints": { "value": "12" } },
+      "callout": { "kind": "warn", "text": { "en": "A HAR holds cookies and tokens. Add `*.har` to `.gitignore` before anything else.", "ar": "الـ HAR فيه كوكيز وتوكنز. حط `*.har` في `.gitignore` قبل أي حاجة." } }
+    },
+    {
+      "id": "engineer", "short": { "en": "Engineer", "ar": "الهندسة" }, "chapter": "solution",
+      "title": { "en": "A model writes the client from the HAR", "ar": "موديل بيكتب الكلاينت من الـ HAR" },
+      "body": [ { "list": [
+        { "en": "Drop analytics, fonts and images; keep XHR/fetch.", "ar": "شيل الـ analytics والخطوط والصور؛ خلّي XHR/fetch بس." },
+        { "en": "One typed model per response; auth handled in one place.", "ar": "موديل لكل رد؛ والـ auth في مكان واحد." },
+        { "en": "Retries with backoff on 429 and 5xx; tokens read from env.", "ar": "إعادة المحاولة مع انتظار على 429 و 5xx؛ والتوكنز من الـ env." }
+      ] } ],
+      "scene": {
+        "nodes": [
+          { "id": "har", "type": "db", "at": [-8, -4], "color": "yellow", "glyph": "file", "label": "capture.har" },
+          { "id": "model", "type": "block", "at": [0, -4], "color": "purple", "glyph": "bot", "label": "Model", "state": "focus" },
+          { "id": "client", "type": "block", "at": [0, 6], "color": "green", "glyph": "code", "label": "api_client", "tags": [ { "text": "typed models", "icon": "code" } ] }
+        ],
+        "links": [
+          { "id": "har-model", "from": "har", "to": "model" },
+          { "id": "model-client", "from": "model", "to": "client" }
+        ],
+        "flows": [ { "path": ["har-model", "model-client"], "kind": "write", "bounce": false } ]
+      },
+      "metrics": { "endpoints": { "value": "4 wrapped" } },
+      "changes": [ { "op": "+", "text": { "en": "scripts/<name>/api_client.py + README", "ar": "scripts/<name>/api_client.py + README" } } ]
+    },
+    {
+      "id": "verify", "short": { "en": "Verify", "ar": "التأكد" }, "chapter": "tradeoff",
+      "title": { "en": "Read it, run it, check real data", "ar": "اقراه، شغّله، واتأكد من داتا حقيقية" },
+      "body": [ { "p": { "en": "The client is model-written code: read it and its README before running. Success means **real site data**, not just HTTP 200. Captured credentials expire, so say how auth works.", "ar": "الكلاينت كود كاتبه موديل: اقراه هو والـ README قبل ما تشغّله. النجاح معناه **داتا حقيقية من الموقع**، مش مجرد 200. والكريدنشيالز المسجّلة بتنتهي، فقول الـ auth شغال إزاي." } } ],
+      "refs": ["guardrails"],
+      "scene": {
+        "nodes": [
+          { "id": "client", "type": "block", "at": [-8, -4], "color": "green", "glyph": "code", "label": "api_client", "state": "focus" },
+          { "id": "site", "type": "block", "at": [0, -4], "color": "blue", "glyph": "globe", "label": "Website" },
+          { "id": "git", "type": "block", "at": [-8, 6], "color": "slab", "glyph": "git", "label": "git", "state": "dim", "tags": [ { "text": "no *.har", "tone": "green", "icon": "lock" } ] }
+        ],
+        "links": [
+          { "id": "client-site", "from": "client", "to": "site", "heads": "both" },
+          { "id": "client-git", "from": "client", "to": "git", "style": "muted" }
+        ],
+        "flows": [ { "path": ["client-site"], "kind": "ping" } ]
+      },
+      "metrics": { "secrets": { "value": "0", "level": "good" }, "verified": { "value": "real rows", "level": "good" } },
+      "callout": { "kind": "tip", "text": { "en": "Captcha or 2FA in the way? The user captures manually; you continue from the HAR.", "ar": "في captcha أو 2FA؟ المستخدم يسجّل بإيده، وإنت تكمّل من الـ HAR." } }
+    }
+  ]
+}

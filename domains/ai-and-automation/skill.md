@@ -40,6 +40,8 @@ metadata:
 | Skill | Path |
 |-------|------|
 | Skill Authoring & Routing | `skills/skill-creator.md` |
+| Agent Config Compiler (one source → many agents) | `skills/agent-config-compiler.md` |
+| Cited Memory Brain (Markdown knowledge graph) | `skills/cited-memory-brain.md` |
 | Delegate implementation to another CLI agent (Codex, Claude, Cursor, Aider, OpenCode, Antigravity, ...) then review its diff | `skills/delegate/README.md` (pack of 20 skills, start with `skills/delegate/delegate-setup/SKILL.md`) |
 
 ### Automation & Workflows
@@ -48,6 +50,7 @@ metadata:
 |-------|------|
 | AI Automation | `skills/ai-automation.md` |
 | Workflow Automation | `skills/workflow-automation.md` |
+| Maps Lead Scraping (local, privacy-safe) | `skills/maps-lead-scraping.md` |
 
 ### Learning, Coaching & Architecture Pairing
 
@@ -71,6 +74,7 @@ metadata:
 - `references/llm-integration-checklist.md` — LLM boundary and resilience checklist.
 - `references/prompt-template.md` — Modular prompt composition.
 - `references/workflow-automation-map.md` — Multi-agent workflow mapping.
+- `references/open-source-agent-tools-radar.md` — Open-source agent & productivity tools radar (DevPik).
 - `references/pedagogy.md` — Socratic dialogue, hint ladder, cognitive load management.
 - `references/production-lens.md` — 8-point production readiness criteria.
 - `references/levels.md` — L1 through L7 engineering capability rubric.

@@ -45,6 +45,7 @@ Load every skill that directly covers the task; combine specialties when a chang
 | Skill | Path | Focus |
 |-------|------|-------|
 | Web Accessibility (a11y) | `skills/web-accessibility-a11y.md` | WCAG 2.1 AA/AAA compliance, ARIA attributes, keyboard navigation |
+| Web Interface Guidelines Audit | `skills/web-interface-guidelines.md` | file:line audit: a11y, focus, forms, motion, typography, performance, i18n, copy |
 
 ### Performance & Verification
 

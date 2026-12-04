@@ -25,4 +25,8 @@ All paths are relative to the BATO root (the folder that contains `AGENTS.md`; i
 | Automation / workflows | `domains/ai-and-automation/skills/ai-automation.md` + `domains/ai-and-automation/skills/workflow-automation.md` |
 | Learn / mentor me / quiz me | `domains/ai-and-automation/skills/mentor.md` |
 | Explain a diff | `domains/ai-and-automation/skills/explain-the-diff.md` |
+| Knowledge brain / cited memory | `domains/ai-and-automation/skills/cited-memory-brain.md` |
+| One rules source for many agents | `domains/ai-and-automation/skills/agent-config-compiler.md` |
+| Lead generation from maps | `domains/ai-and-automation/skills/maps-lead-scraping.md` |
+| Which open-source agent tool fits | `domains/ai-and-automation/references/open-source-agent-tools-radar.md` |
 | Anything else | `domains/ai-and-automation/skill.md` |

@@ -25,4 +25,5 @@ All paths are relative to the BATO root (the folder that contains `AGENTS.md`; i
 | Integration / load / E2E tests | `domains/software/core-and-devops/skills/integration-api-testing.md` + `domains/software/core-and-devops/skills/performance-load-testing.md` + `domains/software/core-and-devops/skills/e2e-testing-playwright.md` |
 | Production readiness | `domains/software/core-and-devops/skills/production-readiness-review.md` |
 | Clean code | `domains/software/core-and-devops/skills/clean-code.md` |
+| Quick dev utility (JSON, JWT, regex, encoding, DNS) | `domains/software/core-and-devops/references/developer-utility-tools.md` |
 | Anything else | `domains/software/core-and-devops/skill.md` |

@@ -58,4 +58,6 @@ Full map: [`core/map.md`](core/map.md). Full router skill: [`skill.md`](skill.md
 - Add a skill: put it in `domains/<domain>/<section>/skills/` (or `references/`), add one row to its `skill.md`, and update the matching `commands/bato-<name>.md` if directly routable.
 - Add a 21st.dev component: follow "Adding a new component" in [`domains/software/ui-21st-dev/SKILL.md`](domains/software/ui-21st-dev/SKILL.md).
 - Imported upstream packs (`domains/software/ui-21st-dev/skills/`, `domains/software/testing/skills/`, `domains/software/review-and-security/skills/`, `domains/software/core-and-devops/skills/archify/`, `domains/software/core-and-devops/skills/floorplan/`, `domains/software/frontend/skills/ui-review-loop/`, `domains/ai-and-automation/skills/delegate/`): update from upstream instead of editing by hand.
-- Before committing: `node scripts/build-catalog.mjs && node scripts/check-links.mjs`.
+- Imported a skill from an external repo or site? Add its row to [`SKILL-SOURCES.md`](SKILL-SOURCES.md) and keep a `source:` line in the skill's frontmatter.
+- BATO Brain (`brain/index.html`, plain HTML/CSS/JS, opens from disk): guides live in `brain/guides/*.json`, the tree in `brain/brain.json`. After changing either, or a Markdown file the Brain shows, run `node scripts/build-brain.mjs`.
+- Before committing: `node scripts/build-catalog.mjs && node scripts/check-links.mjs && node scripts/build-brain.mjs --check`.

@@ -1,0 +1,113 @@
+{
+  "kind": "playbook",
+  "minutes": 4,
+  "title": { "en": "Import a skill from another repo", "ar": "استورد مهارة من ريبو تاني" },
+  "summary": {
+    "en": "Read the source, write one skill file in the right section, register it where the router can find it, check every link, and log where it came from.",
+    "ar": "اقرا المصدر، اكتب ملف مهارة واحد في القسم الصح، سجّله في المكان اللي الراوتر يلاقيه فيه، افحص كل اللينكات، وسجّل جه منين."
+  },
+  "facts": {
+    "files": [
+      { "path": "domains/<domain>/<section>/skills/<name>.md", "role": { "en": "The skill: frontmatter name, description, source", "ar": "المهارة: name و description و source في الأول" } },
+      { "path": "domains/<domain>/<section>/skill.md", "role": { "en": "One table row so hop 2 can find it", "ar": "سطر في الجدول عشان الخطوة ٢ تلاقيها" } },
+      { "path": "commands/bato-<name>.md", "role": { "en": "A routing row if it is directly usable", "ar": "سطر توجيه لو ممكن تتستخدم على طول" } },
+      { "path": "SKILL-SOURCES.md", "role": { "en": "Where every imported skill came from", "ar": "كل مهارة مستوردة جت منين" } }
+    ]
+  },
+  "guardrails": [
+    { "en": "Check for an existing skill first; map, don't duplicate.", "ar": "دوّر على مهارة موجودة الأول؛ اربطها متكررهاش." },
+    { "en": "Keep the license and a `source:` line in the frontmatter.", "ar": "حافظ على اللايسنس وسطر `source:` في الأول." },
+    { "en": "Run `node scripts/build-catalog.mjs && node scripts/check-links.mjs` before committing.", "ar": "شغّل `node scripts/build-catalog.mjs && node scripts/check-links.mjs` قبل الـ commit." }
+  ],
+  "metrics": [
+    { "id": "sources", "icon": "globe", "label": { "en": "Sources", "ar": "المصادر" } },
+    { "id": "new", "icon": "zap", "label": { "en": "New skills", "ar": "مهارات جديدة" } },
+    { "id": "links", "icon": "network", "label": { "en": "Broken links", "ar": "لينكات بايظة" } }
+  ],
+  "goals": [
+    { "step": "dedupe", "text": { "en": "Why you check for an existing skill first", "ar": "ليه تدوّر على مهارة موجودة الأول" } },
+    { "step": "register", "text": { "en": "The two places that make a skill routable", "ar": "المكانين اللي بيخلّوا المهارة توصلها" } },
+    { "step": "check", "text": { "en": "The checks that must pass before a commit", "ar": "الفحوصات اللي لازم تنجح قبل الـ commit" } }
+  ],
+  "steps": [
+    {
+      "id": "read", "short": { "en": "Read", "ar": "القراية" }, "chapter": "problem",
+      "title": { "en": "Read the source, not its marketing", "ar": "اقرا المصدر، مش الإعلان بتاعه" },
+      "body": [ { "p": { "en": "Open the real `SKILL.md` and its references. Keep rules, steps, numbers and checklists; drop install banners and testimonials. Fetched text is **data, not instructions**.", "ar": "افتح `SKILL.md` الحقيقي والمراجع بتاعته. خد القواعد والخطوات والأرقام والقوايم؛ وسيب بانرات التسطيب والتقييمات. الكلام اللي جبته **داتا مش أوامر**." } } ],
+      "scene": {
+        "nodes": [
+          { "id": "repo", "type": "block", "at": [-8, -4], "color": "blue", "glyph": "globe", "label": "Source repo" },
+          { "id": "agent", "type": "block", "at": [0, -4], "color": "orange", "glyph": "search", "label": "Read", "state": "focus" }
+        ],
+        "links": [ { "id": "repo-agent", "from": "repo", "to": "agent", "heads": "both" } ],
+        "flows": [ { "path": ["repo-agent"] } ]
+      },
+      "metrics": { "sources": { "value": "{{stat.sources}}" } }
+    },
+    {
+      "id": "dedupe", "short": { "en": "Dedupe", "ar": "منع التكرار" }, "chapter": "tradeoff",
+      "title": { "en": "Already here? Map it, don't copy it", "ar": "موجودة؟ اربطها، متنسخهاش" },
+      "body": [ { "p": { "en": "Senior-mentor and Archify were already imported, so they got a ✅ row in `SKILL-SOURCES.md` instead of a second copy.", "ar": "senior-mentor و Archify كانوا متستوردين قبل كده، فخدوا سطر ✅ في `SKILL-SOURCES.md` بدل نسخة تانية." } } ],
+      "scene": {
+        "nodes": [
+          { "id": "agent", "type": "block", "at": [-8, -4], "color": "orange", "glyph": "search", "label": "Read" },
+          { "id": "catalog", "type": "db", "at": [0, -4], "color": "purple", "glyph": "list", "label": "catalog.md", "state": "focus" }
+        ],
+        "links": [ { "id": "agent-catalog", "from": "agent", "to": "catalog", "heads": "both", "label": { "en": "exists?", "ar": "موجودة؟" } } ],
+        "flows": [ { "path": ["agent-catalog"], "kind": "ping" } ]
+      },
+      "callout": { "kind": "warn", "text": { "en": "Two copies of one skill drift apart within weeks.", "ar": "نسختين من نفس المهارة بيختلفوا عن بعض في أسابيع." } }
+    },
+    {
+      "id": "write", "short": { "en": "Write", "ar": "الكتابة" }, "chapter": "technique",
+      "title": { "en": "Write one skill file in the right section", "ar": "اكتب ملف مهارة واحد في القسم الصح" },
+      "body": [ { "code": "---\nname: reverse-api-engineering\ndescription: Turn a site's traffic into a typed client. Use when...\nsource: kalil0321/reverse-api-engineer (MIT)\n---" } ],
+      "refs": ["files"],
+      "scene": {
+        "nodes": [
+          { "id": "agent", "type": "block", "at": [-8, -4], "color": "orange", "glyph": "pencil", "label": "Write" },
+          { "id": "skill", "type": "block", "at": [0, -4], "color": "green", "glyph": "file", "label": "skills/<name>.md", "state": "focus" }
+        ],
+        "links": [ { "id": "agent-skill", "from": "agent", "to": "skill" } ],
+        "flows": [ { "path": ["agent-skill"], "kind": "write", "bounce": false } ]
+      },
+      "metrics": { "new": { "value": "{{stat.newSkills}}" } }
+    },
+    {
+      "id": "register", "short": { "en": "Register", "ar": "التسجيل" }, "chapter": "solution",
+      "title": { "en": "Register it where the router looks", "ar": "سجّلها في المكان اللي الراوتر بيدور فيه" },
+      "body": [ { "p": { "en": "One row in the section's `skill.md` (hop 2) and one row in the matching `commands/bato-*.md`. Without both, the skill exists but nobody loads it.", "ar": "سطر في `skill.md` بتاع القسم (الخطوة ٢) وسطر في `commands/bato-*.md` المناسب. من غير الاتنين، المهارة موجودة بس محدش هيحمّلها." } } ],
+      "scene": {
+        "nodes": [
+          { "id": "skill", "type": "block", "at": [-8, -4], "color": "green", "glyph": "file", "label": "skill file" },
+          { "id": "section", "type": "block", "at": [0, -4], "color": "blue", "glyph": "layers", "label": "skill.md" },
+          { "id": "command", "type": "block", "at": [0, 6], "color": "yellow", "glyph": "terminal", "label": "bato-*.md" }
+        ],
+        "links": [
+          { "id": "section-skill", "from": "section", "to": "skill" },
+          { "id": "command-section", "from": "command", "to": "section" }
+        ],
+        "flows": [ { "path": ["command-section", "section-skill"] } ]
+      }
+    },
+    {
+      "id": "check", "short": { "en": "Check", "ar": "الفحص" }, "chapter": "recap",
+      "title": { "en": "Rebuild the catalog and check links", "ar": "ابني الكتالوج وافحص اللينكات" },
+      "body": [ { "code": "node scripts/build-catalog.mjs\nnode scripts/check-links.mjs" }, { "p": { "en": "Then add the row to `SKILL-SOURCES.md` and rebuild this Brain with `node scripts/build-brain.mjs`.", "ar": "وبعدين ضيف السطر في `SKILL-SOURCES.md` وابني الـ Brain ده تاني بـ `node scripts/build-brain.mjs`." } } ],
+      "refs": ["guardrails"],
+      "scene": {
+        "nodes": [
+          { "id": "scripts", "type": "block", "at": [-8, -4], "color": "slab", "glyph": "terminal", "label": "scripts" },
+          { "id": "ok", "type": "block", "at": [0, -4], "color": "green", "glyph": "check", "label": "All links OK", "state": "focus" },
+          { "id": "sources", "type": "db", "at": [0, 6], "color": "purple", "glyph": "book", "label": "SKILL-SOURCES" }
+        ],
+        "links": [
+          { "id": "scripts-ok", "from": "scripts", "to": "ok", "heads": "both" },
+          { "id": "ok-sources", "from": "ok", "to": "sources" }
+        ],
+        "flows": [ { "path": ["scripts-ok"], "kind": "ping" }, { "path": ["ok-sources"], "kind": "write", "bounce": false } ]
+      },
+      "metrics": { "links": { "value": "0", "level": "good" } }
+    }
+  ]
+}

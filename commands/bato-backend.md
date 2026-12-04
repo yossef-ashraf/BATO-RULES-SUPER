@@ -31,4 +31,5 @@ All paths are relative to the BATO root (the folder that contains `AGENTS.md`; i
 | Ticket / task analysis before coding | `domains/software/backend/skills/ticket-analysis.md` |
 | Code review of backend code | `domains/software/backend/skills/code-review.md` + `domains/software/backend/references/review-template-pr.md` |
 | Clean up comments | `domains/software/backend/skills/comment-cleanup.md` |
+| Build an API client from a site with no public API (HAR) | `domains/software/backend/skills/reverse-api-engineering.md` |
 | Anything else backend | `domains/software/backend/skill.md` |

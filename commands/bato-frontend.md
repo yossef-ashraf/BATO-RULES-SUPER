@@ -29,4 +29,5 @@ All paths are relative to the BATO root (the folder that contains `AGENTS.md`; i
 | Browser / E2E testing with Playwright | `domains/software/frontend/skills/webapp-testing.md` + `domains/software/core-and-devops/skills/e2e-testing-playwright.md` |
 | Record the UI and fix from user feedback | `domains/software/frontend/skills/ui-review-loop/SKILL.md` |
 | Multi-file React/Tailwind artifact | `domains/software/frontend/skills/web-artifacts-builder.md` |
+| Audit UI code against Web Interface Guidelines (file:line) | `domains/software/frontend/skills/web-interface-guidelines.md` |
 | Anything else frontend | `domains/software/frontend/skill.md` |

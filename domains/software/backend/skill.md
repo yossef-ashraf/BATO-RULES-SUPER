@@ -40,6 +40,7 @@ Load every skill that directly covers the task; combine specialties when a chang
 | Coding Standards | `skills/coding-standards.md` | Layered architecture, enums, performance, recurring mistakes guardrail |
 | API Development | `skills/api-development.md` | REST, versioning, rate limiting, idempotency keys, error schemas |
 | API Validation & Errors | `skills/api-validation-error-handling.md` | Strict RFC-7807 error responses, schema validation pipelines |
+| Reverse API Engineering | `skills/reverse-api-engineering.md` | HAR capture → typed API client, verify, iterate, credential hygiene |
 
 ### Identity & Access
 

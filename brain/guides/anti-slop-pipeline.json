@@ -1,0 +1,112 @@
+{
+  "kind": "playbook",
+  "minutes": 6,
+  "title": { "en": "A site that doesn't look AI-made", "ar": "موقع مش شكله معمول بالـ AI" },
+  "summary": {
+    "en": "Classify the business, write the copy first, deal the layout instead of picking by habit, build section by section and run the slop check before you call it done.",
+    "ar": "صنّف البيزنس، اكتب الكلام الأول، وزّع اللاي أوت بدل ما تختار بالعادة، ابني سكشن سكشن، وشغّل فحص الـ slop قبل ما تقول خلصت."
+  },
+  "facts": {
+    "files": [
+      { "path": "domains/design/skills/design-taste-anti-slop.md", "role": { "en": "House rules, classify, plan, deal, gate", "ar": "قواعد البيت والتصنيف والخطة والتوزيع والبوابة" } },
+      { "path": "domains/design/skills/landing-page-conversion.md", "role": { "en": "Offer, copy and the strict visual system", "ar": "العرض والكلام والنظام البصري الصارم" } },
+      { "path": "domains/design/skills/ai-slop-detector.md", "role": { "en": "68 AI design tells and the refinement verbs", "ar": "٦٨ علامة تصميم AI وأفعال التحسين" } },
+      { "path": "domains/design/skills/design-md-spec.md", "role": { "en": "DESIGN.md: the tokens every page must use", "ar": "DESIGN.md: التوكنز اللي كل صفحة لازم تستخدمها" } }
+    ]
+  },
+  "guardrails": [
+    { "en": "Never invent prices, stats, testimonials or logos; use a marked placeholder.", "ar": "متألفش أسعار أو أرقام أو آراء عملاء أو لوجوهات؛ استخدم placeholder واضح." },
+    { "en": "Effects and 3D only for technical trades, never a cafe or a local shop.", "ar": "الإفكتس والـ 3D لمجالات تقنية بس، مش لكافيه أو محل." },
+    { "en": "No captions under images, no fade-in on every section, no tilt.", "ar": "مفيش كابشن تحت الصور، ولا fade-in على كل سكشن، ولا ميلان." }
+  ],
+  "metrics": [
+    { "id": "tells", "icon": "alert", "label": { "en": "AI tells", "ar": "علامات AI" } },
+    { "id": "ctas", "icon": "zap", "label": { "en": "Hero CTAs", "ar": "أزرار الهيرو" } },
+    { "id": "widths", "icon": "layout", "label": { "en": "Widths checked", "ar": "المقاسات المتفحوصة" } }
+  ],
+  "goals": [
+    { "step": "classify", "text": { "en": "Why the business kind decides the whole page", "ar": "ليه نوع البيزنس بيحدد الصفحة كلها" } },
+    { "step": "copy", "text": { "en": "Copy-first rules for the first screen", "ar": "قواعد الكلام الأول لأول شاشة" } },
+    { "step": "deal", "text": { "en": "Dealing layouts instead of picking by habit", "ar": "توزيع اللاي أوت بدل الاختيار بالعادة" } },
+    { "step": "gate", "text": { "en": "The slop check before \"done\"", "ar": "فحص الـ slop قبل \"خلصت\"" } }
+  ],
+  "steps": [
+    {
+      "id": "generic", "short": { "en": "Generic", "ar": "عام" }, "chapter": "problem",
+      "title": { "en": "Every AI page looks the same", "ar": "كل صفحة AI شبه بعض" },
+      "body": [ { "p": { "en": "Badge above the headline, gradient text, glowing dark mode, three identical cards. Each tell alone is small; together they say **nobody designed this**.", "ar": "بادج فوق العنوان، كلام جريدينت، دارك مود منوّر، تلات كروت زي بعض. كل علامة لوحدها صغيرة؛ مع بعض بيقولوا **محدش صمم ده**." } } ],
+      "scene": {
+        "nodes": [
+          { "id": "page", "type": "block", "at": [-4, -4], "color": "purple", "glyph": "layout", "label": "AI page", "state": "hot", "size": 5, "height": 50, "tags": [ { "text": "gradient text", "tone": "red" }, { "text": "badge above h1", "tone": "red" }, { "text": "3 equal cards", "tone": "red" } ] }
+        ],
+        "links": [], "flows": []
+      },
+      "metrics": { "tells": { "value": "11", "level": "bad" }, "ctas": { "value": "4", "level": "bad" } }
+    },
+    {
+      "id": "classify", "short": { "en": "Classify", "ar": "التصنيف" }, "chapter": "technique",
+      "title": { "en": "Classify the business first", "ar": "صنّف البيزنس الأول" },
+      "body": [ { "p": { "en": "Software, product, service or place. A cafe leads with photographs and flat grounds; a dev tool shows its own UI as live HTML. The kind decides pictures, effects and radius.", "ar": "سوفتوير، منتج، خدمة، أو مكان. الكافيه بيبدأ بالصور والخلفيات الساده؛ أداة المطورين بتعرض الـ UI بتاعها كـ HTML حي. النوع بيحدد الصور والإفكتس والـ radius." } } ],
+      "scene": {
+        "nodes": [
+          { "id": "brief", "type": "block", "at": [-8, -4], "color": "slab", "glyph": "pencil", "label": "Brief" },
+          { "id": "kind", "type": "block", "at": [0, -4], "color": "orange", "glyph": "search", "label": "Kind", "state": "focus", "tags": [ { "text": "software · product", "icon": "box" }, { "text": "service · place", "icon": "users" } ] }
+        ],
+        "links": [ { "id": "brief-kind", "from": "brief", "to": "kind" } ],
+        "flows": [ { "path": ["brief-kind"], "bounce": false } ]
+      },
+      "changes": [ { "op": "+", "text": { "en": "<html data-type> declares the kind", "ar": "<html data-type> بيعلن النوع" } } ]
+    },
+    {
+      "id": "copy", "short": { "en": "Copy first", "ar": "الكلام الأول" }, "chapter": "technique",
+      "title": { "en": "Write the copy before any pixel", "ar": "اكتب الكلام قبل أي بكسل" },
+      "body": [ { "list": [
+        { "en": "h1 names the category and the buyer (or the place).", "ar": "الـ h1 بيسمي الفئة والمشتري (أو المكان)." },
+        { "en": "One hard fact on the first screen.", "ar": "معلومة حقيقية واحدة في أول شاشة." },
+        { "en": "Buttons are verb + object: \"Start free trial\", never \"Learn more\".", "ar": "الزراير فعل + مفعول: \"ابدأ تجربة مجانية\"، مش \"اعرف أكتر\"." }
+      ] } ],
+      "scene": {
+        "nodes": [
+          { "id": "kind", "type": "block", "at": [-8, -4], "color": "orange", "glyph": "search", "label": "Kind" },
+          { "id": "copy", "type": "block", "at": [0, -4], "color": "yellow", "glyph": "file", "label": "Copy", "state": "focus", "tags": [ { "text": "1 offer · 1 CTA", "icon": "zap", "tone": "green" } ] }
+        ],
+        "links": [ { "id": "kind-copy", "from": "kind", "to": "copy" } ],
+        "flows": [ { "path": ["kind-copy"], "bounce": false } ]
+      },
+      "metrics": { "ctas": { "value": "1", "level": "good" } }
+    },
+    {
+      "id": "deal", "short": { "en": "Deal", "ar": "التوزيع" }, "chapter": "solution",
+      "title": { "en": "Deal the layout, don't pick by habit", "ar": "وزّع اللاي أوت، متختارش بالعادة" },
+      "body": [ { "p": { "en": "Rotate hero layouts (split, photo, editorial, statement…) and palette/font pairings so two projects never get the same face. Write the tokens to `DESIGN.md` and build only from them.", "ar": "لفّ على أشكال الهيرو (split و photo و editorial و statement…) وتوليفات الألوان والخطوط عشان مشروعين ميطلعوش بنفس الوش. اكتب التوكنز في `DESIGN.md` وابني منها بس." } } ],
+      "scene": {
+        "nodes": [
+          { "id": "copy", "type": "block", "at": [-8, -4], "color": "yellow", "glyph": "file", "label": "Copy" },
+          { "id": "deal", "type": "block", "at": [0, -4], "color": "purple", "glyph": "refresh", "label": "Deal", "state": "focus" },
+          { "id": "design", "type": "db", "at": [0, 6], "color": "green", "glyph": "book", "label": "DESIGN.md" }
+        ],
+        "links": [
+          { "id": "copy-deal", "from": "copy", "to": "deal" },
+          { "id": "deal-design", "from": "deal", "to": "design" }
+        ],
+        "flows": [ { "path": ["copy-deal", "deal-design"], "kind": "write", "bounce": false } ]
+      },
+      "callout": { "kind": "insight", "text": { "en": "Taste is a process, not a mood: rules decide, then you judge.", "ar": "الذوق عملية مش مزاج: القواعد بتقرر، وبعدين إنت تحكم." } }
+    },
+    {
+      "id": "gate", "short": { "en": "Gate", "ar": "البوابة" }, "chapter": "recap",
+      "title": { "en": "Run the slop check before \"done\"", "ar": "شغّل فحص الـ slop قبل \"خلصت\"" },
+      "body": [ { "p": { "en": "Check 1440, 1024, 768 and 390 widths, every state (hover, focus, loading, empty, error) and the tell catalog. Report the result first, then what could not be checked.", "ar": "افحص مقاسات 1440 و 1024 و 768 و 390، وكل الحالات (hover و focus و loading و empty و error) وقايمة العلامات. قول النتيجة الأول، وبعدين اللي مقدرتش تفحصه." } } ],
+      "refs": ["guardrails"],
+      "scene": {
+        "nodes": [
+          { "id": "build", "type": "block", "at": [-8, -4], "color": "blue", "glyph": "code", "label": "Build" },
+          { "id": "gate", "type": "block", "at": [0, -4], "color": "green", "glyph": "check", "label": "Gate", "state": "focus", "tags": [ { "text": "GATE: PASS", "tone": "green", "icon": "check" } ] }
+        ],
+        "links": [ { "id": "build-gate", "from": "build", "to": "gate", "heads": "both" } ],
+        "flows": [ { "path": ["build-gate"], "kind": "ping" } ]
+      },
+      "metrics": { "tells": { "value": "0", "level": "good" }, "widths": { "value": "4 / 4", "level": "good" } }
+    }
+  ]
+}

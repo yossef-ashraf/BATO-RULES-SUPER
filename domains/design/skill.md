@@ -27,6 +27,9 @@ Load every skill that directly covers the design deliverable; combine specialtie
 | UX Heuristics Review | `skills/ux-heuristics-review.md` |
 | Adversarial Design Critique | `skills/design-critique.md` |
 | UI Redesign & Polish | `skills/redesign.md` |
+| Design Taste / Anti-Slop Company Sites | `skills/design-taste-anti-slop.md` |
+| AI Slop Detector & Design Vocabulary | `skills/ai-slop-detector.md` |
+| Landing Page Conversion (Strategy + Visual System) | `skills/landing-page-conversion.md` |
 
 ### Interface, Components & Responsive Design
 
@@ -52,6 +55,7 @@ Load every skill that directly covers the design deliverable; combine specialtie
 | Brand Guidelines | `skills/brand-theme-guidelines.md` |
 | Brand Identity & Voice | `skills/brand-identity.md` |
 | Theme Factory & Presets | `skills/theme-factory.md` |
+| DESIGN.md Spec (Agent-Readable Design System) | `skills/design-md-spec.md` |
 
 ### Data Visualization & Creative Assets
 
@@ -74,6 +78,7 @@ Load every skill that directly covers the design deliverable; combine specialtie
 | Figma to Flutter | `skills/figma-to-flutter.md` |
 | Figma Widget Mapping | `skills/figma-widget-mapping.md` |
 | Figma MCP Mapping | `skills/figma-mcp-mapping.md` |
+| Figma Variables Designer (Tokens, Styles, States) | `skills/figma-variables-designer.md` |
 | Figma Task Extractor | `skills/figma-task-extractor.md` |
 | Design-to-Dev Handoff | `skills/design-to-dev-handoff.md` |
 | Image / Mockup to Code | `skills/image-to-code.md` |
